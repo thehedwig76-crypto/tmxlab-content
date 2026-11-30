@@ -66,7 +66,9 @@
 |---|---|---|
 | 10:00 | Malaysia Threads | soalan untuk orang ofis: / hujung bulan, gaji belum masuk. korang survive macam mana? |
 | 12:30 | Usahawan Malaysia | tee putih nak kekal putih / asingkan masa basuh. satu stokin merah cukup untuk rosakkan semua |
-| 20:30 | Menswear | polo yang ramai pakai pergi ofis tu asalnya baju tenis. / 1920an, pemain tenis René Lacoste rasa kemeja lengan panjang tak selesa nak main. dia buat baju kapas pique lengan pendek, kolar lembut.<br>↳ reply 1: logo buaya kat dada tu pun dari nama gelaran dia masa main tenis.<br>↳ reply 2: dari gelanggang tenis, sekarang jadi baju ofis. jauh perjalanan |
+| 15:00 | Fashion Threads | pakai baju putih, hujan turun, payung tertinggal / korang redah je atau tunggu reda? |
+| 17:00 | Fashion Threads | baju paling mahal dalam almari / selalunya yang paling jarang dipakai |
+| 20:30 | Menswear | polo yang ramai pakai pergi ofis tu asalnya baju tenis. / 1920an, pemain tenis René Lacoste rasa kemeja lengan panjang tak selesa nak main. dia buat baju kapas pique lengan pendek, kolar lembut.<br>↳ reply 1: logo buaya kat dada tu pun dari nama gelaran dia masa main tenis.<br>↳ reply 2: dari gelanggang tenis, sekarang jadi baju ofis. jauh perjalanan<br>↳ reply 3: korang pakai polo pergi kerja, atau polo untuk hujung minggu je? |
 
 ## Selasa, 01 Dec 2026
 
