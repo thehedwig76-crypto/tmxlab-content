@@ -50,6 +50,20 @@ def main():
         stats["followers"] = acc.get("followers_count")
     except RuntimeError as e:
         print("followers:", e)
+    # account views per day, last 30 days (for the 30K target)
+    try:
+        import time as _t
+        until = int(_t.time()); since = until - 30 * 86400
+        r = get("me/threads_insights", {"metric": "views", "since": since, "until": until,
+                                        "access_token": token})
+        daily = {}
+        for m in r.get("data", []):
+            for v in m.get("values", []):
+                daily[(v.get("end_time") or "")[:10]] = v.get("value", 0)
+        stats["account_views_daily"] = daily
+        stats["account_views_30d"] = sum(daily.values())
+    except RuntimeError as e:
+        print("views:", e)
     for pid, rec in posted.items():
         mid = rec.get("media_id")
         if rec.get("status") != "posted" or not mid:
