@@ -17,6 +17,7 @@ jobs:
         with:
           sparse-checkout: |
             threads
+            instagram
             scripts
           sparse-checkout-cone-mode: false
           filter: blob:none
@@ -33,10 +34,21 @@ jobs:
           if [ -z "$GH_TOKEN" ]; then echo "GH_SECRETS_PAT belum diset"; exit 1; fi
           gh secret set THREADS_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "${{ runner.temp }}/t"
           rm -f "${{ runner.temp }}/t"
+      - name: Renew token Instagram
+        if: always()
+        id: ig
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NEW_TOKEN_FILE: ${{ runner.temp }}/ig
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then echo "tiada token IG, skip"; exit 0; fi
+          python3 scripts/ig_refresh.py
+          GH_TOKEN="${{ secrets.GH_SECRETS_PAT }}" gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "${{ runner.temp }}/ig"
+          rm -f "${{ runner.temp }}/ig"
       - name: Simpan status
         if: always()
         run: |
-          git add threads/token_status.json
+          git add threads/token_status.json instagram/token_status.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git config user.name "tmxlab-bot"
             git config user.email "actions@users.noreply.github.com"
