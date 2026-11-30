@@ -64,6 +64,24 @@ def main():
         stats["account_views_30d"] = sum(daily.values())
     except RuntimeError as e:
         print("views:", e)
+    # all recent posts on the account (incl. ones not posted by this system), top by views
+    try:
+        allp, url_params = [], {"fields": "id,text,timestamp,topic_tag", "limit": 100, "access_token": token}
+        r = get("me/threads", url_params)
+        allp.extend(r.get("data", []))
+        rows = []
+        for m in allp[:100]:
+            try:
+                v = values(get(f"{m['id']}/insights", {"metric": METRICS, "access_token": token}))
+            except RuntimeError:
+                continue
+            rows.append({"time": m.get("timestamp"), "text": (m.get("text") or "")[:120],
+                         "tag": m.get("topic_tag"), **v})
+        rows.sort(key=lambda x: -(x.get("views") or 0))
+        stats["account_top"] = rows[:25]
+        stats["account_bottom"] = rows[-10:]
+    except RuntimeError as e:
+        print("all posts:", e)
     for pid, rec in posted.items():
         mid = rec.get("media_id")
         if rec.get("status") != "posted" or not mid:
