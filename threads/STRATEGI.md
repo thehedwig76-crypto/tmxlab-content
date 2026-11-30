@@ -7,12 +7,17 @@ Fail ini panduan untuk setiap post dan balasan. Ikut ini setiap kali tulis atau 
 - Kalah (4–8 view): soalan umum untuk semua orang ("selasa hari paling lambat"), post terlalu rapat (5 sehari).
 - Statistik harian automatik: `stats.json` (11:40 malam).
 
-## Jadual: 3 post sehari
-| Slot | Peranan |
+## Jadual: 5 post sehari (mulai 1 Dis)
+| Slot | Formula |
 |---|---|
-| 10:00 pagi | Soalan untuk komuniti Malaysia pagi hari kerja: masalah kerja/ofis, masalah owner brand (content, customer, stok). Format "soalan untuk yang ___". |
-| 12:30 tengah hari | Tips atau pendapat ringkas pasal baju/kain/kilang yang orang nak setuju atau bantah. |
-| 8:30 malam | Cerita: siri Hasnan (idea & ayat dia), cerita proses kilang, atau sejarah/fakta pakaian. Bila Hasnan hantar cerita, ganti slot ini. Asal: (post utama + reply berantai + soalan penutup). Idea dan ayat dari Hasnan sahaja. |
+| 8:30 pagi | F5 Saat Malaysia (situasi semua orang lalu + soalan baju) |
+| 10:30 pagi | Soalan kelompok / pendapat |
+| 12:30 tengah hari | Tips masalah + jawapan / ilmu kain |
+| 5:00 petang | F2 Pendapat tegas satu ayat / F3 Ilmu orang dalam (istilah + penjelasan) |
+| 8:30 malam | Cerita (Hasnan / sejarah pakaian / proses) + soalan penutup |
+
+Audit 30 Nov: post terbaik (1,000–2,000 view) = suara orang dalam, pendapat tegas, ilmu kain, saat Malaysia. 5 post/hari zaman 13–19 Nov = 1K–7K view/hari. Sasaran: ~1,000 view/hari untuk kekal 30K view 30 hari. Tag utama: Fashion Threads.
+F1 (keputusan aku + sebab) & F4 (benda kecil dalam kilang) hanya dari fakta Hasnan.
 
 ## Peraturan post
 1. Setiap post WAJIB ada satu `topic_tag` yang spesifik (Usahawan Malaysia, Malaysia Threads, Fashion Threads, Menswear, Streetwear, Behind The Scenes, Brand Lokal Malaysia).
