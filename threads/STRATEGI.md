@@ -37,3 +37,12 @@ Fail ini panduan untuk setiap post dan balasan. Ikut ini setiap kali tulis atau 
 ## Rutin
 - Setiap Isnin: semak `stats.json`, ubah jadual minggu tu ikut post yang menang.
 - Hasnan: komen 5 post orang lain dalam community usahawan/fashion sehari (bukan promosi).
+
+## Format engagement (dikemas kini 30 Nov)
+Data 23–29 Nov: view ok (sampai 730) tapi hampir tiada like/reply dari orang luar. Post 'sharing' yang lengkap = orang baca, angguk, scroll. Jadi setiap post mesti ada SEBAB untuk reply:
+1. Teka dulu: soalan di post utama, jawapan dalam reply sendiri (curiosity gap).
+2. Isi tempat kosong: "___ minggu. cerita sikit".
+3. Pilihan A/B/C yang lucu: "team kipas / team dalam rumah / team doa je".
+4. Kenyataan untuk dibantah: "brand kecil kena viral dulu baru laku. setuju?"
+5. Cerita/sejarah mesti tutup dengan soalan peribadi untuk pembaca ("kasut pertama korang beli guna duit sendiri?").
+Elak: fakta lengkap tanpa soalan, soalan umum terlalu luas.

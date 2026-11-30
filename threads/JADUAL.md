@@ -72,57 +72,57 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Usahawan Malaysia | soalan untuk yang pernah tempah baju untuk company atau team: / berapa lama korang tunggu sampai baju siap? |
-| 12:30 | Streetwear | logo besar kat dada, atau logo kecil, atau takde langsung? / korang pilih mana |
-| 20:30 | Fashion Threads | tshirt asalnya baju dalam askar. / lepas perang, baru orang berani pakai kat luar. zaman tu dikira tak sopan.<br>↳ reply 1: sekarang ada orang pakai tshirt pergi kenduri. zaman berubah |
+| 10:00 | Usahawan Malaysia | tempah baju team atau company, paling lama korang pernah tunggu baju siap? / ___ minggu. cerita sikit |
+| 12:30 | Streetwear | logo besar kat dada tu sebenarnya iklan percuma untuk brand. / korang ok je jadi papan iklan bergerak, atau prefer takde logo? |
+| 20:30 | Fashion Threads | tshirt asalnya baju dalam askar. / lepas perang, baru orang berani pakai kat luar. zaman tu dikira tak sopan.<br>↳ reply 1: sekarang ada orang pakai tshirt pergi kenduri. zaman berubah<br>↳ reply 2: benda apa yang korang pakai sekarang, orang tua dulu mesti tegur? |
 
 ## Rabu, 02 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Malaysia Threads | disember. hujan petang2 / baju pagi tadi kering ke tak? |
-| 12:30 | Behind The Scenes | satu benda aku belajar masa buat printing dulu / warna kat skrin dengan warna kat kain jarang sama. kena test dulu |
-| 20:30 | Usahawan Malaysia | aku masuk bidang ni dengan sijil kemahiran printing. / bukan jahit. bukan fesyen.<br>↳ reply 1: 2010, zaman offset. dari situ baru kenal kerja pembuatan.<br>↳ reply 2: orang tanya, tak ada background fesyen boleh ke buat baju?<br>↳ reply 3: boleh. tapi kena masuk betul-betul dalam bidang ni. bukan masuk sekejap ikut musim |
+| 10:00 | Malaysia Threads | jemur baju musim hujan. / korang team kipas, team jemur dalam rumah, atau team doa je? |
+| 12:30 | Behind The Scenes | warna baju kat gambar online, dengan bila sampai rumah. / pernah kena 'tipu' warna? cerita |
+| 20:30 | Usahawan Malaysia | aku masuk bidang ni dengan sijil kemahiran printing. / bukan jahit. bukan fesyen.<br>↳ reply 1: 2010, zaman offset. dari situ baru kenal kerja pembuatan.<br>↳ reply 2: orang tanya, tak ada background fesyen boleh ke buat baju?<br>↳ reply 3: boleh. tapi kena masuk betul-betul dalam bidang ni. bukan masuk sekejap ikut musim<br>↳ reply 4: korang sekarang kerja ikut bidang yang belajar dulu, atau lari terus? |
 
 ## Khamis, 03 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Streetwear | outfit paling selamat dalam dunia / tee hitam, jeans, kasut putih. setuju? |
-| 12:30 | Malaysia Threads | baju kerja korang sekarang / formal hari-hari, atau ada hari yang memang santai? |
-| 20:30 | Fashion Threads | poket kecil dalam poket jeans tu ada sejarah. / asalnya untuk simpan jam poket. zaman dulu orang belum pakai jam tangan.<br>↳ reply 1: sekarang orang simpan syiling, kunci, atau tak simpan apa-apa langsung |
+| 10:00 | Streetwear | outfit paling selamat dalam dunia: tee hitam, jeans, kasut putih. / kalau tak setuju, bagi versi korang |
+| 12:30 | Malaysia Threads | ofis korang bagi pakai tshirt tak? / boleh / tak boleh / boleh tapi orang pandang semacam |
+| 20:30 | Fashion Threads | poket kecil dalam poket jeans tu sebenarnya untuk apa? / teka dulu sebelum baca reply<br>↳ reply 1: jawapan: jam poket. zaman dulu orang belum pakai jam tangan.<br>↳ reply 2: korang guna poket tu untuk apa sekarang? jujur |
 
 ## Jumaat, 04 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Fashion Threads | brand kecil tak perlu viral / perlu orang yang beli, pakai, pastu beli lagi |
-| 12:30 | Behind The Scenes | kenapa leher tee cepat longgar? / biasanya sebab rib kolar nipis atau jahitan longgar |
-| 20:30 | Behind The Scenes | sulaman logo kecil kat dada tu ada proses dia. / logo kena 'digitize' dulu. tukar jadi laluan jarum. mesin ikut laluan tu satu-satu.<br>↳ reply 1: logo yang nampak simple, kadang beribu jahitan.<br>↳ reply 2: sebab tu garis halus sangat susah nak sulam. benang tak boleh lukis garis nipis macam pen |
+| 10:00 | Fashion Threads | brand kecil kena viral dulu baru laku. / setuju atau tak? |
+| 12:30 | Behind The Scenes | leher tee korang cepat longgar? / teka sebab dia dulu sebelum tengok reply<br>↳ reply 1: selalunya rib kolar nipis atau jahitan longgar. bukan salah cara korang basuh. |
+| 20:30 | Behind The Scenes | sulaman logo kecil kat dada tu ada proses dia. / logo kena 'digitize' dulu. tukar jadi laluan jarum. mesin ikut laluan tu satu-satu.<br>↳ reply 1: logo yang nampak simple, kadang beribu jahitan.<br>↳ reply 2: sebab tu garis halus sangat susah nak sulam. benang tak boleh lukis garis nipis macam pen<br>↳ reply 3: korang lagi suka logo sulam atau logo print? |
 
 ## Sabtu, 05 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Fashion Threads | kapas serap peluh. polyester cepat kering / sebab tu baju sukan selalu polyester, baju harian selalu kapas |
+| 10:00 | Fashion Threads | baju sukan polyester, baju harian kapas. / korang pernah pakai jersi pergi lepak? jujur |
 | 12:30 | Fashion Threads | tee hitam yang dah pudar jadi kelabu / buang ke simpan buat baju tidur? |
-| 20:30 | Behind The Scenes | jersi warna penuh tu bukan dicat. / dakwat dicetak atas kertas dulu, lepas tu dipanaskan. dakwat jadi gas, terus masuk dalam benang.<br>↳ reply 1: sebab tu sublimation jalan atas polyester. atas kapas tak lekat elok |
+| 20:30 | Behind The Scenes | jersi warna penuh tu bukan dicat. / dakwat dicetak atas kertas dulu, lepas tu dipanaskan. dakwat jadi gas, terus masuk dalam benang.<br>↳ reply 1: sebab tu sublimation jalan atas polyester. atas kapas tak lekat elok<br>↳ reply 2: jersi team apa yang korang paling lama simpan? |
 
 ## Ahad, 06 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 10:00 | Brand Lokal Malaysia | tag satu brand lokal yang korang rasa layak lebih dikenali |
-| 12:30 | Behind The Scenes | kenapa jahitan bahu penting / sebab bahu yang tanggung berat baju. jahitan lari, baju terus nampak senget |
-| 20:30 | Streetwear | kasut Converse yang semua orang kenal tu ada nama Chuck Taylor kat tepi. / Chuck Taylor tu bukan pereka. dia pemain bola keranjang yang jadi jurujual kasut tu.<br>↳ reply 1: dia jual sambil buat klinik bola keranjang. lama-lama nama dia terus masuk kat kasut<br>↳ reply 2: kadang orang yang paling percaya dengan barang, itu yang paling pandai cerita pasal dia |
+| 12:30 | Behind The Scenes | baju korang nampak senget bila pakai? / selalunya bukan badan yang senget. jahitan bahu yang lari |
+| 20:30 | Streetwear | kasut Converse yang semua orang kenal tu ada nama Chuck Taylor kat tepi. / Chuck Taylor tu bukan pereka. dia pemain bola keranjang yang jadi jurujual kasut tu.<br>↳ reply 1: dia jual sambil buat klinik bola keranjang. lama-lama nama dia terus masuk kat kasut<br>↳ reply 2: kadang orang yang paling percaya dengan barang, itu yang paling pandai cerita pasal dia<br>↳ reply 3: kasut pertama yang korang beli guna duit sendiri, kasut apa? |
 
 ## Isnin, 07 Dec 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 10:00 | Menswear | tuck in ke lepas? / polo je. tshirt lain cerita |
-| 12:30 | Behind The Scenes | sulaman kat dada vs print / sulaman tahan lama, print lebih bebas warna. dua2 ada tempat dia |
-| 20:30 | Fashion Threads | label 'pre-shrunk' kat baju tu maksud dia kain dah dikecutkan dulu masa proses kain. / supaya bila korang basuh kat rumah, saiz tak lari banyak |
+| 12:30 | Behind The Scenes | baju yang paling lama korang simpan walaupun dah tak muat. / sebab kenangan, atau sebab sayang duit? |
+| 20:30 | Fashion Threads | baju baru kecut lepas basuh pertama. / salah siapa? teka dulu<br>↳ reply 1: biasanya kain tak 'pre-shrunk'. maksud dia kain tak dikecutkan dulu masa proses. bukan salah mesin basuh korang.<br>↳ reply 2: pernah kena? baju apa? |
 
 ## Selasa, 08 Dec 2026
 
