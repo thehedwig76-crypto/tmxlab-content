@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari (8:30, 10:30, 12:30, 5:00, 8:30 malam). Tiada jualan, tiada sebut syarikat. Panduan: `STRATEGI.md`.
+5 post sehari (8:30, 10:30, 12:30, 5:00, 8:30 malam). Tiada jualan, tiada sebut syarikat. Panduan: `STRATEGI.md`. Audit: `AUDIT_LOG.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -24,7 +24,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:00 | Malaysia Threads | orang ofis, / benda pertama korang buat sampai meja kerja? kopi dulu ke buka email dulu? |
+| 10:00 | Malaysia Threads | orang ofis, / benda pertama korang buat sampai meja kerja? / kopi dulu ke buka email dulu? |
 | 12:30 | Behind The Scenes | jersi sublimation warna dia tak hilang walaupun basuh banyak kali / sebab dakwat dah jadi sebahagian dari kain, bukan lekat kat atas |
 | 20:30 | Fashion Threads | kenapa tee putih cepat kuning kat ketiak? / selalunya peluh dengan deodoran melekat kat kain. basuh cepat, jangan biar lama |
 
@@ -70,7 +70,7 @@
 | 17:00 | Fashion Threads | baju paling mahal dalam almari / selalunya yang paling jarang dipakai |
 | 20:30 | Menswear | polo yang ramai pakai pergi ofis tu asalnya baju tenis. / 1920an, pemain tenis René Lacoste rasa kemeja lengan panjang tak selesa nak main. dia buat baju kapas pique lengan pendek, kolar lembut.<br>↳ reply 1: logo buaya kat dada tu pun dari nama gelaran dia masa main tenis.<br>↳ reply 2: dari gelanggang tenis, sekarang jadi baju ofis. jauh perjalanan<br>↳ reply 3: korang pakai polo pergi kerja, atau polo untuk hujung minggu je? |
 
-## Selasa, 01 Dec 2026
+## Selasa, 1 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -80,7 +80,7 @@
 | 17:00 | Fashion Threads | seluar khaki / benda paling selamat lepas tee hitam |
 | 20:30 | Fashion Threads | tshirt asalnya baju dalam askar. / lepas perang, baru orang berani pakai kat luar. zaman tu dikira tak sopan.<br>↳ reply 1: sekarang ada orang pakai tshirt pergi kenduri. zaman berubah<br>↳ reply 2: benda apa yang korang pakai sekarang, orang tua dulu mesti tegur? |
 
-## Rabu, 02 Dec 2026
+## Rabu, 2 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -90,17 +90,17 @@
 | 17:00 | Fashion Threads | cotton 30s tu bukan 30% cotton / itu saiz benang. nombor besar, benang halus |
 | 20:30 | Usahawan Malaysia | aku masuk bidang ni dengan sijil kemahiran printing. / bukan jahit. bukan fesyen.<br>↳ reply 1: 2010, zaman offset. dari situ baru kenal kerja pembuatan.<br>↳ reply 2: orang tanya, tak ada background fesyen boleh ke buat baju?<br>↳ reply 3: boleh. tapi kena masuk betul-betul dalam bidang ni. bukan masuk sekejap ikut musim<br>↳ reply 4: korang sekarang kerja ikut bidang yang belajar dulu, atau lari terus? |
 
-## Khamis, 03 Dec 2026
+## Khamis, 3 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | naik LRT waktu puncak, berdiri rapat-rapat / baju warna apa paling selamat dari nampak peluh? |
 | 10:30 | Streetwear | outfit paling selamat dalam dunia: tee hitam, jeans, kasut putih. / kalau tak setuju, bagi versi korang |
-| 12:30 | Malaysia Threads | ofis korang bagi pakai tshirt tak? / boleh / tak boleh / boleh tapi orang pandang semacam |
+| 12:30 | Fashion Threads | ofis korang bagi pakai tshirt tak? / boleh / tak boleh / boleh tapi orang pandang semacam |
 | 17:00 | Fashion Threads | baju yang muat elok kat bahu / separuh kerja dah siap |
 | 20:30 | Fashion Threads | poket kecil dalam poket jeans tu sebenarnya untuk apa? / teka dulu sebelum baca reply<br>↳ reply 1: jawapan: jam poket. zaman dulu orang belum pakai jam tangan.<br>↳ reply 2: korang guna poket tu untuk apa sekarang? jujur |
 
-## Jumaat, 04 Dec 2026
+## Jumaat, 4 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -110,7 +110,7 @@
 | 17:00 | Fashion Threads | 'combed cotton' tu maksud dia serat pendek dah disikat keluar / kain lagi licin, kurang berbulu |
 | 20:30 | Behind The Scenes | sulaman logo kecil kat dada tu ada proses dia. / logo kena 'digitize' dulu. tukar jadi laluan jarum. mesin ikut laluan tu satu-satu.<br>↳ reply 1: logo yang nampak simple, kadang beribu jahitan.<br>↳ reply 2: sebab tu garis halus sangat susah nak sulam. benang tak boleh lukis garis nipis macam pen<br>↳ reply 3: korang lagi suka logo sulam atau logo print? |
 
-## Sabtu, 05 Dec 2026
+## Sabtu, 5 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -120,7 +120,7 @@
 | 17:00 | Fashion Threads | kemeja putih yang dah kekuningan / lebih baik rehatkan. bukan semua benda boleh diselamatkan |
 | 20:30 | Behind The Scenes | jersi warna penuh tu bukan dicat. / dakwat dicetak atas kertas dulu, lepas tu dipanaskan. dakwat jadi gas, terus masuk dalam benang.<br>↳ reply 1: sebab tu sublimation jalan atas polyester. atas kapas tak lekat elok<br>↳ reply 2: jersi team apa yang korang paling lama simpan? |
 
-## Ahad, 06 Dec 2026
+## Ahad, 6 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -130,17 +130,17 @@
 | 17:00 | Fashion Threads | jahitan double kat hujung lengan dan bawah baju tu bukan hiasan / dia yang buat hujung baju tak terlipat-lipat |
 | 20:30 | Streetwear | kasut Converse yang semua orang kenal tu ada nama Chuck Taylor kat tepi. / Chuck Taylor tu bukan pereka. dia pemain bola keranjang yang jadi jurujual kasut tu.<br>↳ reply 1: dia jual sambil buat klinik bola keranjang. lama-lama nama dia terus masuk kat kasut<br>↳ reply 2: kadang orang yang paling percaya dengan barang, itu yang paling pandai cerita pasal dia<br>↳ reply 3: kasut pertama yang korang beli guna duit sendiri, kasut apa? |
 
-## Isnin, 07 Dec 2026
+## Isnin, 7 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | balik kampung naik kereta 5 jam / baju apa korang pakai untuk perjalanan jauh? |
-| 10:30 | Menswear | tuck in ke lepas? / polo je. tshirt lain cerita |
+| 10:30 | Menswear | polo yang hujung bawah belakang dia lagi panjang dari depan / tu bukan silap potong. teka kenapa dulu<br>↳ reply 1: asal dia dari baju tenis. masa pukul bola badan membongkok, jadi belakang baju tak terkeluar dari seluar<br>↳ reply 2: orang panggil 'tennis tail'. sekarang pakai lepas pun dah biasa<br>↳ reply 3: polo korang ada 'ekor' belakang tak? cuba check |
 | 12:30 | Behind The Scenes | baju yang paling lama korang simpan walaupun dah tak muat. / sebab kenangan, atau sebab sayang duit? |
 | 17:00 | Fashion Threads | tee nipis putih pergi kerja / berani, tapi bahaya |
 | 20:30 | Fashion Threads | baju baru kecut lepas basuh pertama. / salah siapa? teka dulu<br>↳ reply 1: biasanya kain tak 'pre-shrunk'. maksud dia kain tak dikecutkan dulu masa proses. bukan salah mesin basuh korang.<br>↳ reply 2: pernah kena? baju apa? |
 
-## Selasa, 08 Dec 2026
+## Selasa, 8 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -150,27 +150,27 @@
 | 17:00 | Fashion Threads | label 'tagless' tu maksud saiz dicetak terus kat kain / tak ada label gatal kat tengkuk |
 | 20:30 | Behind The Scenes | satu helai baju siap jahit, belum tentu boleh keluar kilang.<br>↳ reply 1: kena lalu QC dulu. benang terjulur dipotong, jahitan diperiksa.<br>↳ reply 2: yang cacat diasingkan. jahit balik atau reject.<br>↳ reply 3: customer tak nampak semua ni. dorang cuma nampak baju dalam plastik |
 
-## Rabu, 09 Dec 2026
+## Rabu, 9 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | pergi pasar malam lepas maghrib / selipar, tee, seluar pendek. betul tak? |
 | 10:30 | Fashion Threads | berapa kali korang ulang baju sama dalam seminggu? / takde siapa perasan pun sebenarnya |
-| 12:30 | Malaysia Threads | baju gym dengan baju lepak / korang asingkan ke guna sama je? |
+| 12:30 | Fashion Threads | baju gym dengan baju lepak / korang asingkan ke guna sama je? |
 | 17:00 | Fashion Threads | baju print penuh depan belakang / cantik sekali pakai. lepas tu malu nak ulang |
 | 20:30 | Streetwear | jaket bomber asalnya untuk juruterbang. / kokpit kapal terbang dulu sejuk gila. jaket kena tebal, pendek supaya tak tersangkut masa duduk.<br>↳ reply 1: warna oren kat dalam jaket tu pun ada sebab. kalau terhempas, terbalikkan jaket supaya senang nampak<br>↳ reply 2: sekarang jadi jaket lepak. tak ramai tahu sejarah dia |
 
-## Khamis, 10 Dec 2026
+## Khamis, 10 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | majlis konvo, pakai jubah atas baju / baju dalam korang apa? panas gila |
-| 10:30 | Fashion Threads | warna apa korang paling banyak dalam almari? / hitam tak kira |
-| 12:30 | Fashion Threads | bila beli tee, tengok label kain dulu ke harga dulu? |
+| 10:30 | Fashion Threads | kenapa baju hitam nampak buat badan lagi kecil? / teka dulu sebelum baca reply<br>↳ reply 1: warna gelap serap cahaya. bayang kat tepi badan kurang nampak, jadi bentuk badan nampak rata dan kecil sikit<br>↳ reply 2: sebab tu tee hitam jadi baju 'selamat' ramai orang<br>↳ reply 3: korang ada berapa helai tee hitam sekarang? jujur |
+| 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description: / jenis kain, gsm, ukuran badan dalam cm. kalau tiga-tiga takde, tanya dulu sebelum checkout |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa / sebelah licin, sebelah lagi ada corak kecil macam sisik |
 | 20:30 | Fashion Threads | kenapa butang kemeja lelaki kat kanan, perempuan kat kiri? / satu teori: dulu wanita bangsawan dipakaikan baju oleh orang gaji. butang dibuat senang untuk orang yang berdiri depan dia.<br>↳ reply 1: teori je. tapi sampai sekarang kekal |
 
-## Jumaat, 11 Dec 2026
+## Jumaat, 11 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -180,7 +180,7 @@
 | 17:00 | Fashion Threads | polo dengan seluar track / bukan gaya. itu menyerah |
 | 20:30 | Behind The Scenes | laser cut tu potong kain guna cahaya panas. / untuk kain sintetik, tepi dia terus cair dan tertutup. tak berbulu macam potong gunting |
 
-## Sabtu, 12 Dec 2026
+## Sabtu, 12 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -190,17 +190,17 @@
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan / yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
 | 20:30 | Fashion Threads | bau kain baru kat kedai tu bukan bau kain asal. / itu bau bahan kemasan masa proses. sebab tu elok basuh dulu sebelum pakai |
 
-## Ahad, 13 Dec 2026
+## Ahad, 13 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | naik motor musim hujan, baju kena percik lumpur / korang bawa baju spare dalam beg? |
-| 10:30 | Menswear | kemeja, polo, tshirt / kalau kena pilih satu je untuk setahun, yang mana? |
+| 10:30 | Menswear | kemeja lengan panjang, lipat lengan sampai bawah siku je / lepas siku dah nampak macam baru habis angkat barang |
 | 12:30 | Streetwear | hoodie kat malaysia / pakai ke simpan je dalam almari tunggu travel? |
 | 17:00 | Fashion Threads | kasut putih bersih / naikkan semua outfit, walaupun baju biasa je |
 | 20:30 | Fashion Threads | saiz M satu brand, boleh jadi saiz L brand lain. / tak ada satu standard yang semua ikut. sebab tu carta saiz lagi penting dari huruf |
 
-## Isnin, 14 Dec 2026
+## Isnin, 14 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -210,27 +210,27 @@
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna / benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
 | 20:30 | Menswear | kolar polo yang menggulung lepas beberapa kali basuh. / selalunya sebab rib kolar nipis. bukan salah cara korang basuh |
 
-## Selasa, 15 Dec 2026
+## Selasa, 15 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | oversized dengan seluar ketat, atau oversized dengan seluar longgar? / korang team mana |
-| 10:30 | Fashion Threads | baju baru, basuh dulu ke terus pakai? / korang team mana |
+| 10:30 | Fashion Threads | kenapa kemeja baru ada kertas keras dengan pin kecil dalam lipatan? / teka dulu<br>↳ reply 1: supaya lipatan kekal kemas dalam stok dan masa hantar. kolar tak penyek<br>↳ reply 2: jadi bila buka, buang semua dulu. kadang ada pin terselit kat lengan<br>↳ reply 3: siapa pernah tercucuk pin baju baru? |
 | 12:30 | Usahawan Malaysia | soalan untuk owner brand baju / korang mula dengan design dulu atau kain dulu? |
 | 17:00 | Fashion Threads | satu baju bagus / lagi berbaloi dari tiga baju yang pakai sekali |
 | 20:30 | Behind The Scenes | kain dipotong berlapis-lapis sekali jalan. / sebab tu pattern kena tepat. silap sikit kat atas, semua lapis bawah ikut salah |
 
-## Rabu, 16 Dec 2026
+## Rabu, 16 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | seluar pendek pergi ofis / setuju ke tak? |
-| 10:30 | Malaysia Threads | hujung tahun ramai cuti / baju apa korang bawak bila travel? |
+| 10:30 | Fashion Threads | baju untuk travel, pilih kain yang tak cepat kedut / cvc atau campuran polyester lagi tahan dalam beg. kapas 100% selesa, tapi keluar beg macam kertas renyuk |
 | 12:30 | Behind The Scenes | sublimation boleh buat corak penuh satu baju / sebab tu jersi boleh warna-warni tanpa rasa berat |
 | 17:00 | Fashion Threads | sweater 'french terry' dalam dia ada gelung-gelung kecil / fleece pula gelung tu dah disikat jadi gebu |
 | 20:30 | Malaysia Threads | korang perasan tak, ramai penjawat awam pakai batik hari khamis? / dah jadi macam tradisi kat ofis kerajaan<br>↳ reply 1: korang ada baju batik kegemaran? |
 
-## Khamis, 17 Dec 2026
+## Khamis, 17 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -240,37 +240,37 @@
 | 17:00 | Fashion Threads | saiz yang betul / lagi penting dari brand apa korang pakai |
 | 20:30 | Behind The Scenes | benang pun ada nombor. / cotton 20s, 30s tu sebenarnya saiz benang. nombor besar, benang halus, kain lagi lembut dan nipis |
 
-## Jumaat, 18 Dec 2026
+## Jumaat, 18 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | sneaker putih ke hitam? |
+| 08:30 | Fashion Threads | beratur kat kaunter, orang depan pakai baju sama macam korang / tegur, senyum, atau buat-buat tak nampak? |
 | 10:30 | Fashion Threads | logo besar kat dada / atau takde langsung? korang pilih mana |
 | 12:30 | Fashion Threads | cotton 100% ke cvc? / cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | 'enzyme wash' kat label tu maksud kain dibasuh dengan enzim / supaya rasa lembut dari hari pertama |
 | 20:30 | Fashion Threads | kenapa tee hitam lama-lama jadi kelabu? / pewarna kat permukaan benang luntur sikit-sikit setiap kali basuh dan kena matahari<br>↳ reply 1: basuh terbalik, jemur kat teduh. lambat sikit pudar |
 
-## Sabtu, 19 Dec 2026
+## Sabtu, 19 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | lengan pendek ke panjang untuk kerja? |
+| 08:30 | Fashion Threads | masuk meeting, baru perasan label baju terkeluar kat tengkuk dari pagi / siapa pernah? berapa jam baru perasan |
 | 10:30 | Menswear | satu warna polo yang semua lelaki patut ada / korang undi warna apa? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju / orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua / bukan malas. itu strategi |
 | 20:30 | Malaysia Threads | cekak musang ke teluk belanga? / cekak musang ada kolar tegak. teluk belanga leher bulat, tepi dia bersulam tulang belut.<br>↳ reply 1: korang team mana? |
 
-## Ahad, 20 Dec 2026
+## Ahad, 20 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | polo maroon, coffee, atau putih / kalau kena pilih satu, korang ambil yang mana? |
 | 10:30 | Streetwear | share outfit korang hari ni / tak kisah brand apa |
-| 12:30 | Fashion Threads | warna baju yang korang rasa paling 'selamat' untuk semua majlis? |
+| 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang / kemas, tapi tak nampak macam salah masuk majlis malam |
 | 17:00 | Fashion Threads | potongan 'drop shoulder' tu jahitan bahu jatuh bawah sikit dari bahu sebenar / sebab tu oversized nampak santai |
 | 20:30 | Fashion Threads | huruf YKK kat zip beg dan jaket tu nama syarikat Jepun. / Yoshida Kogyo Kabushikigaisha. dari zip kecil, jadi nama yang ada kat merata dunia |
 
-## Isnin, 21 Dec 2026
+## Isnin, 21 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -280,17 +280,17 @@
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut / rosakkan outfit yang dah elok |
 | 20:30 | Streetwear | tee oversized guna kain lebih banyak dari tee biasa. / badan lebar, lengan labuh. itu sebab dia jatuh santai kat badan |
 
-## Selasa, 22 Dec 2026
+## Selasa, 22 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | korang kenal brand lokal dari mana? / threads, tiktok, ig, atau kawan? |
-| 10:30 | Malaysia Threads | tee cropped bukan pendek sangat / hujung dia jatuh kat pinggang seluar. tu je |
+| 10:30 | Streetwear | tee cropped bukan pendek sangat / hujung dia jatuh kat pinggang seluar. tu je |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari? / ukur baju yang paling muat kat rumah, banding dengan carta saiz dulu |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh / biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
 | 20:30 | Menswear | kain pique polo ada tekstur macam jaring kecil. / sebab tu polo lagi bernafas dari kemeja biasa |
 
-## Rabu, 23 Dec 2026
+## Rabu, 23 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -300,7 +300,7 @@
 | 17:00 | Fashion Threads | oversized ke regular fit / korang team mana |
 | 20:30 | Menswear | tali leher asal dari askar Croatia. / dorang ikat kain kat leher. orang Perancis nampak, panggil 'cravat'<br>↳ reply 1: dari kain askar, jadi wajib dalam interview |
 
-## Khamis, 24 Dec 2026
+## Khamis, 24 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -310,7 +310,7 @@
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan / rendam dengan sikit baking soda sebelum basuh |
 | 20:30 | Fashion Threads | kemeja flannel asal dipakai pekerja ladang. / kain tebal, panas, tahan lasak. sekarang jadi baju lepak |
 
-## Jumaat, 25 Dec 2026
+## Jumaat, 25 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -320,7 +320,7 @@
 | 17:00 | Fashion Threads | tuck in tee / boleh ke tak boleh |
 | 20:30 | Fashion Threads | perkataan 'denim' asal dari 'de Nîmes'. / maksud dia 'dari Nîmes', satu bandar kat Perancis yang buat kain tu |
 
-## Sabtu, 26 Dec 2026
+## Sabtu, 26 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -330,7 +330,7 @@
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas / bergantung pada jenis kapas dan tenunan dia |
 | 20:30 | Fashion Threads | perkataan 'jeans' pula dikatakan asal dari Genoa, Itali. / kelasi kat situ pakai seluar kain tebal. orang Perancis panggil bandar tu Gênes |
 
-## Ahad, 27 Dec 2026
+## Ahad, 27 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -340,7 +340,7 @@
 | 17:00 | Fashion Threads | almari dah penuh / tapi rasa takde baju nak pakai. kenapa ye |
 | 20:30 | Fashion Threads | baju tahan lama bukan sebab kain mahal je. / jahitan, benang, cara basuh, cara jemur. semua main peranan |
 
-## Isnin, 28 Dec 2026
+## Isnin, 28 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -350,7 +350,7 @@
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada / aku undi tee hitam tebal |
 | 20:30 | Behind The Scenes | baju dalam plastik semua nampak sama saiz lipatan dia. / sebab lipat ikut papan lipat. belakang atas, lengan masuk, lipat tiga |
 
-## Selasa, 29 Dec 2026
+## Selasa, 29 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -360,7 +360,7 @@
 | 17:00 | Fashion Threads | pique tu tenunan polo yang ada tekstur kecil2 macam jaring / sebab tu polo nampak lain dari tshirt biasa |
 | 20:30 | Malaysia Threads | kain pelikat yang orang kita pakai pergi surau tu, nama dia dikatakan dari Pulicat. / satu pekan kat pantai India yang dulu terkenal dengan kain tenun.<br>↳ reply 1: dari pelabuhan India, jadi kain wajib kat rumah orang Malaysia<br>↳ reply 2: korang ada kain pelikat kegemaran? corak apa? |
 
-## Rabu, 30 Dec 2026
+## Rabu, 30 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
@@ -370,11 +370,11 @@
 | 17:00 | Fashion Threads | pengering panas tu musuh kain kapas / mengecut. jemur je kalau boleh |
 | 20:30 | Fashion Threads | tahun ni dah nak habis. / satu baju yang korang paling banyak pakai tahun ni, baju apa? |
 
-## Khamis, 31 Dec 2026
+## Khamis, 31 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | harga tee berapa yang korang rasa berbaloi? |
+| 08:30 | Fashion Threads | sebelum tahun baru, keluarkan baju yang setahun tak pakai / 12 bulan tak sentuh, tahun depan pun takkan pakai |
 | 10:30 | Usahawan Malaysia | soalan untuk yang ada bisnes sendiri: / satu benda korang nak buat lain tahun depan? |
 | 12:30 | Fashion Threads | malam tahun baru / korang pakai santai ke kemas? |
 | 17:00 | Fashion Threads | seluar baggy dengan tee fit / atau seluar slim dengan tee oversized? |
