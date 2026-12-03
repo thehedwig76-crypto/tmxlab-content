@@ -75,3 +75,9 @@ Post engagement tinggi dari owner/kilang Malaysia (cth. 'saya nak designkan send
 - Gambar kerja sebenar hampir dalam semua post yang menang.
 - Tanya pendapat dengan ikhlas.
 JANGAN reka cerita peribadi/diari Hasnan (cth. 'harini job x banyak') — guna gaya, bukan peristiwa palsu.
+
+## Campuran topik (3 Dis): bukan semua pasal baju
+Gaya penulisan (Lamani + human touch) kekal. Topik dipelbagaikan ke BRAND & BISNES:
+- 10:30 = soalan/pendapat bisnes & branding untuk owner brand (tag Business Threads / Usahawan Malaysia).
+- 8:30 malam = siri berselang: siri BRAND (logo bukan brand, nama brand, customer pertama, founder muncul, hero product, customer setia, layan complain, target customer, review jujur, konsisten vs viral; tagline 'brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝') dan siri PRODUCTION pakaian.
+- 8:30 / 12:30 / 5:00 = tips & pendapat pakaian harian (paling kuat dalam data).
