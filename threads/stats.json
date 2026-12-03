@@ -219,6 +219,17 @@
    "views": 609
   },
   {
+   "likes": 3,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "cotton 30s tu bukan 30% cotton\n\nitu saiz benang. nombor besar, benang halus",
+   "time": "2026-12-02T10:39:31+0000",
+   "views": 579
+  },
+  {
    "likes": 2,
    "quotes": 0,
    "replies": 0,
@@ -254,17 +265,6 @@
   {
    "likes": 3,
    "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "cotton 30s tu bukan 30% cotton\n\nitu saiz benang. nombor besar, benang halus",
-   "time": "2026-12-02T10:39:31+0000",
-   "views": 470
-  },
-  {
-   "likes": 3,
-   "quotes": 0,
    "replies": 2,
    "reposts": 0,
    "shares": 0,
@@ -283,17 +283,6 @@
    "text": "soalan untuk yang pernah tempah baju event\n\napa yang paling menyusahkan masa tempah?",
    "time": "2026-11-24T09:38:44+0000",
    "views": 404
-  },
-  {
-   "likes": 6,
-   "quotes": 0,
-   "replies": 1,
-   "reposts": 1,
-   "shares": 0,
-   "tag": "Usahawan Malaysia",
-   "text": "15 tahun buat baju untuk brand orang.\nJersi family day, uniform syarikat, t-shirt event.\n\nSekarang buat untuk brand send",
-   "time": "2026-11-06T00:32:19+0000",
-   "views": 400
   },
   {
    "likes": 5,
@@ -338,11 +327,21 @@
    "text": "hujung minggu macam ni\n\nkorang beli baju online ke jalan mall?",
    "time": "2026-11-15T04:30:49+0000",
    "views": 295
+  },
+  {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "seluar khaki\n\nbenda paling selamat lepas tee hitam",
+   "time": "2026-12-01T09:48:17+0000",
+   "views": 278
   }
  ],
- "account_views_30d": 30110,
+ "account_views_30d": 30707,
  "account_views_daily": {
-  "2026-11-02": 0,
   "2026-11-03": 0,
   "2026-11-04": 0,
   "2026-11-05": 913,
@@ -372,7 +371,8 @@
   "2026-11-29": 409,
   "2026-11-30": 793,
   "2026-12-01": 631,
-  "2026-12-02": 587
+  "2026-12-02": 938,
+  "2026-12-03": 246
  },
  "followers": 24,
  "posts": {
@@ -572,7 +572,7 @@
    "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "nak buat brand baju tapi takut stok tak habis?\n\nramai start dengan kuantiti keci",
-   "views": 31
+   "views": 32
   },
   "2026-11-28_2030": {
    "likes": 0,
@@ -671,7 +671,7 @@
    "shares": 0,
    "tag": "Menswear",
    "text": "polo yang ramai pakai pergi ofis tu asalnya baju tenis.\n\n1920an, pemain tenis Re",
-   "views": 215
+   "views": 216
   },
   "2026-12-01_0830": {
    "likes": 0,
@@ -737,7 +737,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "pergi kenduri kahwin, parking jauh, jalan 10 minit tengah panas\n\nbaju melayu ke ",
-   "views": 29
+   "views": 30
   },
   "2026-12-02_1030": {
    "likes": 0,
@@ -748,7 +748,7 @@
    "shares": 0,
    "tag": "Malaysia Threads",
    "text": "jemur baju musim hujan.\n\nkorang team kipas, team jemur dalam rumah, atau team do",
-   "views": 14
+   "views": 16
   },
   "2026-12-02_1230": {
    "likes": 0,
@@ -759,7 +759,7 @@
    "shares": 0,
    "tag": "Behind The Scenes",
    "text": "warna baju kat gambar online, dengan bila sampai rumah.\n\npernah kena 'tipu' warn",
-   "views": 129
+   "views": 130
   },
   "2026-12-02_1700": {
    "likes": 3,
@@ -770,7 +770,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "cotton 30s tu bukan 30% cotton\n\nitu saiz benang. nombor besar, benang halus",
-   "views": 470
+   "views": 579
   },
   "2026-12-02_2030": {
    "likes": 0,
@@ -781,8 +781,63 @@
    "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "aku masuk bidang ni dengan sijil kemahiran printing.\n\nbukan jahit. bukan fesyen.",
-   "views": 89
+   "views": 91
+  },
+  "2026-12-03_0830": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "naik LRT waktu puncak, berdiri rapat-rapat\n\nbaju warna apa paling selamat dari n",
+   "views": 9
+  },
+  "2026-12-03_1030": {
+   "likes": 4,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Streetwear",
+   "text": "outfit paling selamat dalam dunia: tee hitam, jeans, kasut putih.\n\nkalau tak set",
+   "views": 197
+  },
+  "2026-12-03_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "ofis korang bagi pakai tshirt tak?\n\nboleh / tak boleh / boleh tapi orang pandang",
+   "views": 63
+  },
+  "2026-12-03_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "baju yang muat elok kat bahu\n\nseparuh kerja dah siap",
+   "views": 156
+  },
+  "2026-12-03_2030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "series": true,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "poket kecil dalam poket jeans tu sebenarnya untuk apa?\n\nteka dulu sebelum baca r",
+   "views": 44
   }
  },
- "updated": "2026-12-02T17:31:46.437251+00:00"
+ "updated": "2026-12-03T17:37:50.759301+00:00"
 }
