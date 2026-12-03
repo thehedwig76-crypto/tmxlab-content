@@ -34,3 +34,22 @@ Corak: post yang BAGI sesuatu (jawapan masalah baju harian, ilmu kain, pendapat 
 Hipotesis: purata 10:30 naik dari 57 ke 150+ view. Semak pada audit 9 & 11 Dis.
 
 **Perlu dari Hasnan**: cerita sebenar untuk formula 'keputusan aku' / 'benda kecil dalam kilang' (post suara orang dalam dulu dapat 1–2K view).
+
+## 3 Dis 2026 (Khamis)
+
+**Angka utama** (stats.json, kemas kini 2 Dis)
+- View 30 hari: 30,110 (naik dari 29,332, kembali atas 30K).
+- Harian: 1 Dis 631, 2 Dis 587. Masih ~60% dari sasaran 1,000.
+- Follower: 24 (tiada perubahan).
+
+**Post 2 Dis**: terbaik = 'cotton 30s tu bukan 30% cotton' 470 view, 3 like (17:00, ilmu kain). Seterusnya warna online vs sampai rumah 129 (12:30). Terburuk = poll jemur musim hujan 14 (10:30), kenduri baju melayu/kemeja 29 (08:30). Siri 'sijil printing' 89 view, 4 reply (semua reply sendiri).
+Corak sama macam audit 2 Dis: ilmu kain/tips menang, soalan kosong kalah. Slot 17:00 kekal paling kuat (3 hari berturut 250+).
+
+**Perubahan dari sesi lain pagi 3 Dis** (bukan dari audit ni): siri malam ala Lamani (production + brand berselang, tag Business Threads), gaya 'human touch' (rojak, singkatan, emoji 1–2), sokongan post bergambar (`image`), dan 10:30 jadi soalan bisnes/branding. Ini menggantikan eksperimen 10:30 'teka dulu' dari audit 2 Dis.
+Risiko: data setakat ni, soalan bisnes/owner brand di 10:30 paling lemah (purata 57, Usahawan Malaysia 90). Audit akan pantau 10:30 bawah tag Business Threads; jika purata 4–8 Dis masih bawah 100, cadang tukar 10:30 ke ilmu/tips.
+
+**Apa diubah**
+- Slot 08:30 (4, 5, 7, 8, 10 Dis): kekal 'saat Malaysia' tapi tambah satu tips/jawapan sebelum soalan (lama disimpan dalam simpanan.json). Data 08:30 soalan semata: 119 dan 29 view.
+- Hipotesis: 08:30 'situasi + tips + soalan' naik ke 150+ view. Bandingkan 6 & 9 Dis (kekal soalan semata) dengan 5 hari yang diubah.
+
+**Perlu dari Hasnan**: masih tunggu cerita sebenar untuk suara 'aku' (soalan dah dihantar 2 Dis). Gambar kerja sebenar untuk post 📷 (sistem dah sokong).

@@ -104,7 +104,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | hujan lebat, baju dah sidai 3 hari tak kering / korang buat apa? jujur |
+| 08:30 | Fashion Threads | hujan lebat, baju dah sidai 3 hari tak kering / bau apek tu datang dari kain yang lembap terlalu lama. jarakkan baju masa sidai, pasang kipas. angin lagi penting dari panas / korang buat apa? jujur |
 | 10:30 | Business Threads | logo cantik x jual barang.. barang bagus yang jual logo. / setuju? |
 | 12:30 | Behind The Scenes | leher tee korang cepat longgar? / teka sebab dia dulu sebelum tengok reply<br>↳ 2/2: selalunya rib kolar nipis atau jahitan longgar. bukan salah cara korang basuh. |
 | 17:00 | Fashion Threads | 'combed cotton' tu maksud dia serat pendek dah disikat keluar / kain lagi licin, kurang berbulu |
@@ -114,7 +114,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | makan nasi kandar pakai baju putih / berani ke? |
+| 08:30 | Fashion Threads | makan nasi kandar pakai baju putih.. berani ke? / kalau kena kuah, jangan gosok. tekan dengan tisu, bilas air sejuk dari belakang kain. air panas buat kesan kunyit lagi melekat 🥲 |
 | 10:30 | Usahawan Malaysia | customer pertama korang datang dari mana? / kawan, family, atau orang x kenal langsung? jujur 😂 |
 | 12:30 | Fashion Threads | tee hitam yang dah pudar jadi kelabu / buang ke simpan buat baju tidur? |
 | 17:00 | Fashion Threads | kemeja putih yang dah kekuningan / lebih baik rehatkan. bukan semua benda boleh diselamatkan |
@@ -134,7 +134,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | balik kampung naik kereta 5 jam / baju apa korang pakai untuk perjalanan jauh? |
+| 08:30 | Fashion Threads | balik kampung naik kereta 5 jam / tee kapas longgar + seluar yang ada stretch sikit. jeans keras duduk 5 jam memang seksa 😅 / korang pakai apa untuk perjalanan jauh? |
 | 10:30 | Usahawan Malaysia | satu benda yang buat korang repeat beli dari brand yang sama? |
 | 12:30 | Behind The Scenes | baju yang paling lama korang simpan walaupun dah tak muat. / sebab kenangan, atau sebab sayang duit? |
 | 17:00 | Fashion Threads | tee nipis putih pergi kerja / berani, tapi bahaya |
@@ -144,7 +144,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | ofis aircond 16 darjah, luar 35 darjah / korang simpan jaket kat ofis tak? |
+| 08:30 | Fashion Threads | ofis aircond 16 darjah, luar 35 darjah / trick dia lapisan nipis, bukan satu baju tebal. senang buka bila keluar panas / korang simpan jaket kat ofis tak? |
 | 10:30 | Business Threads | review 5 bintang penuh, atau review 4 bintang yang jujur.. / mana lagi korang percaya? |
 | 12:30 | Behind The Scenes | laser cut boleh tebuk corak kat kain / tapi untuk tee harian, simple je cukup |
 | 17:00 | Fashion Threads | label 'tagless' tu maksud saiz dicetak terus kat kain / tak ada label gatal kat tengkuk |
@@ -164,7 +164,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | majlis konvo, pakai jubah atas baju / baju dalam korang apa? panas gila |
+| 08:30 | Fashion Threads | majlis konvo, pakai jubah atas baju.. panas gila / baju dalam paling selamat: kapas atau linen warna cerah. polyester bawah jubah memang mandi peluh / korang dulu pakai apa? |
 | 10:30 | Business Threads | packaging cantik tu penting ke.. atau membazir je? |
 | 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description: / jenis kain, gsm, ukuran badan dalam cm. kalau tiga-tiga takde, tanya dulu sebelum checkout |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa / sebelah licin, sebelah lagi ada corak kecil macam sisik |
