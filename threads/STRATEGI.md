@@ -52,3 +52,15 @@ Data 23–29 Nov: view ok (sampai 730) tapi hampir tiada like/reply dari orang l
 4. Kenyataan untuk dibantah: "brand kecil kena viral dulu baru laku. setuju?"
 5. Cerita/sejarah mesti tutup dengan soalan peribadi untuk pembaca ("kasut pertama korang beli guna duit sendiri?").
 Elak: fakta lengkap tanpa soalan, soalan umum terlalu luas.
+
+## Format siri ala @lamanisgm (mula 5 Dis, slot 8:30 malam, tag Business Threads)
+Dibaca 3 Dis: setiap siri 6–8 bahagian, satu topik production untuk owner brand.
+1. Post utama: senario sakit owner brand (2–3 ayat pendek) + "cerita penuh di bawah 👇" / emoji 🤔.
+2. Senario: ayat pendek berbaris ("sampel cantik. bulk sampai. ...").
+3. Punca teknikal sebenar.
+4. Nama proses industri (shrinkage test, dye lot, tech pack...).
+5. Contoh nombor ("katakan...") — hipotetikal, jelas ditanda.
+6. "best kan kalau..." / cara elak.
+7. Pengajaran + tagline tetap: "Buat betul dari awal. Baru boleh pergi jauh."
+Beza dengan Lamani: tiada CTA/jualan, tiada sebut syarikat, tiada cerita klien rekaan (guna senario umum).
+Nota: view setiap siri Lamani ~170–360; kekuatan mereka = konsisten satu niche + perbualan, bukan view per post.
