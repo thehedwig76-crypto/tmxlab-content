@@ -188,7 +188,7 @@
 | 10:30 | Fashion Threads | orang beli baju bukan beli kain / dorang beli rasa bila pakai |
 | 12:30 | Behind The Scenes | benda orang kilang paling tak suka / benang terjulur yang terlepas QC. sebab tu QC kena teliti |
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan / yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
-| 20:30 | Fashion Threads | bau kain baru kat kedai tu bukan bau kain asal. / itu bau bahan kemasan masa proses. sebab tu elok basuh dulu sebelum pakai |
+| 20:30 | Business Threads | customer beli saiz L. muat elok. / repeat order saiz L.. ketat kat dada 😅 / baju sama, saiz sama. apa jadi? 👇<br>↳ 2/5: ni biasa jadi bila tukar kilang, atau kilang tukar pattern. setiap kilang ada carta saiz dia sendiri. L kilang A x semestinya L kilang B.<br>↳ 3/5: orang production panggil grading. cara besarkan & kecilkan pattern dari satu saiz ke saiz lain. kalau grading x sekata, saiz tengah ok.. tapi saiz hujung lari.<br>↳ 4/5: cara elak: simpan carta saiz sendiri. ukur dada, panjang, lengan untuk SETIAP saiz. bagi kilang, minta dorang ikut tu. bukan ikut carta dorang.<br>↳ 5/5: customer x kisah kilang mana buat. dorang cuma nak L hari ni sama dengan L tahun lepas. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Ahad, 13 Dec 2026
 
@@ -198,7 +198,7 @@
 | 10:30 | Menswear | kemeja lengan panjang, lipat lengan sampai bawah siku je / lepas siku dah nampak macam baru habis angkat barang |
 | 12:30 | Streetwear | hoodie kat malaysia / pakai ke simpan je dalam almari tunggu travel? |
 | 17:00 | Fashion Threads | kasut putih bersih / naikkan semua outfit, walaupun baju biasa je |
-| 20:30 | Fashion Threads | saiz M satu brand, boleh jadi saiz L brand lain. / tak ada satu standard yang semua ikut. sebab tu carta saiz lagi penting dari huruf |
+| 20:30 | Business Threads | baju baru. pakai 3-4 kali.. / kolar dah mula menggulung, macam nak senyum 😂 / sape relate?<br>↳ 2/5: kolar tee tu namanya rib. kain rib ni yang kena tarik setiap kali sarung baju. rib nipis atau kurang getah, cepat lembik.<br>↳ 3/5: satu lagi punca, jahitan kolar terlalu tegang atau terlalu longgar. terlalu tegang, kolar berombak. terlalu longgar, kolar terbuka luas.<br>↳ 4/5: cara check masa beli: tarik kolar perlahan, lepas. kalau dia kembali ke bentuk asal laju, ok. kalau dia lambat atau terus kembang.. hmm 🤔<br>↳ 5/5: kolar ni benda kecik. tapi orang tengok muka kita, kolar tu dekat dengan muka. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Isnin, 14 Dec 2026
 
@@ -208,7 +208,7 @@
 | 10:30 | Brand Lokal Malaysia | brand lokal mahal ke brand luar murah sangat? / nak dengar pendapat |
 | 12:30 | Usahawan Malaysia | kenapa harga baju lokal berbeza2 / kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna / benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
-| 20:30 | Menswear | kolar polo yang menggulung lepas beberapa kali basuh. / selalunya sebab rib kolar nipis. bukan salah cara korang basuh |
+| 20:30 | Business Threads | logo kecik kat dada. huruf halus. cantik dalam design. / sulam siap.. huruf jadi bersepah macam cacing 🥲 / kenapa jadi macam ni?<br>↳ 2/5: benang sulam ada saiz dia. benang x boleh lukis garis nipis macam pen. huruf terlalu kecik, benang bertindih, jadi kabur.<br>↳ 3/5: logo kena 'digitize' dulu. dalam tu ditentukan arah jahitan, kepadatan, jenis jahitan. digitize cincai, logo cantik pun jadi x jadi.<br>↳ 4/5: tips: huruf jangan terlalu halus. garis jangan terlalu nipis. kalau logo banyak detail, minta sampel sulam dulu sebelum bulk.<br>↳ 5/5: kadang logo ringkas yang paling lama orang ingat 😄 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Selasa, 15 Dec 2026
 
@@ -218,7 +218,7 @@
 | 10:30 | Fashion Threads | kenapa kemeja baru ada kertas keras dengan pin kecil dalam lipatan? / teka dulu<br>↳ 2/4: supaya lipatan kekal kemas dalam stok dan masa hantar. kolar tak penyek<br>↳ 3/4: jadi bila buka, buang semua dulu. kadang ada pin terselit kat lengan<br>↳ 4/4: siapa pernah tercucuk pin baju baru? |
 | 12:30 | Usahawan Malaysia | soalan untuk owner brand baju / korang mula dengan design dulu atau kain dulu? |
 | 17:00 | Fashion Threads | satu baju bagus / lagi berbaloi dari tiga baju yang pakai sekali |
-| 20:30 | Behind The Scenes | kain dipotong berlapis-lapis sekali jalan. / sebab tu pattern kena tepat. silap sikit kat atas, semua lapis bawah ikut salah |
+| 20:30 | Business Threads | sehelai tee, korang rasa kos dia pergi mana je? / jom kira sama-sama 🧮<br>↳ 2/5: katakan je ni contoh (bukan harga sebenar mana-mana kilang): kain + rib: RM12 potong, jahit, finishing: RM8 print/sulam: RM4 label, tag, plastik: RM2<br>↳ 3/5: dah RM26. belum masuk sampel, kos setup, reject, penghantaran, gambar produk, iklan, platform fee.. baru la nampak kenapa harga jual x boleh RM30 😅<br>↳ 4/5: ramai brand baru set harga ikut 'harga pasaran'. lepas jual baru perasan.. untung tinggal sikit sangat.<br>↳ 5/5: so kira kos dulu, baru tetapkan harga. bukan terbalik. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Rabu, 16 Dec 2026
 
@@ -228,7 +228,7 @@
 | 10:30 | Fashion Threads | baju untuk travel, pilih kain yang tak cepat kedut / cvc atau campuran polyester lagi tahan dalam beg. kapas 100% selesa, tapi keluar beg macam kertas renyuk |
 | 12:30 | Behind The Scenes | sublimation boleh buat corak penuh satu baju / sebab tu jersi boleh warna-warni tanpa rasa berat |
 | 17:00 | Fashion Threads | sweater 'french terry' dalam dia ada gelung-gelung kecil / fleece pula gelung tu dah disikat jadi gebu |
-| 20:30 | Malaysia Threads | korang perasan tak, ramai penjawat awam pakai batik hari khamis? / dah jadi macam tradisi kat ofis kerajaan<br>↳ 2/2: korang ada baju batik kegemaran? |
+| 20:30 | Business Threads | label tulis cotton. / pakai tengah hari.. panas gila, peluh x serap 🥵 / kenapa?<br>↳ 2/5: check balik label tu. ada nombor peratus tak? 'cotton' kadang-kadang maksud campuran. contoh CVC: kapas campur polyester.<br>↳ 3/5: campuran ada kelebihan dia.. kurang kedut, warna lagi tahan. tapi makin banyak polyester, makin kurang serap peluh.<br>↳ 4/5: so bila beli, tengok peratus. 100% cotton, 60/40, 80/20.. semua rasa lain kat badan.<br>↳ 5/5: x ada yang salah. cuma kena pilih ikut nak pakai buat apa 👍 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Khamis, 17 Dec 2026
 
@@ -238,7 +238,7 @@
 | 10:30 | Streetwear | streetwear tu pasal baju ke pasal attitude? |
 | 12:30 | Malaysia Threads | baju raya 2027 / korang jenis tempah awal atau last minute? |
 | 17:00 | Fashion Threads | saiz yang betul / lagi penting dari brand apa korang pakai |
-| 20:30 | Behind The Scenes | benang pun ada nombor. / cotton 20s, 30s tu sebenarnya saiz benang. nombor besar, benang halus, kain lagi lembut dan nipis |
+| 20:30 | Business Threads | brand baru. buat 300 helai. S, M, L, XL, 2XL. sama banyak setiap saiz. / 3 bulan lepas.. M & L habis. S dengan 2XL penuh stor 🥲<br>↳ 2/5: ni silap yang sangat biasa. saiz laku x pernah sama rata. kebanyakan pembeli berkumpul kat saiz tengah.<br>↳ 3/5: orang production panggil size ratio. contoh: S 1, M 3, L 3, XL 2, 2XL 1. angka tu ikut siapa customer korang, bukan ikut teka.<br>↳ 4/5: cara dapat angka sendiri: tengok data jualan lepas. tanya dalam group customer. buat pre-order kecil dulu.<br>↳ 5/5: stok tersangkut = duit tersangkut. saiz yang betul selamatkan cash flow 💸 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Jumaat, 18 Dec 2026
 
@@ -248,7 +248,7 @@
 | 10:30 | Fashion Threads | logo besar kat dada / atau takde langsung? korang pilih mana |
 | 12:30 | Fashion Threads | cotton 100% ke cvc? / cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | 'enzyme wash' kat label tu maksud kain dibasuh dengan enzim / supaya rasa lembut dari hari pertama |
-| 20:30 | Fashion Threads | kenapa tee hitam lama-lama jadi kelabu? / pewarna kat permukaan benang luntur sikit-sikit setiap kali basuh dan kena matahari<br>↳ 2/2: basuh terbalik, jemur kat teduh. lambat sikit pudar |
+| 20:30 | Business Threads | baju dah sampai kat customer. / gambar pertama dia hantar.. benang terjulur kat bahu 🙈 / benda kecik, tapi rasa malu dia lain macam.<br>↳ 2/5: benang terjulur, jahitan langkau, kotoran kapur, label senget. semua ni benda kecik. tapi customer nampak semua tu dulu, sebelum dia nampak design.<br>↳ 3/5: sebab tu QC kena ada senarai semak. bukan sekadar 'tengok-tengok ok'. setiap helai, setiap titik yang sama.<br>↳ 4/5: contoh senarai mudah: benang dipotong. jahitan bahu & sisi. ukuran dada & panjang. print/sulam. label. kotoran. lipat.<br>↳ 5/5: customer x nampak berapa susah buat baju. dia cuma nampak baju dalam plastik. so plastik tu kena perfect 😄 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Sabtu, 19 Dec 2026
 
@@ -258,7 +258,7 @@
 | 10:30 | Menswear | satu warna polo yang semua lelaki patut ada / korang undi warna apa? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju / orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua / bukan malas. itu strategi |
-| 20:30 | Malaysia Threads | cekak musang ke teluk belanga? / cekak musang ada kolar tegak. teluk belanga leher bulat, tepi dia bersulam tulang belut.<br>↳ 2/2: korang team mana? |
+| 20:30 | Business Threads | deposit dah bayar. seminggu.. dua minggu.. senyap 😶 / owner brand mula overthinking.<br>↳ 2/5: selalunya bukan sebab kilang lari. kilang tengah kejar job lain, atau tunggu kain. tapi senyap tu yang buat orang risau.<br>↳ 3/5: cara elak dari awal: setuju 'checkpoint' sebelum bayar. contoh: kain sampai. mula potong. separuh siap jahit. QC. siap.<br>↳ 4/5: minta gambar ringkas setiap checkpoint. x perlu hari-hari. cukup bila sampai setiap tahap.<br>↳ 5/5: jelas dari awal = kurang drama kemudian 🤝 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Ahad, 20 Dec 2026
 
@@ -268,7 +268,7 @@
 | 10:30 | Streetwear | share outfit korang hari ni / tak kisah brand apa |
 | 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang / kemas, tapi tak nampak macam salah masuk majlis malam |
 | 17:00 | Fashion Threads | potongan 'drop shoulder' tu jahitan bahu jatuh bawah sikit dari bahu sebenar / sebab tu oversized nampak santai |
-| 20:30 | Fashion Threads | huruf YKK kat zip beg dan jaket tu nama syarikat Jepun. / Yoshida Kogyo Kabushikigaisha. dari zip kecil, jadi nama yang ada kat merata dunia |
+| 20:30 | Business Threads | gambar produk cantik gila. lighting studio. / customer terima.. "eh warna lain" 😅 / sape pernah kena complain macam ni?<br>↳ 2/5: lampu studio, kamera, filter.. semua boleh ubah warna. kain hitam nampak lagi pekat. warna earth tone boleh lari jadi lain.<br>↳ 3/5: tips: ambil satu gambar bawah cahaya siang biasa. letak dalam gambar produk sebagai 'warna sebenar'.<br>↳ 4/5: customer lagi hargai jujur dari gambar yang terlalu cantik. return barang lagi mahal dari ambil satu gambar tambahan.<br>↳ 5/5: jual baju yang sampai, bukan gambar yang lawa 😄 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Isnin, 21 Dec 2026
 
@@ -278,7 +278,7 @@
 | 10:30 | Usahawan Malaysia | buat brand ni macam tanam pokok / tak boleh tarik supaya cepat besar |
 | 12:30 | Streetwear | tee basic tu macam nasi putih / tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut / rosakkan outfit yang dah elok |
-| 20:30 | Streetwear | tee oversized guna kain lebih banyak dari tee biasa. / badan lebar, lengan labuh. itu sebab dia jatuh santai kat badan |
+| 20:30 | Business Threads | brand baru nak launch. / 12 design sekali gus. sebab nak nampak 'penuh' 🤩 / betul ke strategi ni?<br>↳ 2/5: 12 design x 5 saiz x 2 warna = 120 jenis stok. setiap satu kena MOQ, kena sampel, kena gambar. modal pecah merata.<br>↳ 3/5: selalunya, 2-3 design je yang betul-betul laku. yang lain duduk diam dalam stor.<br>↳ 4/5: cara lain: mula dengan 2-3 design. tengok mana laku. repeat yang laku. baru tambah design baru sikit-sikit.<br>↳ 5/5: x salah nampak kecik masa mula. yang penting stok bergerak 🔄 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Selasa, 22 Dec 2026
 
@@ -288,7 +288,7 @@
 | 10:30 | Streetwear | tee cropped bukan pendek sangat / hujung dia jatuh kat pinggang seluar. tu je |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari? / ukur baju yang paling muat kat rumah, banding dengan carta saiz dulu |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh / biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
-| 20:30 | Menswear | kain pique polo ada tekstur macam jaring kecil. / sebab tu polo lagi bernafas dari kemeja biasa |
+| 20:30 | Business Threads | baju putih simpan dalam almari setahun. / keluar je.. dah kekuningan kat lipatan 😩 / kenapa?<br>↳ 2/5: sisa peluh, sabun, atau deodoran yang x hilang masa basuh. lama-lama dia teroksida, jadi kuning.<br>↳ 3/5: plastik pun boleh jadi punca. baju putih simpan dalam plastik lama sangat, x ada udara.<br>↳ 4/5: tips simpan: basuh bersih betul-betul sebelum simpan. kering penuh. simpan dalam beg kain atau almari yang ada udara.<br>↳ 5/5: baju putih ni macam hubungan.. kena jaga selalu 😂 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Rabu, 23 Dec 2026
 
@@ -298,7 +298,7 @@
 | 10:30 | Fashion Threads | satu benda orang malaysia pakai kat mana2 / selipar. betul tak |
 | 12:30 | Menswear | kolar polo nak kekal elok / jangan gosok terus atas kolar dengan iron panas sangat. lapik kain |
 | 17:00 | Fashion Threads | oversized ke regular fit / korang team mana |
-| 20:30 | Menswear | tali leher asal dari askar Croatia. / dorang ikat kain kat leher. orang Perancis nampak, panggil 'cravat'<br>↳ 2/2: dari kain askar, jadi wajib dalam interview |
+| 20:30 | Business Threads | kilang A quote RM14 sehelai. kilang B quote RM18. / mestilah pilih A kan? 🤔<br>↳ 2/5: tengok dulu apa yang termasuk dalam harga tu. sampel? QC? lipat & plastik? hantar? betulkan kalau reject?<br>↳ 3/5: kadang RM4 beza tu ialah benda yang tak tertulis. bila masalah datang, kos tu keluar dari poket owner jugak.<br>↳ 4/5: soalan yang patut tanya sebelum pilih: apa termasuk. berapa lama siap. kalau rosak, sape tanggung.<br>↳ 5/5: murah x semestinya jimat. mahal x semestinya bagus. yang penting jelas dari awal 👍 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Khamis, 24 Dec 2026
 
@@ -308,7 +308,7 @@
 | 10:30 | Fashion Threads | basic tak sama dengan murah / basic yang bagus tu yang susah cari |
 | 12:30 | Brand Lokal Malaysia | satu benda yang brand lokal kena improve? |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan / rendam dengan sikit baking soda sebelum basuh |
-| 20:30 | Fashion Threads | kemeja flannel asal dipakai pekerja ladang. / kain tebal, panas, tahan lasak. sekarang jadi baju lepak |
+| 20:30 | Business Threads | customer suka baju first batch. repeat order.. / batch kedua rasa lain. kain lain sikit, warna lain sikit 😕<br>↳ 2/5: selalunya sebab x ada rujukan. batch pertama siap, sampel x disimpan, spec x ditulis. batch kedua, semua orang ikut ingatan.<br>↳ 3/5: cara elak: simpan 'golden sample', satu helai dari batch yang lulus. jangan jual. itu rujukan untuk semua batch lepas ni.<br>↳ 4/5: letak sekali spec bertulis: kain, gsm, warna, ukuran, print.<br>↳ 5/5: brand yang orang percaya ialah brand yang sama setiap kali beli 🤝 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Jumaat, 25 Dec 2026
 
@@ -328,7 +328,7 @@
 | 10:30 | Fashion Threads | korang lagi suka beli online atau nak pegang dulu kat kedai? |
 | 12:30 | Fashion Threads | boxing day sale / korang beli baju ke tengok je? |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas / bergantung pada jenis kapas dan tenunan dia |
-| 20:30 | Fashion Threads | perkataan 'jeans' pula dikatakan asal dari Genoa, Itali. / kelasi kat situ pakai seluar kain tebal. orang Perancis panggil bandar tu Gênes |
+| 20:30 | Business Threads | boxing day. semua brand bagi diskaun gila-gila. / brand kecik ikut sekali.. untung habis 🥲 / kena ikut ke tak?<br>↳ 2/5: brand besar boleh bagi diskaun besar sebab kos dorang lagi rendah. kuantiti besar. brand kecik ikut, margin dah nipis jadi kosong.<br>↳ 3/5: lagi satu, customer belajar tunggu sale. harga penuh jadi susah nak jual lepas tu.<br>↳ 4/5: alternatif: bundle (beli 2 jimat sikit). hadiah kecik. atau x payah sale langsung, fokus barang yang memang dicari.<br>↳ 5/5: x semua trend kena ikut 😄 kira dulu. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Ahad, 27 Dec 2026
 
@@ -338,7 +338,7 @@
 | 10:30 | Menswear | kasut apa dengan polo? / sneaker, loafer, atau selipar je |
 | 12:30 | Usahawan Malaysia | satu benda aku belajar buat brand tahun ni / sabar tu bukan pilihan. memang kena |
 | 17:00 | Fashion Threads | almari dah penuh / tapi rasa takde baju nak pakai. kenapa ye |
-| 20:30 | Fashion Threads | baju tahan lama bukan sebab kain mahal je. / jahitan, benang, cara basuh, cara jemur. semua main peranan |
+| 20:30 | Business Threads | ramai tanya.. buat brand baju sekarang dah terlambat ke? 🤔<br>↳ 2/5: pasaran mmg ramai. supplier pun dah jual terus. tapi customer masih beli baju setiap hari.<br>↳ 3/5: yang kalah selalunya bukan sebab lambat. tapi sebab barang sama macam orang lain, harga pun sama, cerita pun x ada.<br>↳ 4/5: yang bertahan biasanya ada satu benda jelas: kain dia, potongan dia, atau cara dia layan customer.<br>↳ 5/5: terlambat bukan masalah. sama dengan semua orang tu masalah. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Isnin, 28 Dec 2026
 
@@ -348,7 +348,7 @@
 | 10:30 | Fashion Threads | tahun depan nak cuba apa yang tahun ni tak sempat? |
 | 12:30 | Streetwear | outfit paling best korang tahun ni / tee je ke ada jaket sekali? |
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada / aku undi tee hitam tebal |
-| 20:30 | Behind The Scenes | baju dalam plastik semua nampak sama saiz lipatan dia. / sebab lipat ikut papan lipat. belakang atas, lengan masuk, lipat tiga |
+| 20:30 | Business Threads | kain hitam sama. dua kilang buat. / satu jadi lembut jatuh cantik. satu lagi kaku macam kadbod 😂 / kenapa?<br>↳ 2/5: selain kain, finishing pun main peranan. ada kain yang dibasuh atau dilembutkan dulu sebelum/ lepas jahit.<br>↳ 3/5: cara potong pun beri kesan. potong ikut arah benang yang betul, baju jatuh cantik. senget sikit, baju boleh berpusing lepas basuh.<br>↳ 4/5: so bila buat sampel, jangan tengok rupa je. pakai. basuh. pakai lagi.<br>↳ 5/5: rasa kat badan tu yang buat orang repeat beli 🤝 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Selasa, 29 Dec 2026
 
@@ -358,7 +358,7 @@
 | 10:30 | Fashion Threads | satu baju yang korang beli tahun ni dan memang berbaloi? |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun / tee, polo, atau kemeja? |
 | 17:00 | Fashion Threads | pique tu tenunan polo yang ada tekstur kecil2 macam jaring / sebab tu polo nampak lain dari tshirt biasa |
-| 20:30 | Malaysia Threads | kain pelikat yang orang kita pakai pergi surau tu, nama dia dikatakan dari Pulicat. / satu pekan kat pantai India yang dulu terkenal dengan kain tenun.<br>↳ 2/3: dari pelabuhan India, jadi kain wajib kat rumah orang Malaysia<br>↳ 3/3: korang ada kain pelikat kegemaran? corak apa? |
+| 20:30 | Business Threads | tahun ni dah nak habis. / kalau korang owner brand, satu benda yang korang buat lain tahun depan apa? 🤔 / saya kongsi beberapa yang selalu jadi kat bawah 👇<br>↳ 2/5: ramai cakap: nak buat sampel lagi teliti. basuh, pakai, ukur.<br>↳ 3/5: ramai jugak: nak kurangkan design, fokus yang laku.<br>↳ 4/5: ada yang nak mula tulis spec sendiri, supaya x bergantung pada ingatan kilang.<br>↳ 5/5: korang punya apa? share sikit. mana tahu orang lain belajar sekali 🙌 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Rabu, 30 Dec 2026
 
@@ -368,7 +368,7 @@
 | 10:30 | Fashion Threads | esok last hari 2026 / baju apa nak pakai tutup tahun? |
 | 12:30 | Malaysia Threads | hari kerja terakhir tahun ni untuk ramai / pakai yang paling selesa je |
 | 17:00 | Fashion Threads | pengering panas tu musuh kain kapas / mengecut. jemur je kalau boleh |
-| 20:30 | Fashion Threads | tahun ni dah nak habis. / satu baju yang korang paling banyak pakai tahun ni, baju apa? |
+| 20:30 | Business Threads | raya 2027 awal tahun. / kalau nak jual baju raya, sekarang dah patut buat apa? 👇<br>↳ 2/5: design patut dah muktamad. sampel patut dah jalan. kain musim raya laju habis.<br>↳ 3/5: kira ke belakang dari tarikh nak mula jual. tolak masa gambar, iklan, QC, jahit, potong, kain.<br>↳ 4/5: kalau baru nak mula fikir sekarang.. x salah. tapi kena laju & kena jelas dari awal.<br>↳ 5/5: semoga semua owner brand laku keras raya nanti 🤲 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
 
 ## Khamis, 31 Dec 2026
 
