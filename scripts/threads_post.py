@@ -86,11 +86,13 @@ def main():
         if dry:
             continue
         params = {"media_type": "TEXT", "text": p["text"], "access_token": token}
+        if p.get("image"):  # optional photo: public JPEG/PNG URL (e.g. raw GitHub file)
+            params.update({"media_type": "IMAGE", "image_url": p["image"]})
         tag = (p.get("topic_tag") or "").replace(".", "").replace("&", "").strip()[:50]
         if tag:
             params["topic_tag"] = tag  # community/topic tag (one per post)
         c = call("POST", "me/threads", params)
-        time.sleep(5)
+        time.sleep(30 if p.get("image") else 5)
         r = call("POST", "me/threads_publish",
                  {"creation_id": c["id"], "access_token": token})
         root = r.get("id")

@@ -64,3 +64,14 @@ Dibaca 3 Dis: setiap siri 6–8 bahagian, satu topik production untuk owner bran
 7. Pengajaran + tagline tetap: "Buat betul dari awal. Baru boleh pergi jauh."
 Beza dengan Lamani: tiada CTA/jualan, tiada sebut syarikat, tiada cerita klien rekaan (guna senario umum).
 Nota: view setiap siri Lamani ~170–360; kekuatan mereka = konsisten satu niche + perbualan, bukan view per post.
+
+## Suara 'human touch' (dikaji dari carian Threads 'kilang baju' & 'owner brand baju', 3 Dis)
+Post engagement tinggi dari owner/kilang Malaysia (cth. 'saya nak designkan sendiri boleh ke' 3.1K like/617 reply; 'jenis kain jersey yang ada di kilang kami, ramai salah faham' 339 like/66 reply; 'harini job x banyak.. kita print baju sendiri lah' 154 like/115 reply):
+- Rojak BM-English semula jadi: actually, so, i, korang.
+- Singkatan: x (tak), yg, mmg, utk, dgn, harini, sape, roger, kecik.
+- Titik-titik '..' untuk jeda, macam bercakap.
+- Kelakar sendiri / jujur: 'untuk saiz M tak muat gambar ni', 'kita tak masuk game tu'.
+- Emoji sikit: 🥲 😅 😂 🤔 🙋 🤝 (1–2 satu post).
+- Gambar kerja sebenar hampir dalam semua post yang menang.
+- Tanya pendapat dengan ikhlas.
+JANGAN reka cerita peribadi/diari Hasnan (cth. 'harini job x banyak') — guna gaya, bukan peristiwa palsu.
