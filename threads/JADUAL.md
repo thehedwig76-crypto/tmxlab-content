@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`.
+5 post sehari. Panduan: `STRATEGI.md`. Audit terakhir: 4 Dis 2026 (`AUDIT_LOG.md`).
 
 
 ## Isnin, 23 Nov 2026
@@ -135,8 +135,8 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | balik kampung naik kereta 5 jam / tee kapas longgar + seluar yang ada stretch sikit. jeans keras duduk 5 jam memang seksa 😅 / korang pakai apa untuk perjalanan jauh? |
-| 10:30 | Usahawan Malaysia | satu benda yang buat korang repeat beli dari brand yang sama? |
-| 12:30 | Behind The Scenes | baju yang paling lama korang simpan walaupun dah tak muat. / sebab kenangan, atau sebab sayang duit? |
+| 10:30 | Usahawan Malaysia | orang repeat beli bukan sebab diskaun. / sebab kali pertama dia beli, barang sampai sama macam dalam gambar. setuju? |
+| 12:30 | Fashion Threads | tee berbau walaupun dah basuh? / selalunya sebab dibiar dalam mesin lama lepas siap. sidai terus, jangan tunggu esok |
 | 17:00 | Fashion Threads | tee nipis putih pergi kerja / berani, tapi bahaya |
 | 20:30 | Business Threads | ramai owner baru habis seribu dua buat logo. / produk belum siap lagi 😅 / logo tu brand ke? 👇<br>↳ 2/5: logo tu muka. tapi brand tu apa orang rasa bila dengar nama korang. rasa tu datang dari barang, layanan, dan pengalaman beli.<br>↳ 3/5: customer x ingat font logo korang. dorang ingat barang sampai cepat ke lambat. elok ke x. korang balas mesej ke x.<br>↳ 4/5: so kalau modal terhad.. labur kat barang dulu. logo ringkas pun cukup untuk mula. boleh upgrade kemudian.<br>↳ 5/5: brand besar pun ramai yang logo dia simple gila. yang buat dia besar, benda lain 😄 / brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝 |
 
@@ -145,7 +145,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | ofis aircond 16 darjah, luar 35 darjah / trick dia lapisan nipis, bukan satu baju tebal. senang buka bila keluar panas / korang simpan jaket kat ofis tak? |
-| 10:30 | Business Threads | review 5 bintang penuh, atau review 4 bintang yang jujur.. / mana lagi korang percaya? |
+| 10:30 | Business Threads | brand yang posting hari-hari belum tentu hidup. / balas mesej customer dalam sejam.. tu baru nampak hidup. setuju? |
 | 12:30 | Behind The Scenes | laser cut boleh tebuk corak kat kain / tapi untuk tee harian, simple je cukup |
 | 17:00 | Fashion Threads | label 'tagless' tu maksud saiz dicetak terus kat kain / tak ada label gatal kat tengkuk |
 | 20:30 | Business Threads | "kenapa kilang x nak buat 20 helai je?" / ni soalan paling kerap dari orang yang baru nak start brand. / jawapan dia kat bawah 👇<br>↳ 2/7: ramai rasa kilang sombong bila minta minimum order. actually ada kos yang sama je, x kira buat 20 ke 500 helai.<br>↳ 3/7: kos tetap tu macam.. buat pattern. set mesin. buat sampel. sediakan skrin print. susun kerja dalam line. semua ni kena buat jugak walaupun order sikit.<br>↳ 4/7: kira senang: katakan kos setup RM600. buat 20 helai, sehelai tanggung RM30 kos setup. buat 300 helai, sehelai tanggung RM2 je. sebab tu harga sehelai turun bila kuantiti naik.<br>↳ 5/7: so MOQ bukan nak susahkan orang. itu cara kilang pastikan kerja tu berbaloi untuk dua-dua belah.<br>↳ 6/7: kalau modal kecik, ada cara: kurangkan warna & saiz dulu. satu design, dua warna, saiz yang paling laku. lagi baik habis 100 helai dari tersangkut 300 dalam stor 🥲<br>↳ 7/7: mula kecik x salah. yang bahaya, mula besar tapi x tahu apa yang laku. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
@@ -155,8 +155,8 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | pergi pasar malam lepas maghrib / selipar, tee, seluar pendek. betul tak? |
-| 10:30 | Usahawan Malaysia | bisnes kecik: lagi susah cari customer baru, atau jaga customer lama? 🤔 |
-| 12:30 | Fashion Threads | baju gym dengan baju lepak / korang asingkan ke guna sama je? |
+| 10:30 | Usahawan Malaysia | brand kecik x payah ada semua saiz XS sampai 5XL masa mula. / stok tersangkut, duit beku. mula dengan saiz yang paling laku dulu.. setuju ke x? |
+| 12:30 | Fashion Threads | baju gym jangan basuh air panas / kain sukan banyak campur spandex. panas buat dia hilang regang, lama-lama longgar |
 | 17:00 | Fashion Threads | baju print penuh depan belakang / cantik sekali pakai. lepas tu malu nak ulang |
 | 20:30 | Business Threads | nama brand korang.. / kalau orang dengar sekali, boleh ke dia eja & cari kat Google? 🤔<br>↳ 2/5: ni test paling simple: sebut nama brand kat kawan, suruh dia taip. kalau dia salah eja, customer pun sama.<br>↳ 3/5: nama yang susah sebut, susah eja.. customer akan cari, jumpa brand lain 😅<br>↳ 4/5: tips: pendek. senang sebut. check dulu username & domain ada lagi ke tak sebelum jatuh cinta dengan nama tu.<br>↳ 5/5: nama bagus x jamin laku. tapi nama susah confirm buat kerja lagi susah. / brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝 |
 
@@ -165,7 +165,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | majlis konvo, pakai jubah atas baju.. panas gila / baju dalam paling selamat: kapas atau linen warna cerah. polyester bawah jubah memang mandi peluh / korang dulu pakai apa? |
-| 10:30 | Business Threads | packaging cantik tu penting ke.. atau membazir je? |
+| 10:30 | Business Threads | packaging cantik x selamatkan baju yang biasa-biasa. / customer buka kotak sekali je. baju tu dia pakai 50 kali. setuju? |
 | 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description: / jenis kain, gsm, ukuran badan dalam cm. kalau tiga-tiga takde, tanya dulu sebelum checkout |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa / sebelah licin, sebelah lagi ada corak kecil macam sisik |
 | 20:30 | Business Threads | nak jual baju raya. / raya tinggal 3 bulan.. / baru nak cari kilang. sempat ke? 🤔<br>↳ 2/7: 3 bulan tu bunyi lama kan. tapi bila kira ke belakang.. laju gila habis.<br>↳ 3/7: kira dari tarikh barang MESTI dah ada: pos ke customer. gambar produk & iklan. QC & bungkus. jahit bulk. potong. tunggu kain. sampel & betulkan sampel. semua tu makan masa.<br>↳ 4/7: musim raya semua orang nak benda sama. kain laju habis. line jahit penuh. sape datang awal, dia dapat slot dulu.<br>↳ 5/7: satu silap yang selalu jadi.. lambat luluskan sampel sebab nak 'perfect'. setiap minggu tunggu = seminggu hilang dari masa jahit.<br>↳ 6/7: cara selamat: tetapkan tarikh barang mesti siap, tolak 2 minggu sebagai ruang kalau ada hal. dari situ kira ke belakang setiap langkah.<br>↳ 7/7: orang yang laku masa raya.. selalunya dah start masa orang lain baru nak fikir 😄 / buat betul dari awal.. baru boleh pergi jauh 🤝 |
@@ -174,8 +174,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | kerja field, keluar masuk kereta sepanjang hari / baju apa paling tahan? |
-| 10:30 | Usahawan Malaysia | brand yang korang suka.. sebab barang dia, atau sebab cerita dia? |
+| 08:30 | Fashion Threads | kerja field, keluar masuk kereta sepanjang hari / tee cvc lagi tahan dari kapas penuh. kurang kedut, cepat kering. korang kerja field pakai apa? |
+| 10:30 | Usahawan Malaysia | orang beli cerita dulu, baru beli barang. / brand yang x ada cerita.. last-last bersaing harga je. setuju ke x? |
 | 12:30 | Behind The Scenes | nak tahu kain tebal ke nipis tanpa tengok label? / angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track / bukan gaya. itu menyerah |
 | 20:30 | Business Threads | customer pertama brand kecik selalunya.. / kawan. family. kawan kepada kawan 😂 / lepas dorang semua dah beli, macam mana? 👇<br>↳ 2/5: tu fasa paling ramai tersangkut. jualan bulan pertama laju. bulan ketiga senyap. bukan barang x bagus. cuma orang luar belum kenal.<br>↳ 3/5: orang luar x kenal korang. so dorang perlukan sebab untuk percaya. review, gambar customer sebenar, cara korang jawab soalan.<br>↳ 4/5: satu benda yang selalu dilupa: minta kawan-kawan tu tinggalkan review jujur. review dari 10 orang pertama tu modal untuk 100 orang seterusnya.<br>↳ 5/5: customer pertama datang sebab kenal korang. customer seterusnya datang sebab percaya. / brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝 |
@@ -184,8 +184,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | main futsal malam, terus pergi makan / siapa tukar baju, siapa terus je? |
-| 10:30 | Business Threads | owner brand, berapa jam sehari habis buat content? jujur 😅 |
+| 08:30 | Fashion Threads | main futsal malam, terus pergi makan / jersi cepat kering, tapi bau dia melekat. bawa satu tee kapas dalam beg.. siapa terus je? 😂 |
+| 10:30 | Business Threads | harga murah bukan strategi. / sentiasa ada orang yang boleh jual lagi murah dari korang. betul tak? 🤔 |
 | 12:30 | Behind The Scenes | benda orang kilang paling tak suka / benang terjulur yang terlepas QC. sebab tu QC kena teliti |
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan / yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
 | 20:30 | Business Threads | customer beli saiz L. muat elok. / repeat order saiz L.. ketat kat dada 😅 / baju sama, saiz sama. apa jadi? 👇<br>↳ 2/5: ni biasa jadi bila tukar kilang, atau kilang tukar pattern. setiap kilang ada carta saiz dia sendiri. L kilang A x semestinya L kilang B.<br>↳ 3/5: orang production panggil grading. cara besarkan & kecilkan pattern dari satu saiz ke saiz lain. kalau grading x sekata, saiz tengah ok.. tapi saiz hujung lari.<br>↳ 4/5: cara elak: simpan carta saiz sendiri. ukur dada, panjang, lengan untuk SETIAP saiz. bagi kilang, minta dorang ikut tu. bukan ikut carta dorang.<br>↳ 5/5: customer x kisah kilang mana buat. dorang cuma nak L hari ni sama dengan L tahun lepas. / buat betul dari awal.. baru boleh pergi jauh 🤝 |
@@ -194,9 +194,9 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | naik motor musim hujan, baju kena percik lumpur / korang bawa baju spare dalam beg? |
-| 10:30 | Usahawan Malaysia | complain customer paling pelik pernah korang dapat? 😂 |
-| 12:30 | Streetwear | hoodie kat malaysia / pakai ke simpan je dalam almari tunggu travel? |
+| 08:30 | Fashion Threads | naik motor musim hujan, baju kena percik lumpur / jangan gosok masa basah. biar kering, berus dulu, baru basuh. korang bawa baju spare tak? |
+| 10:30 | Usahawan Malaysia | customer yang complain tu sebenarnya bagi peluang kedua. / yang senyap terus x beli lagi.. tu yang bahaya. setuju? |
+| 12:30 | Fashion Threads | hoodie kat malaysia / bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
 | 17:00 | Fashion Threads | kasut putih bersih / naikkan semua outfit, walaupun baju biasa je |
 | 20:30 | Business Threads | owner brand.. korang muncul tak dalam content sendiri? / ramai segan. faham 😅 / tapi cuba fikir benda ni 👇<br>↳ 2/5: orang beli dari orang. bila nampak siapa di sebalik brand, rasa percaya naik. muka, suara, atau tangan pun cukup.<br>↳ 3/5: x perlu jadi influencer. kongsi apa yang korang buat hari ni. apa yang susah. apa yang korang belajar.<br>↳ 4/5: brand tanpa orang rasa macam kedai. brand dengan orang rasa macam kawan.<br>↳ 5/5: satu post jujur dari owner kadang-kadang lagi laju dari sepuluh poster cantik 🤝 / brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝 |
 
@@ -236,7 +236,7 @@
 |---|---|---|
 | 08:30 | Fashion Threads | earth tone ke warna terang? / almari korang lebih banyak yang mana |
 | 10:30 | Usahawan Malaysia | posting hari-hari tapi x laku.. / apa yang selalu silap? |
-| 12:30 | Malaysia Threads | baju raya 2027 / korang jenis tempah awal atau last minute? |
+| 12:30 | Fashion Threads | baju raya 2027 / korang jenis tempah awal atau last minute? |
 | 17:00 | Fashion Threads | saiz yang betul / lagi penting dari brand apa korang pakai |
 | 20:30 | Business Threads | ramai owner sibuk cari customer baru hari-hari. / customer lama yang dah suka.. dibiar je 🥲<br>↳ 2/5: customer yang dah beli sekali dah percaya. dah tahu kualiti. nak buat dia beli lagi, jauh lagi senang dari tarik orang baru.<br>↳ 3/5: benda kecik pun boleh: mesej terima kasih lepas barang sampai. tanya ok ke saiz. bagitahu bila ada barang baru.<br>↳ 4/5: x payah spam. cukup buat dia rasa diingati.<br>↳ 5/5: customer setia tu bukan nombor. dia orang yang tolong cerita pasal brand korang tanpa dibayar 😄 / brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝 |
 

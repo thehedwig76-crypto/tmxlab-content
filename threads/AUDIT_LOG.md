@@ -53,3 +53,34 @@ Risiko: data setakat ni, soalan bisnes/owner brand di 10:30 paling lemah (purata
 - Hipotesis: 08:30 'situasi + tips + soalan' naik ke 150+ view. Bandingkan 6 & 9 Dis (kekal soalan semata) dengan 5 hari yang diubah.
 
 **Perlu dari Hasnan**: masih tunggu cerita sebenar untuk suara 'aku' (soalan dah dihantar 2 Dis). Gambar kerja sebenar untuk post 📷 (sistem dah sokong).
+
+## 4 Dis 2026 (Jumaat)
+
+**Angka utama** (stats.json, kemas kini 3 Dis 17:37 UTC)
+- View 30 hari: 30,707 (naik dari 30,110).
+- Harian: 30 Nov 793, 1 Dis 631, 2 Dis 938 (tertinggi sejak 19 Nov), 3 Dis 246 (belum lengkap). Purata 27 Nov–2 Dis: ~598/hari (audit 2 Dis: 537). Naik sikit, masih ~60% sasaran.
+- Follower: 24 (tiada perubahan). Like/reply orang luar masih sangat rendah (jumlah semua post: 18 like, 29 reply).
+
+**Ikut slot** (23 Nov–2 Dis, purata view)
+- 17:00 = 352 (paling kuat, 5/5 post 119–579) | 20:30 = 176 | 12:30 = 126 (tips ~180, poll ~25) | 08:30 = 113 | 10:00 = 73 | 10:30 = 12 (soalan/poll: 9, 10, 16).
+- Pengecualian penting: 3 Dis 10:30 'outfit paling selamat..' (pendapat tegas, Streetwear) = 197 view, 4 like dalam <24 jam. Bukti 10:30 boleh hidup kalau format kenyataan, bukan soalan.
+
+**Ikut tag**: Fashion Threads 245 (n=15) > Behind The Scenes 127 > Menswear 113 > Usahawan Malaysia 90 > Malaysia Threads 32.
+
+**5 terbaik**: tee putih kuning kat ketiak 731 · cotton 30s bukan 30% cotton 579 · tee kapas ke bukan 477 · tempah baju event 404 · baju paling mahal jarang dipakai 378.
+**5 terburuk**: logo besar kat dada 3 · soalan owner brand kecil 5 · benda baru tahu tahun ni 6 · jemur baju gelap kat teduh 6 · tempah baju team 9. (3 Dis 08:30 LRT = 9 dalam <24 jam.)
+
+Corak kekal 3 audit berturut: post 2 baris yang BAGI sesuatu (ilmu kain, tips, pendapat tegas) menang; soalan/poll kosong kalah teruk, terutama pagi.
+
+**Apa diubah** (lama disimpan dalam simpanan.json, tanda 'dibuang: audit 2026-12-04')
+- 10:30, 7–13 Dis (7 post): soalan bisnes terbuka → kenyataan tegas bisnes/brand + 'setuju?' (topik bisnes kekal).
+- 12:30 poll → tips: 7 Dis (tee berbau lepas basuh), 9 Dis (baju gym air panas), 13 Dis (hoodie, pendapat tegas).
+- 08:30 11–13 Dis: tambah tips sebelum soalan (sambung eksperimen audit 3 Dis).
+- Tag 17 Dis 12:30 Malaysia Threads → Fashion Threads.
+- Jadual penuh hingga 31 Dis (27 hari), tiada tambahan.
+
+**Eksperimen baru (2 audit berturut bawah sasaran)**: slot 10:30 = 'kenyataan untuk dibantah' (2 baris pendapat tegas + 'setuju?') untuk topik bisnes, 7–13 Dis. Kawalan: 5 & 6 Dis 10:30 kekal soalan terbuka.
+Hipotesis: purata 10:30 naik dari ~12 ke 150+ view, dan ada reply orang luar (orang suka bantah/setuju). Semak 9 & 11 Dis. Jika menang, guna untuk semua 10:30 hingga 31 Dis.
+Eksperimen yang masih jalan: 08:30 situasi+tips (mula 4 Dis), siri malam ala Lamani (mula 5 Dis).
+
+**Perlu dari Hasnan**: cerita sebenar untuk suara 'aku' (post 'oversized kami 290 gsm' 1,963 view = rekod akaun) + gambar kerja sebenar.

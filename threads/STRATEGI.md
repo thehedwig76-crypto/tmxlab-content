@@ -19,6 +19,7 @@ Fail ini panduan untuk setiap post dan balasan. Ikut ini setiap kali tulis atau 
 Audit 30 Nov: post terbaik (1,000–2,000 view) = suara orang dalam, pendapat tegas, ilmu kain, saat Malaysia. 5 post/hari zaman 13–19 Nov = 1K–7K view/hari. Sasaran: ~1,000 view/hari untuk kekal 30K view 30 hari. Tag utama: Fashion Threads.
 F1 (keputusan aku + sebab) & F4 (benda kecil dalam kilang) hanya dari fakta Hasnan.
 Audit 2 Dis: post yang bagi jawapan/ilmu/pendapat tegas (~228 view) kalahkan soalan kosong (~87). Slot 10:30 paling lemah (57) — eksperimen mula 7 Dis: 10:30 = 'teka dulu' + jawapan dalam reply, atau tips. Elak poll umum dan tag Malaysia Threads untuk topik baju. Log penuh: `AUDIT_LOG.md`.
+Audit 4 Dis: 10:30 soalan/poll purata 12 view vs pendapat tegas 197. Eksperimen 7–13 Dis: 10:30 = kenyataan tegas bisnes/brand + 'setuju?'. 17:00 (2 baris ilmu/pendapat, purata 352) kekal format paling kuat.
 
 ## Peraturan post
 1. Setiap post WAJIB ada satu `topic_tag` yang spesifik (Usahawan Malaysia, Malaysia Threads, Fashion Threads, Menswear, Streetwear, Behind The Scenes, Brand Lokal Malaysia).
