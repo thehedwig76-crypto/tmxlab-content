@@ -3,17 +3,6 @@
   {
    "likes": 0,
    "quotes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Behind The Scenes",
-   "text": "leher tee korang cepat longgar?\n\nteka sebab dia dulu sebelum tengok reply",
-   "time": "2026-12-04T05:39:26+0000",
-   "views": 5
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
    "replies": 0,
    "reposts": 0,
    "shares": 0,
@@ -32,6 +21,17 @@
    "text": "logo besar kat dada tu sebenarnya iklan percuma untuk brand.\n\nkorang ok je jadi papan iklan bergerak, atau prefer takde ",
    "time": "2026-12-01T04:47:07+0000",
    "views": 3
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Business Threads",
+   "text": "baju dah siap 500 helai. customer pakai sekali, basuh sekali..\n\nterus jadi saiz S 🥲\n\nni jadi kat ramai owner brand. ceri",
+   "time": "2026-12-05T13:37:18+0000",
+   "views": 2
   },
   {
    "tag": null,
@@ -170,6 +170,17 @@
    "views": 915
   },
   {
+   "likes": 4,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "'combed cotton' tu maksud dia serat pendek dah disikat keluar\n\nkain lagi licin, kurang berbulu",
+   "time": "2026-12-04T09:18:17+0000",
+   "views": 853
+  },
+  {
    "likes": 1,
    "quotes": 0,
    "replies": 0,
@@ -179,17 +190,6 @@
    "text": "soalan untuk yang tengah fikir nak buat brand baju\n\napa yang paling buat korang takut nak start?",
    "time": "2026-11-16T02:30:43+0000",
    "views": 793
-  },
-  {
-   "likes": 2,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "'combed cotton' tu maksud dia serat pendek dah disikat keluar\n\nkain lagi licin, kurang berbulu",
-   "time": "2026-12-04T09:18:17+0000",
-   "views": 781
   },
   {
    "likes": 2,
@@ -346,9 +346,8 @@
    "views": 298
   }
  ],
- "account_views_30d": 31855,
+ "account_views_30d": 32406,
  "account_views_daily": {
-  "2026-11-04": 0,
   "2026-11-05": 913,
   "2026-11-06": 184,
   "2026-11-07": 183,
@@ -378,7 +377,8 @@
   "2026-12-01": 631,
   "2026-12-02": 938,
   "2026-12-03": 511,
-  "2026-12-04": 883
+  "2026-12-04": 1361,
+  "2026-12-05": 73
  },
  "followers": 24,
  "posts": {
@@ -677,7 +677,7 @@
    "shares": 0,
    "tag": "Menswear",
    "text": "polo yang ramai pakai pergi ofis tu asalnya baju tenis.\n\n1920an, pemain tenis Re",
-   "views": 216
+   "views": 217
   },
   "2026-12-01_0830": {
    "likes": 0,
@@ -787,7 +787,7 @@
    "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "aku masuk bidang ni dengan sijil kemahiran printing.\n\nbukan jahit. bukan fesyen.",
-   "views": 92
+   "views": 95
   },
   "2026-12-03_0830": {
    "likes": 0,
@@ -798,7 +798,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "naik LRT waktu puncak, berdiri rapat-rapat\n\nbaju warna apa paling selamat dari n",
-   "views": 10
+   "views": 11
   },
   "2026-12-03_1030": {
    "likes": 4,
@@ -809,7 +809,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "outfit paling selamat dalam dunia: tee hitam, jeans, kasut putih.\n\nkalau tak set",
-   "views": 213
+   "views": 214
   },
   "2026-12-03_1230": {
    "likes": 0,
@@ -820,7 +820,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "ofis korang bagi pakai tshirt tak?\n\nboleh / tak boleh / boleh tapi orang pandang",
-   "views": 67
+   "views": 68
   },
   "2026-12-03_1700": {
    "likes": 0,
@@ -831,7 +831,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "baju yang muat elok kat bahu\n\nseparuh kerja dah siap",
-   "views": 179
+   "views": 181
   },
   "2026-12-03_2030": {
    "likes": 0,
@@ -842,18 +842,18 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "poket kecil dalam poket jeans tu sebenarnya untuk apa?\n\nteka dulu sebelum baca r",
-   "views": 46
+   "views": 47
   },
   "2026-12-04_0830": {
    "likes": 1,
    "quotes": 0,
-   "replies": 0,
+   "replies": 2,
    "reposts": 0,
    "series": false,
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "hujan lebat, baju dah sidai 3 hari tak kering\n\nbau apek tu datang dari kain yang",
-   "views": 214
+   "views": 226
   },
   "2026-12-04_1030": {
    "likes": 0,
@@ -864,7 +864,7 @@
    "shares": 0,
    "tag": "Business Threads",
    "text": "logo cantik x jual barang.. barang bagus yang jual logo.\n\nsetuju?",
-   "views": 18
+   "views": 20
   },
   "2026-12-04_1230": {
    "likes": 0,
@@ -875,10 +875,10 @@
    "shares": 0,
    "tag": "Behind The Scenes",
    "text": "leher tee korang cepat longgar?\n\nteka sebab dia dulu sebelum tengok reply",
-   "views": 5
+   "views": 7
   },
   "2026-12-04_1700": {
-   "likes": 2,
+   "likes": 4,
    "quotes": 0,
    "replies": 0,
    "reposts": 0,
@@ -886,10 +886,10 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "'combed cotton' tu maksud dia serat pendek dah disikat keluar\n\nkain lagi licin, ",
-   "views": 781
+   "views": 853
   },
   "2026-12-04_2030": {
-   "likes": 1,
+   "likes": 2,
    "quotes": 0,
    "replies": 3,
    "reposts": 0,
@@ -897,8 +897,63 @@
    "shares": 0,
    "tag": "Behind The Scenes",
    "text": "sulaman logo kecil kat dada tu ada proses dia.\n\nlogo kena 'digitize' dulu. tukar",
-   "views": 51
+   "views": 57
+  },
+  "2026-12-05_0830": {
+   "likes": 2,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "makan nasi kandar pakai baju putih.. berani ke?\n\nkalau kena kuah, jangan gosok. ",
+   "views": 161
+  },
+  "2026-12-05_1030": {
+   "likes": 2,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Usahawan Malaysia",
+   "text": "customer pertama korang datang dari mana?\n\nkawan, family, atau orang x kenal lan",
+   "views": 16
+  },
+  "2026-12-05_1230": {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee hitam yang dah pudar jadi kelabu\n\nbuang ke simpan buat baju tidur?",
+   "views": 234
+  },
+  "2026-12-05_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "kemeja putih yang dah kekuningan\n\nlebih baik rehatkan. bukan semua benda boleh d",
+   "views": 23
+  },
+  "2026-12-05_2030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "series": true,
+   "shares": 0,
+   "tag": "Business Threads",
+   "text": "baju dah siap 500 helai. customer pakai sekali, basuh sekali..\n\nterus jadi saiz ",
+   "views": 2
   }
  },
- "updated": "2026-12-04T16:35:27.208778+00:00"
+ "updated": "2026-12-05T16:26:59.043699+00:00"
 }
