@@ -82,3 +82,12 @@ Gaya penulisan (Lamani + human touch) kekal. Topik dipelbagaikan ke BRAND & BISN
 - 10:30 = soalan/pendapat bisnes & branding untuk owner brand (tag Business Threads / Usahawan Malaysia).
 - 8:30 malam = siri berselang: siri BRAND (logo bukan brand, nama brand, customer pertama, founder muncul, hero product, customer setia, layan complain, target customer, review jujur, konsisten vs viral; tagline 'brand bukan dibina sehari.. tapi boleh rosak dalam sehari 🤝') dan siri PRODUCTION pakaian.
 - 8:30 / 12:30 / 5:00 = tips & pendapat pakaian harian (paling kuat dalam data).
+
+## Siri "Komen Industri" (mula 9 Dis, seminggu sekali, slot 8:30 malam, tag Streetwear)
+Diilhamkan dari thread @lamanisgm pasal SVG × KRTKL (1.7K views vs biasa ~200–360).
+- Buka dengan isu/fenomena semasa dalam dunia brand apparel. Semak berita dulu, jangan reka.
+- Sudut orang dalam: belakang kedai (kain, jahitan, sampling, konsistensi), bukan hype.
+- Puji dulu, kritik dengan hormat. Banding dengan brand global (Supreme, Stüssy) sebagai ukuran.
+- Default: jangan kritik brand lokal yang dinamakan; guna pemerhatian umum.
+- Fakta peribadi hanya yang Hasnan bagi (sejak 2010, zaman offset). Tak sebut company, tak jual.
+- Penutup: soalan yang mencucuk, berkaitan pengalaman pembaca.
