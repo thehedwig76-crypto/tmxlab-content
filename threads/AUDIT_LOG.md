@@ -84,3 +84,39 @@ Hipotesis: purata 10:30 naik dari ~12 ke 150+ view, dan ada reply orang luar (or
 Eksperimen yang masih jalan: 08:30 situasi+tips (mula 4 Dis), siri malam ala Lamani (mula 5 Dis).
 
 **Perlu dari Hasnan**: cerita sebenar untuk suara 'aku' (post 'oversized kami 290 gsm' 1,963 view = rekod akaun) + gambar kerja sebenar.
+
+## 7 Dis 2026 (Isnin)
+
+**Angka utama** (stats.json, kemas kini 6 Dis 16:25 UTC)
+- View 30 hari: 32,176 (naik dari 30,707).
+- Harian: 3 Dis 511, 4 Dis 1,361 (tertinggi sejak 19 Nov), 5 Dis 201, 6 Dis 555. Purata 30 Nov–6 Dis: ~713/hari (audit 4 Dis: ~598). Naik, tapi masih ~70% sasaran, dan turun naik teruk.
+- Follower: 24 (tiada perubahan). 3–6 Dis: 16 like, 32 reply (kebanyakan reply sendiri).
+- Amaran kekal: 14–19 Nov (~20K view) keluar dari tetingkap 30 hari pada 14–19 Dis.
+
+**Ikut slot** (3–6 Dis, purata view)
+- 17:00 = 296 (combed cotton 853) | 08:30 = 111 (situasi+tips 226 & 161 vs soalan semata 47 & 11) | 12:30 = 84 (tips 238 vs 'teka dulu' 7) | 10:30 = 73 (pendapat pakaian 214 vs bisnes 20, 17, 41) | 20:30 = 32 (siri Business Threads 7 & 16).
+- Komen Industri SVG (6 Dis 21:55, Streetwear) = 179, 6 reply.
+
+**Ikut tag** (3–6 Dis): Streetwear 196 > Fashion Threads 180 > Behind The Scenes 29 > Business Threads 21 (n=4) > Usahawan Malaysia 17.
+
+**5 terbaik**: combed cotton 853 · tee hitam pudar buang/simpan 238 · bau apek baju 3 hari x kering 226 · outfit paling selamat 214 · komen industri SVG 179.
+**5 terburuk**: teka leher tee longgar 7 · siri 500 helai jadi saiz S 7 · LRT warna baju 11 · siri 300 helai hitam lain 16 · customer pertama dari mana 17.
+
+Keputusan eksperimen:
+- 08:30 situasi+tips (audit 3 Dis): MENANG (~190 vs ~30). Guna untuk semua 08:30.
+- 10:30 bisnes (soalan atau kenyataan): KALAH (17–41). Topik pakaian dalam format sama dapat 214. Jadi masalah dia topik bisnes, bukan format.
+- Siri malam ala Lamani + tag Business Threads: KALAH teruk (7, 16). Isi bagus, tapi hook senario panjang + tag Business Threads x sampai ke orang.
+
+**Apa diubah** (32 post ditulis semula, lama disimpan dalam simpanan.json, tanda 'dibuang: audit 2026-12-07')
+- 20:30 siri 7–20 Dis (13 post): reply siri kekal, post utama ditukar ke hook kenyataan 2 baris. Tag Business Threads → Brand Lokal Malaysia (siri brand) / Fashion Threads (siri production).
+- 10:30 10–20 Dis (11 post): bisnes → pendapat tegas pasal pakaian + 'setuju?' (Menswear/Streetwear/Fashion Threads). 8 & 9 Dis kekal bisnes sebagai sampel terakhir.
+- 08:30 9, 14, 15, 16, 17, 20 Dis: soalan semata → situasi + tips + soalan. 18 & 19 Dis kekal sebagai kawalan.
+- 12:30 15 & 17 Dis: soalan → tips (basuh tee baru, basuh baju melayu sebelum raya).
+- Tukar tag sahaja: 12:30 8, 11, 16 Dis Behind The Scenes → Fashion Threads; 14 Dis Usahawan → Brand Lokal Malaysia; semua 10:30 & 20:30 Business Threads 21–31 Dis → Brand Lokal Malaysia / Fashion Threads.
+- Jadual penuh hingga 31 Dis (24 hari), tiada tambahan.
+
+**Eksperimen baru (3 audit berturut bawah sasaran)**: buang tag Business Threads; siri malam guna hook kenyataan 2 baris (gaya 17:00 yang menang) dan simpan cerita panjang dalam reply.
+Hipotesis: 20:30 naik dari 32 ke 120+ view; 10:30 (pakaian) naik ke 150+. Semak 9 & 11 Dis. Kalau siri malam masih bawah 60, tukar 20:30 terus ke ilmu kain 2 baris tanpa siri.
+Seterusnya (audit 9 Dis): tulis semula 10:30, 08:30 dan 12:30 yang masih soalan kosong untuk 21–31 Dis.
+
+**Perlu dari Hasnan**: cerita sebenar untuk suara 'aku' (rekod akaun masih 'oversized kami 290 gsm' 1,963 view) + gambar kerja sebenar.
