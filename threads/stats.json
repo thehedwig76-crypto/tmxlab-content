@@ -3,6 +3,28 @@
   {
    "likes": 0,
    "quotes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Business Threads",
+   "text": "baju dah siap 500 helai. customer pakai sekali, basuh sekali..\n\nterus jadi saiz S 🥲\n\nni jadi kat ramai owner brand. ceri",
+   "time": "2026-12-05T13:37:18+0000",
+   "views": 8
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Behind The Scenes",
+   "text": "leher tee korang cepat longgar?\n\nteka sebab dia dulu sebelum tengok reply",
+   "time": "2026-12-04T05:39:26+0000",
+   "views": 7
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
    "replies": 0,
    "reposts": 0,
    "shares": 0,
@@ -64,7 +86,7 @@
    "tag": null,
    "text": "",
    "time": "2026-12-06T15:24:37+0000",
-   "views": 1
+   "views": 2
   },
   {
    "tag": null,
@@ -75,16 +97,6 @@
    "tag": null,
    "text": "",
    "time": "2026-11-19T01:37:12+0000"
-  },
-  {
-   "tag": null,
-   "text": "",
-   "time": "2026-11-14T11:14:33+0000"
-  },
-  {
-   "tag": null,
-   "text": "",
-   "time": "2026-11-14T08:21:44+0000"
   }
  ],
  "account_top": [
@@ -188,6 +200,17 @@
    "views": 793
   },
   {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Streetwear",
+   "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
+   "time": "2026-12-06T14:02:19+0000",
+   "views": 746
+  },
+  {
    "likes": 2,
    "quotes": 0,
    "replies": 0,
@@ -197,17 +220,6 @@
    "text": "kenapa tee putih cepat kuning kat ketiak?\n\nselalunya peluh dengan deodoran melekat kat kain. basuh cepat, jangan biar la",
    "time": "2026-11-25T12:45:30+0000",
    "views": 731
-  },
-  {
-   "likes": 3,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Usahawan Malaysia",
-   "text": "brand besar dunia ramai yang ada kilang sendiri atau kawal kilang dorang ketat\n\nbrand kecil jarang. kami kebetulan meman",
-   "time": "2026-11-14T14:00:31+0000",
-   "views": 616
   },
   {
    "likes": 1,
@@ -265,17 +277,6 @@
    "views": 477
   },
   {
-   "likes": 3,
-   "quotes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Usahawan Malaysia",
-   "text": "15 tahun aku jahit baju untuk brand orang\n\nbaru sekarang jahit untuk nama sendiri. rasa dia lain",
-   "time": "2026-11-14T12:29:59+0000",
-   "views": 458
-  },
-  {
    "likes": 0,
    "quotes": 0,
    "replies": 0,
@@ -306,7 +307,7 @@
    "tag": "Behind The Scenes",
    "text": "mesin yang jahit TMX LAB tu mesin sama yang buat jersi family day korang\n\nkerja utama kilang kami sebenarnya sublimation",
    "time": "2026-11-16T09:00:53+0000",
-   "views": 373
+   "views": 374
   },
   {
    "likes": 2,
@@ -361,12 +362,22 @@
    "tag": "brand lokal",
    "text": "soalan jujur\n\nkorang pernah beli baju brand lokal, pastu rasa kain dia sama je macam baju biasa kat pasar?",
    "time": "2026-11-17T12:30:26+0000",
-   "views": 263
+   "views": 264
+  },
+  {
+   "likes": 2,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "brand lokal",
+   "text": "banyak brand tak tahu pun baju dorang dijahit kat mana\n\nkami tahu. sebab kami yang jahit",
+   "time": "2026-11-20T12:30:08+0000",
+   "views": 246
   }
  ],
- "account_views_30d": 32176,
+ "account_views_30d": 33628,
  "account_views_daily": {
-  "2026-11-06": 184,
   "2026-11-07": 183,
   "2026-11-08": 94,
   "2026-11-09": 252,
@@ -396,7 +407,8 @@
   "2026-12-03": 511,
   "2026-12-04": 1361,
   "2026-12-05": 201,
-  "2026-12-06": 555
+  "2026-12-06": 1621,
+  "2026-12-07": 570
  },
  "followers": 24,
  "posts": {
@@ -948,7 +960,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee hitam yang dah pudar jadi kelabu\n\nbuang ke simpan buat baju tidur?",
-   "views": 238
+   "views": 239
   },
   "2026-12-05_1700": {
    "likes": 0,
@@ -970,7 +982,7 @@
    "shares": 0,
    "tag": "Business Threads",
    "text": "baju dah siap 500 helai. customer pakai sekali, basuh sekali..\n\nterus jadi saiz ",
-   "views": 7
+   "views": 8
   },
   "2026-12-06_0830": {
    "likes": 0,
@@ -981,7 +993,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "lepak mamak sampai pukul 2 pagi\n\nbaju paling selesa korang untuk mamak?",
-   "views": 47
+   "views": 48
   },
   "2026-12-06_1030": {
    "likes": 0,
@@ -992,7 +1004,7 @@
    "shares": 0,
    "tag": "Business Threads",
    "text": "owner brand.. korang muncul muka dalam content sendiri tak?\n\nkenapa ya, kenapa t",
-   "views": 41
+   "views": 42
   },
   "2026-12-06_1230": {
    "likes": 0,
@@ -1003,7 +1015,7 @@
    "shares": 0,
    "tag": "Behind The Scenes",
    "text": "baju korang nampak senget bila pakai?\n\nselalunya bukan badan yang senget. jahita",
-   "views": 24
+   "views": 25
   },
   "2026-12-06_1700": {
    "likes": 0,
@@ -1014,7 +1026,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "jahitan double kat hujung lengan dan bawah baju tu bukan hiasan\n\ndia yang buat h",
-   "views": 122
+   "views": 124
   },
   "2026-12-06_2030": {
    "likes": 0,
@@ -1025,10 +1037,10 @@
    "shares": 0,
    "tag": "Business Threads",
    "text": "order 300 helai tee hitam.\n\nsampai.. separuh hitam pekat, separuh lagi macam hit",
-   "views": 16
+   "views": 17
   },
   "2026-12-06_2155": {
-   "likes": 0,
+   "likes": 1,
    "quotes": 0,
    "replies": 6,
    "reposts": 0,
@@ -1036,8 +1048,63 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 179
+   "views": 746
+  },
+  "2026-12-07_0830": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "balik kampung naik kereta 5 jam\n\ntee kapas longgar + seluar yang ada stretch sik",
+   "views": 116
+  },
+  "2026-12-07_1030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Usahawan Malaysia",
+   "text": "orang repeat beli bukan sebab diskaun.\n\nsebab kali pertama dia beli, barang samp",
+   "views": 10
+  },
+  "2026-12-07_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee berbau walaupun dah basuh?\n\nselalunya sebab dibiar dalam mesin lama lepas si",
+   "views": 191
+  },
+  "2026-12-07_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee nipis putih pergi kerja\n\nberani, tapi bahaya",
+   "views": 231
+  },
+  "2026-12-07_2030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 4,
+   "reposts": 0,
+   "series": true,
+   "shares": 0,
+   "tag": "Brand Lokal Malaysia",
+   "text": "habis seribu dua buat logo, produk belum siap 😅\n\nlogo tu muka je. bukan brand 👇",
+   "views": 48
   }
  },
- "updated": "2026-12-06T16:25:44.574228+00:00"
+ "updated": "2026-12-07T16:23:57.650433+00:00"
 }
