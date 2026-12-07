@@ -92,3 +92,17 @@ Diilhamkan dari thread @lamanisgm pasal SVG × KRTKL (1.7K views vs biasa ~200�
 - Default: jangan kritik brand lokal yang dinamakan; guna pemerhatian umum.
 - Fakta peribadi hanya yang Hasnan bagi (sejak 2010, zaman offset). Tak sebut company, tak jual.
 - Penutup: soalan yang mencucuk, berkaitan pengalaman pembaca.
+
+## Storytelling ala Lamani (mula 8 Dis, SETIAP HARI slot 8:30 malam, sampai 31 Dis)
+Permintaan Hasnan 7 Dis: konten mesti BERCERITA macam thread @lamanisgm ("Front of House vs Back of House" SVG, "Aku nak jujur...", "jersey World Cup ambil 3 tahun"). Pattern yang dikaji dari Threads (@lamanisgm, @azizulmarhan, #usahawanmalaysia):
+1. Hook fakta mengejut / angka / tahun ("1889. dua mesin jahit.", "saham jatuh bawah $1").
+2. Cerita berturutan, satu idea satu bahagian, ayat pendek, 4–6 reply.
+3. Detik pusingan: masalah → keputusan pelik → hasil.
+4. Lensa orang dalam pembuatan pakaian: kain, potong, jahit, QC, kapasiti, komplen customer.
+5. Pelajaran untuk owner brand lokal (tanpa menjual, tanpa sebut syarikat).
+6. Tutup dengan soalan yang orang senang jawab.
+Jenis cerita:
+- Kisah brand dunia (Champion, Carhartt, Supreme, Uniqlo, Lacoste, Stüssy, Nike, BAPE, Zara, Muji, Ralph Lauren, Converse, Crocs, Levi's, Patagonia, White Oak). SEMUA fakta/angka mesti disemak dengan web search dulu.
+- Komen Industri (Rabu): isu semasa brand lokal, puji dulu, kritik membina.
+- "Cerita aku": HANYA fakta Hasnan beri (sejak 2010 zaman offset, sijil kemahiran printing, gelar bidang 'pembuatan pakaian', yang kekal = orang dari dulu bukan instant join, newcomer fikir overhead, fokus marketing & sales). Jangan tambah pengalaman/klien rekaan.
+Slot lain (8:30 pagi, 10:30, 12:30, 5:00 ptg) kekal tips/fakta pendek yang menang; audit harian boleh tukar ke storytelling jika slot 8:30 malam meletup.
