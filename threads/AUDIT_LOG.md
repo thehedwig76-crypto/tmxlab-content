@@ -120,3 +120,11 @@ Hipotesis: 20:30 naik dari 32 ke 120+ view; 10:30 (pakaian) naik ke 150+. Semak 
 Seterusnya (audit 9 Dis): tulis semula 10:30, 08:30 dan 12:30 yang masih soalan kosong untuk 21–31 Dis.
 
 **Perlu dari Hasnan**: cerita sebenar untuk suara 'aku' (rekod akaun masih 'oversized kami 290 gsm' 1,963 view) + gambar kerja sebenar.
+
+## 8 Dis 2026 (00:30, audit manual atas permintaan Hasnan)
+- View 30 hari: 33,628 (naik dari 32,176). Sehari: 6 Dis 1,621 (tertinggi setakat ni), 7 Dis 570. Follower 24.
+- Meletup: Komen Industri SVG (6 Dis, Streetwear) 746 view, 13x purata slot 8:30 malam (57). Kedua tertinggi sepanjang masa selepas 'combed cotton' (853).
+- Purata 1–7 Dis ikut slot: 17:00 = 325, 08:30 = 102, 12:30 = 95, 20:30 = 57, 10:30 = 47.
+- Purata ikut tag: Streetwear 321, Fashion Threads 192, Behind The Scenes 55, Brand Lokal 48, Usahawan 33, Business Threads 22.
+- Tindakan: semua thread storytelling 8:30 malam (8–30 Dis) ditukar tag ke Streetwear / Fashion Threads sahaja (buang Business Threads & Brand Lokal Malaysia yang lemah).
+- Hipotesis: cerita + komen isu semasa dengan tag Streetwear tarik view jauh lebih tinggi; 10:30 (soalan bisnes) paling lemah, calon untuk ditukar ke format cerita pendek oleh audit harian.

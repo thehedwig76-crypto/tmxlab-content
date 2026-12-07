@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 7 Dis 2026 (8:30 malam = storytelling setiap hari).
+5 post sehari. Panduan: `STRATEGI.md`. Audit terakhir: 8 Dis 2026 (`AUDIT_LOG.md`).
 
 
 ## Isnin, 23 Nov 2026
@@ -169,7 +169,7 @@
 | 10:30 | Menswear | seluar slack hitam dengan tee putih tebal  outfit paling underrated untuk lelaki malaysia. setuju? |
 | 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description:  jenis kain, gsm, ukuran badan dalam cm. kalau tiga-ti… |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa  sebelah licin, sebelah lagi ada corak kecil macam sisik |
-| 20:30 | Brand Lokal Malaysia | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+5 reply) |
+| 20:30 | Streetwear | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+5 reply) |
 
 ## Jumaat, 11 Dis 2026
 
@@ -189,7 +189,7 @@
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
 | 12:30 | Behind The Scenes | benda orang kilang paling tak suka  benang terjulur yang terlepas QC. sebab tu QC kena teliti |
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan  yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
-| 20:30 | Business Threads | Uniqlo yg korang kenal sekarang.. asal dari kedai baju lelaki ayah dia kat pekan Ube, Jepun. (+5 reply) |
+| 20:30 | Fashion Threads | Uniqlo yg korang kenal sekarang.. asal dari kedai baju lelaki ayah dia kat pekan Ube, Jepun. (+5 reply) |
 
 ## Ahad, 13 Dis 2026
 
@@ -199,7 +199,7 @@
 | 10:30 | Menswear | lelaki patut ada lebih banyak tee polos dari tee bergrafik.  grafik cepat bosan. polos boleh ulang tiap minggu… |
 | 12:30 | Fashion Threads | hoodie kat malaysia  bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
 | 17:00 | Fashion Threads | kasut putih bersih  naikkan semua outfit, walaupun baju biasa je |
-| 20:30 | Business Threads | 1889. dua mesin jahit. satu loft kecik kat Detroit.  itu permulaan Carhartt. (+5 reply) |
+| 20:30 | Fashion Threads | 1889. dua mesin jahit. satu loft kecik kat Detroit.  itu permulaan Carhartt. (+5 reply) |
 
 ## Isnin, 14 Dis 2026
 
@@ -259,7 +259,7 @@
 | 10:30 | Streetwear | jaket denim kat malaysia  cantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju  orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua  bukan malas. itu strategi |
-| 20:30 | Business Threads | kebanyakan brand fesyen rancang koleksi berbulan2 awal. Zara pulak terkenal sebab boleh design, buat & hantar … (+5 reply) |
+| 20:30 | Fashion Threads | kebanyakan brand fesyen rancang koleksi berbulan2 awal. Zara pulak terkenal sebab boleh design, buat & hantar … (+5 reply) |
 
 ## Ahad, 20 Dis 2026
 
@@ -269,7 +269,7 @@
 | 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
 | 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang  kemas, tapi tak nampak macam salah masuk majlis malam |
 | 17:00 | Fashion Threads | potongan 'drop shoulder' tu jahitan bahu jatuh bawah sikit dari bahu sebenar  sebab tu oversized nampak santai |
-| 20:30 | Brand Lokal Malaysia | ada satu brand Jepun yg nama dia sendiri maksudnya.. 'tiada jenama'. (+5 reply) |
+| 20:30 | Fashion Threads | ada satu brand Jepun yg nama dia sendiri maksudnya.. 'tiada jenama'. (+5 reply) |
 
 ## Isnin, 21 Dis 2026
 
@@ -309,7 +309,7 @@
 | 10:30 | Brand Lokal Malaysia | bisnes korang start dengan modal kecik ke besar?  x payah sebut angka pun takpe |
 | 12:30 | Brand Lokal Malaysia | satu benda yang brand lokal kena improve? |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
-| 20:30 | Business Threads | 2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. (+5 reply) |
+| 20:30 | Fashion Threads | 2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. (+5 reply) |
 
 ## Jumaat, 25 Dis 2026
 
@@ -329,7 +329,7 @@
 | 10:30 | Brand Lokal Malaysia | satu benda korang belajar tentang customer tahun ni? |
 | 12:30 | Fashion Threads | boxing day sale  korang beli baju ke tengok je? |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
-| 20:30 | Brand Lokal Malaysia | musim sale hujung tahun. semua brand jerit diskaun.  aku teringat satu iklan paling pelik pernah keluar hari s… (+5 reply) |
+| 20:30 | Fashion Threads | musim sale hujung tahun. semua brand jerit diskaun.  aku teringat satu iklan paling pelik pernah keluar hari s… (+5 reply) |
 
 ## Ahad, 27 Dis 2026
 
@@ -339,7 +339,7 @@
 | 10:30 | Usahawan Malaysia | brand lokal yang korang beli lebih dari sekali..  sebab apa? |
 | 12:30 | Usahawan Malaysia | satu benda aku belajar buat brand tahun ni  sabar tu bukan pilihan. memang kena |
 | 17:00 | Fashion Threads | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
-| 20:30 | Brand Lokal Malaysia | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
+| 20:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 
 ## Isnin, 28 Dis 2026
 
@@ -359,7 +359,7 @@
 | 10:30 | Usahawan Malaysia | customer tanya "boleh kurang tak?"..  korang jawab macam mana? 😂 |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
 | 17:00 | Fashion Threads | pique tu tenunan polo yang ada tekstur kecil2 macam jaring  sebab tu polo nampak lain dari tshirt biasa |
-| 20:30 | Business Threads | dua minggu ni aku cerita pasal brand2 besar dunia. Champion. Carhartt. Converse. Levi's. Nike.  rupanya ada sa… (+4 reply) |
+| 20:30 | Fashion Threads | dua minggu ni aku cerita pasal brand2 besar dunia. Champion. Carhartt. Converse. Levi's. Nike.  rupanya ada sa… (+4 reply) |
 
 ## Rabu, 30 Dis 2026
 
