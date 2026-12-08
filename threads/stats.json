@@ -134,17 +134,6 @@
    "views": 1211
   },
   {
-   "likes": 3,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "pagi2 dah fikir nak pakai apa\n\nkorang jenis rancang malam sebelum, atau capai je apa yang ada?",
-   "time": "2026-11-15T00:30:23+0000",
-   "views": 1196
-  },
-  {
    "likes": 4,
    "quotes": 0,
    "replies": 0,
@@ -164,7 +153,7 @@
    "tag": "Malaysia Threads",
    "text": "34 darjah kat luar. 18 darjah dalam ofis\n\nbaju apa yang boleh survive dua2?",
    "time": "2026-11-20T00:30:06+0000",
-   "views": 1129
+   "views": 1130
   },
   {
    "likes": 8,
@@ -208,7 +197,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 746
+   "views": 766
   },
   {
    "likes": 2,
@@ -271,6 +260,17 @@
    "replies": 0,
    "reposts": 0,
    "shares": 0,
+   "tag": "Business Threads",
+   "text": "brand yang posting hari-hari belum tentu hidup.\n\nbalas mesej customer dalam sejam.. tu baru nampak hidup. setuju?",
+   "time": "2026-12-08T02:34:59+0000",
+   "views": 494
+  },
+  {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
    "tag": "Fashion Threads",
    "text": "nak tahu tee tu kapas ke bukan?\n\nkapas rasa sejuk dan serap peluh. polyester rasa licin sikit",
    "time": "2026-11-29T04:55:56+0000",
@@ -308,17 +308,6 @@
    "text": "mesin yang jahit TMX LAB tu mesin sama yang buat jersi family day korang\n\nkerja utama kilang kami sebenarnya sublimation",
    "time": "2026-11-16T09:00:53+0000",
    "views": 374
-  },
-  {
-   "likes": 2,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Brand Lokal Malaysia",
-   "text": "hujung minggu macam ni\n\nkorang beli baju online ke jalan mall?",
-   "time": "2026-11-15T04:30:49+0000",
-   "views": 298
   },
   {
    "likes": 1,
@@ -365,6 +354,17 @@
    "views": 264
   },
   {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "ofis aircond 16 darjah, luar 35 darjah\n\ntrick dia lapisan nipis, bukan satu baju tebal. senang buka bila keluar panas\n\nk",
+   "time": "2026-12-08T01:23:30+0000",
+   "views": 257
+  },
+  {
    "likes": 2,
    "quotes": 0,
    "replies": 0,
@@ -376,7 +376,7 @@
    "views": 246
   }
  ],
- "account_views_30d": 33629,
+ "account_views_30d": 34575,
  "account_views_daily": {
   "2026-11-07": 183,
   "2026-11-08": 94,
@@ -408,7 +408,7 @@
   "2026-12-04": 1361,
   "2026-12-05": 201,
   "2026-12-06": 1621,
-  "2026-12-07": 571
+  "2026-12-07": 1517
  },
  "followers": 24,
  "posts": {
@@ -817,7 +817,7 @@
    "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "aku masuk bidang ni dengan sijil kemahiran printing.\n\nbukan jahit. bukan fesyen.",
-   "views": 97
+   "views": 98
   },
   "2026-12-03_0830": {
    "likes": 0,
@@ -938,7 +938,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "makan nasi kandar pakai baju putih.. berani ke?\n\nkalau kena kuah, jangan gosok. ",
-   "views": 161
+   "views": 162
   },
   "2026-12-05_1030": {
    "likes": 2,
@@ -960,7 +960,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee hitam yang dah pudar jadi kelabu\n\nbuang ke simpan buat baju tidur?",
-   "views": 239
+   "views": 240
   },
   "2026-12-05_1700": {
    "likes": 0,
@@ -1004,7 +1004,7 @@
    "shares": 0,
    "tag": "Business Threads",
    "text": "owner brand.. korang muncul muka dalam content sendiri tak?\n\nkenapa ya, kenapa t",
-   "views": 42
+   "views": 43
   },
   "2026-12-06_1230": {
    "likes": 0,
@@ -1048,7 +1048,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 746
+   "views": 766
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1059,7 +1059,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "balik kampung naik kereta 5 jam\n\ntee kapas longgar + seluar yang ada stretch sik",
-   "views": 116
+   "views": 119
   },
   "2026-12-07_1030": {
    "likes": 0,
@@ -1081,7 +1081,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee berbau walaupun dah basuh?\n\nselalunya sebab dibiar dalam mesin lama lepas si",
-   "views": 191
+   "views": 209
   },
   "2026-12-07_1700": {
    "likes": 0,
@@ -1092,7 +1092,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee nipis putih pergi kerja\n\nberani, tapi bahaya",
-   "views": 232
+   "views": 244
   },
   "2026-12-07_2030": {
    "likes": 0,
@@ -1103,8 +1103,41 @@
    "shares": 0,
    "tag": "Brand Lokal Malaysia",
    "text": "habis seribu dua buat logo, produk belum siap 😅\n\nlogo tu muka je. bukan brand 👇",
-   "views": 48
+   "views": 50
+  },
+  "2026-12-08_0830": {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "ofis aircond 16 darjah, luar 35 darjah\n\ntrick dia lapisan nipis, bukan satu baju",
+   "views": 257
+  },
+  "2026-12-08_1030": {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Business Threads",
+   "text": "brand yang posting hari-hari belum tentu hidup.\n\nbalas mesej customer dalam seja",
+   "views": 494
+  },
+  "2026-12-08_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "laser cut boleh tebuk corak kat kain\n\ntapi untuk tee harian, simple je cukup",
+   "views": 132
   }
  },
- "updated": "2026-12-07T16:38:15.583551+00:00"
+ "updated": "2026-12-08T07:23:36.254287+00:00"
 }
