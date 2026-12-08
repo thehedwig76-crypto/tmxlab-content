@@ -146,3 +146,11 @@ Seterusnya (audit 9 Dis): tulis semula 10:30, 08:30 dan 12:30 yang masih soalan 
 **Hipotesis**: kekal dari audit 00:30 — storytelling 20:30 dengan tag Streetwear/Fashion Threads (mula malam ni, hoodie) patut lepas 150+. 10:30 pakaian kena capai ~150+ (semak 10 & 11 Dis).
 Seterusnya: 23–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30) — tulis semula 5 sehari dalam audit akan datang.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 8 Dis 2026 (15:30, audit manual atas permintaan Hasnan + kaji thread Lamani ke-2 pasal SVG)
+- Stats dikemas kini 15:23. View 30 hari: 34,575 (naik dari 33,629). 7 Dis betul = 1,517 (bukan 571, data lewat). Follower 24.
+- Hari ini setakat ni: 10:30 'brand yang posting hari-hari belum tentu hidup' (Business Threads) 494 view dlm ~5 jam, rekod slot 10:30 (purata 47). 08:30 aircond 257, 12:30 laser cut 132. SVG (6 Dis) kini 766.
+- Pengajaran: slot 10:30 bukan kalah sebab topik bisnes; kalah sebab SOALAN kosong. Pendapat tegas/kontra (statement) menang.
+- Thread Lamani ke-2 pasal SVG (7 Dis, 7 bahagian, 66 like, 8 reply, 4 repost, 4 share vs 12 like thread pertama). Pattern baru: hook aspirasi 'nak brand kau jadi macam X? mesti nak kan?', sambung isu yg masih panas (sekuel), senario 'katakan…' dgn angka andaian, tutup dgn soalan refleksi pada owner ('selain duit, apa yg dah terkumpul?').
+- Tindakan: 9 Dis hook collab ditukar ke gaya aspirasi; 10 Dis tambah reply senario 'katakan' (overhead); Supreme (11 Dis) ditukar tempat dgn Ralph Lauren (21 Dis) sebab Lamani baru guna fakta Supreme $1.5b semalam, elak nampak meniru; 29 Dis tutup dgn soalan refleksi.
+- Hipotesis: hook aspirasi + senario andaian naikkan reply/repost thread 8:30 malam.

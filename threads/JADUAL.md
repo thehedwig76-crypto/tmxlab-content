@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Audit terakhir: 8 Dis 2026 (10:40) (`AUDIT_LOG.md`).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 8 Dis 2026 (audit 15:30).
 
 
 ## Isnin, 23 Nov 2026
@@ -159,7 +159,7 @@
 | 10:30 | Fashion Threads | beli baju ikut saiz badan sekarang. bukan saiz 'nanti lepas kurus'.  baju yang tunggu badan berubah selalunya … |
 | 12:30 | Fashion Threads | baju gym jangan basuh air panas  kain sukan banyak campur spandex. panas buat dia hilang regang, lama-lama lon… |
 | 17:00 | Fashion Threads | baju print penuh depan belakang  cantik sekali pakai. lepas tu malu nak ulang |
-| 20:30 | Streetwear | kenapa brand lokal skrg semua nak collab? 🤔  aku nampak ada 2 jenis.. (+4 reply) |
+| 20:30 | Streetwear | nak brand kau collab dgn brand besar? mesti nak kan 😏  tapi aku nampak ada 2 jenis collab.. satu naikkan nama,… (+4 reply) |
 
 ## Khamis, 10 Dis 2026
 
@@ -169,7 +169,7 @@
 | 10:30 | Menswear | seluar slack hitam dengan tee putih tebal  outfit paling underrated untuk lelaki malaysia. setuju? |
 | 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description:  jenis kain, gsm, ukuran badan dalam cm. kalau tiga-ti… |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa  sebelah licin, sebelah lagi ada corak kecil macam sisik |
-| 20:30 | Streetwear | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+5 reply) |
+| 20:30 | Streetwear | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+6 reply) |
 
 ## Jumaat, 11 Dis 2026
 
@@ -179,7 +179,7 @@
 | 10:30 | Fashion Threads | baju mahal x semestinya baju bagus.  baju bagus tu yang korang capai dulu setiap kali buka almari. setuju? |
 | 12:30 | Fashion Threads | nak tahu kain tebal ke nipis tanpa tengok label?  angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track  bukan gaya. itu menyerah |
-| 20:30 | Streetwear | kos buka kedai pertama Supreme tahun 1994.. dikatakan lebih kurang $12,000 je.  26 tahun lepas tu, brand tu di… (+5 reply) |
+| 20:30 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
 
 ## Sabtu, 12 Dis 2026
 
@@ -279,7 +279,7 @@
 | 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
-| 20:30 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
+| 20:30 | Streetwear | kos buka kedai pertama Supreme tahun 1994.. dikatakan lebih kurang $12,000 je.  26 tahun lepas tu, brand tu di… (+5 reply) |
 
 ## Selasa, 22 Dis 2026
 
