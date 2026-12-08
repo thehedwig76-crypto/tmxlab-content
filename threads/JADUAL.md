@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Audit terakhir: 8 Dis 2026 (`AUDIT_LOG.md`).
+5 post sehari. Panduan: `STRATEGI.md`. Audit terakhir: 8 Dis 2026 (10:40) (`AUDIT_LOG.md`).
 
 
 ## Isnin, 23 Nov 2026
@@ -156,7 +156,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | pergi pasar malam lepas maghrib, sesak, panas  tee kapas warna gelap paling selamat. peluh x nampak, kuah tert… |
-| 10:30 | Usahawan Malaysia | brand kecik x payah ada semua saiz XS sampai 5XL masa mula.  stok tersangkut, duit beku. mula dengan saiz yang… |
+| 10:30 | Fashion Threads | beli baju ikut saiz badan sekarang. bukan saiz 'nanti lepas kurus'.  baju yang tunggu badan berubah selalunya … |
 | 12:30 | Fashion Threads | baju gym jangan basuh air panas  kain sukan banyak campur spandex. panas buat dia hilang regang, lama-lama lon… |
 | 17:00 | Fashion Threads | baju print penuh depan belakang  cantik sekali pakai. lepas tu malu nak ulang |
 | 20:30 | Streetwear | kenapa brand lokal skrg semua nak collab? 🤔  aku nampak ada 2 jenis.. (+4 reply) |
@@ -275,8 +275,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | monokrom satu badan  berani ke? |
-| 10:30 | Usahawan Malaysia | diskaun selalu..  tolong brand, atau bunuh brand perlahan-lahan? |
+| 08:30 | Fashion Threads | jalan pasar tani pagi, matahari dah terik  tee warna cerah + topi lagi selamat. warna gelap serap panas lebih.… |
+| 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
 | 20:30 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
@@ -285,8 +285,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | korang kenal brand lokal dari mana?  threads, tiktok, ig, atau kawan? |
-| 10:30 | Brand Lokal Malaysia | satu tool percuma yang paling banyak tolong bisnes korang? |
+| 08:30 | Fashion Threads | musim kenduri hujung tahun, bawah khemah panas, beratur ambil nasi  batik kain kapas lagi selamat dari kain be… |
+| 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
 | 20:30 | Streetwear | nama kat patch buku lali Converse tu.. bukan nama founder. itu nama seorang salesman. (+5 reply) |

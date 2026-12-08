@@ -128,3 +128,21 @@ Seterusnya (audit 9 Dis): tulis semula 10:30, 08:30 dan 12:30 yang masih soalan 
 - Purata ikut tag: Streetwear 321, Fashion Threads 192, Behind The Scenes 55, Brand Lokal 48, Usahawan 33, Business Threads 22.
 - Tindakan: semua thread storytelling 8:30 malam (8–30 Dis) ditukar tag ke Streetwear / Fashion Threads sahaja (buang Business Threads & Brand Lokal Malaysia yang lemah).
 - Hipotesis: cerita + komen isu semasa dengan tag Streetwear tarik view jauh lebih tinggi; 10:30 (soalan bisnes) paling lemah, calon untuk ditukar ke format cerita pendek oleh audit harian.
+
+## 8 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 7 Dis 16:38 UTC; tiada data baru sejak audit 00:30)
+- View 30 hari: 33,629 (rata dengan audit 00:30). Sehari: 7 Dis 571 vs 6 Dis 1,621 (turun 65%). Follower 24.
+- Purata post 1–7 Dis = 142 view; ambang meletup = 284. **Tiada post meletup semalam.**
+- 7 Dis ikut view: 17:00 tee nipis putih 232 · 12:30 tee berbau 191 · 08:30 balik kampung 116 (2 reply) · 20:30 logo seribu dua 48 (4 reply sendiri, <4 jam) · 10:30 repeat beli bukan sebab diskaun 10.
+- 10:30 bisnes kalah 4 hari berturut (5 Dis 17, 6 Dis 42, 7 Dis 10; 4 Dis 20). Format pakaian di slot sama: 214.
+
+**Apa diubah** (5 post, lama disimpan dalam simpanan.json, tanda 'dibuang: audit 2026-12-08 (10:40)')
+- 9 Dis 10:30: bisnes (saiz XS–5XL, Usahawan) → pendapat pakaian 'beli ikut saiz badan sekarang' + setuju? (Fashion Threads). Sampel bisnes terakhir dah cukup (8 Dis).
+- 21 & 22 Dis 10:30: soalan bisnes kosong (diskaun / tool percuma) → pendapat tegas pakaian + setuju? (Streetwear, Menswear).
+- 21 & 22 Dis 08:30: soalan kosong (monokrom / kenal brand lokal dari mana) → situasi + tips + soalan (format 08:30 yang menang).
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, ≤500 aksara.
+
+**Hipotesis**: kekal dari audit 00:30 — storytelling 20:30 dengan tag Streetwear/Fashion Threads (mula malam ni, hoodie) patut lepas 150+. 10:30 pakaian kena capai ~150+ (semak 10 & 11 Dis).
+Seterusnya: 23–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30) — tulis semula 5 sehari dalam audit akan datang.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
