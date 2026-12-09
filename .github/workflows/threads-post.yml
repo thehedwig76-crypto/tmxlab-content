@@ -53,3 +53,28 @@ jobs:
             git pull --rebase -q || true
             git push
           fi
+
+      - name: Story Instagram (setiap post Threads)
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then exit 0; fi
+          pip install -q pillow
+          python3 scripts/threads_story.py render
+          git config user.name "tmxlab-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -n "$(git status --porcelain threads/stories)" ]; then
+            git add threads/stories
+            git commit -m "threads: gambar story"
+            git pull --rebase -q || true
+            git push
+            sleep 20
+            STORY_SHA=$(git rev-parse HEAD) python3 scripts/threads_story.py post
+          fi
+          if [ -n "$(git status --porcelain threads/stories.json)" ]; then
+            git add threads/stories.json
+            git commit -m "threads: rekod story"
+            git pull --rebase -q || true
+            git push
+          fi
