@@ -154,3 +154,24 @@ Seterusnya: 23–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30) — tul
 - Thread Lamani ke-2 pasal SVG (7 Dis, 7 bahagian, 66 like, 8 reply, 4 repost, 4 share vs 12 like thread pertama). Pattern baru: hook aspirasi 'nak brand kau jadi macam X? mesti nak kan?', sambung isu yg masih panas (sekuel), senario 'katakan…' dgn angka andaian, tutup dgn soalan refleksi pada owner ('selain duit, apa yg dah terkumpul?').
 - Tindakan: 9 Dis hook collab ditukar ke gaya aspirasi; 10 Dis tambah reply senario 'katakan' (overhead); Supreme (11 Dis) ditukar tempat dgn Ralph Lauren (21 Dis) sebab Lamani baru guna fakta Supreme $1.5b semalam, elak nampak meniru; 29 Dis tutup dgn soalan refleksi.
 - Hipotesis: hook aspirasi + senario andaian naikkan reply/repost thread 8:30 malam.
+
+## 9 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 8 Dis 16:40 UTC)
+- View 30 hari: 34,521 (rata, audit 8 Dis 15:30: 34,575). Sehari: 7 Dis 1,526 vs 6 Dis 1,621 (-6%). 8 Dis baru 120 (data belum lengkap, macam 7 Dis dulu 571 → 1,517). Follower 24 (tiada perubahan).
+- Purata post 2–8 Dis = 157 view (median 63); ambang meletup = 313.
+
+**8 Dis ikut view**: 10:30 'brand yang posting hari-hari belum tentu hidup' **503 (MELETUP, 3.2x, rekod slot 10:30)** · 08:30 aircond 16 darjah 267 · 12:30 laser cut 134 · 17:00 tagless 52 (baru ~7 jam) · 20:30 Champion hoodie 15 (baru ~4 jam, 5 reply sendiri).
+
+**Purata slot 2–8 Dis**: 17:00 = 294 · 08:30 = 123 · 10:30 = 118 · 12:30 = 116 · 20:30 = 42 (7 hari berturut bawah 125; 5–8 Dis: 9, 17, 50, 15). Komen Industri SVG pukul 21:55 (bukan 20:30) = 782.
+**Purata tag**: Streetwear 498 (n=2) > Fashion Threads 182 > Business Threads 118 (dulu 22; naik sebab post 503) > Behind The Scenes 55 > Brand Lokal 50 > Usahawan 42.
+**Format**: kenyataan tegas / ilmu 2 baris menang (17:00, 10:30 8 Dis). Soalan kosong kalah. Cerita malam bagus isi tapi view rendah, kecuali SVG (isu semasa, 21:55).
+
+**Apa diubah** (5 post, lama dalam simpanan.json tanda 'audit 2026-12-09')
+- Cerita malam 9, 10, 11 Dis: masa 20:30 → 21:45 (isi kekal, id ditukar). Sebab: 20:30 bertembung waktu isyak/makan malam; satu-satunya thread malam yang meletup (SVG) keluar ~22:00.
+- 11 Dis 10:30: pendapat pakaian → kenyataan bisnes 'brand yang ada 20 design belum tentu kuat.. satu tee orang beli ulang 3 kali' + setuju? (Business Threads), ulang format yang meletup semalam.
+- 12 Dis 12:30: tag Behind The Scenes → Fashion Threads (BTS purata 55).
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, ≤500 aksara.
+
+**Hipotesis**: (1) cerita malam pukul 21:45 dapat 120+ view (vs 42 pada 20:30). Semak 10–12 Dis; kalau menang, pindah semua cerita 12–31 Dis ke 21:45. (2) 10:30 menang bila kenyataan tegas/kontra, bukan sebab topik pakaian vs bisnes. Banding 9 & 10 Dis (pakaian) dgn 11 Dis (bisnes).
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).

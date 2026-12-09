@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 8 Dis 2026 (audit 15:30).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 9 Dis 2026 (audit harian 10:40). Eksperimen 9–11 Dis: cerita malam pukul 21:45 (bukan 20:30).
 
 
 ## Isnin, 23 Nov 2026
@@ -159,7 +159,7 @@
 | 10:30 | Fashion Threads | beli baju ikut saiz badan sekarang. bukan saiz 'nanti lepas kurus'.  baju yang tunggu badan berubah selalunya … |
 | 12:30 | Fashion Threads | baju gym jangan basuh air panas  kain sukan banyak campur spandex. panas buat dia hilang regang, lama-lama lon… |
 | 17:00 | Fashion Threads | baju print penuh depan belakang  cantik sekali pakai. lepas tu malu nak ulang |
-| 20:30 | Streetwear | nak brand kau collab dgn brand besar? mesti nak kan 😏  tapi aku nampak ada 2 jenis collab.. satu naikkan nama,… (+4 reply) |
+| 21:45 | Streetwear | nak brand kau collab dgn brand besar? mesti nak kan 😏  tapi aku nampak ada 2 jenis collab.. satu naikkan nama,… (+4 reply) |
 
 ## Khamis, 10 Dis 2026
 
@@ -169,17 +169,17 @@
 | 10:30 | Menswear | seluar slack hitam dengan tee putih tebal  outfit paling underrated untuk lelaki malaysia. setuju? |
 | 12:30 | Fashion Threads | nak beli tee online, cari tiga benda dalam description:  jenis kain, gsm, ukuran badan dalam cm. kalau tiga-ti… |
 | 17:00 | Fashion Threads | kain 'single jersey' tu kain tee biasa  sebelah licin, sebelah lagi ada corak kecil macam sisik |
-| 20:30 | Streetwear | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+6 reply) |
+| 21:45 | Streetwear | aku nak jujur sikit pasal bidang ni.  aku masuk sejak 2010, zaman offset lagi. setiap tahun ada muka baru masu… (+6 reply) |
 
 ## Jumaat, 11 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | kerja field, keluar masuk kereta sepanjang hari  tee cvc lagi tahan dari kapas penuh. kurang kedut, cepat keri… |
-| 10:30 | Fashion Threads | baju mahal x semestinya baju bagus.  baju bagus tu yang korang capai dulu setiap kali buka almari. setuju? |
+| 10:30 | Business Threads | brand yang ada 20 design belum tentu kuat.  brand yang ada satu tee orang beli ulang 3 kali.. tu yang susah nak lawan. se… |
 | 12:30 | Fashion Threads | nak tahu kain tebal ke nipis tanpa tengok label?  angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track  bukan gaya. itu menyerah |
-| 20:30 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
+| 21:45 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
 
 ## Sabtu, 12 Dis 2026
 
@@ -187,7 +187,7 @@
 |---|---|---|
 | 08:30 | Fashion Threads | main futsal malam, terus pergi makan  jersi cepat kering, tapi bau dia melekat. bawa satu tee kapas dalam beg.… |
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
-| 12:30 | Behind The Scenes | benda orang kilang paling tak suka  benang terjulur yang terlepas QC. sebab tu QC kena teliti |
+| 12:30 | Fashion Threads | benda orang kilang paling tak suka  benang terjulur yang terlepas QC. sebab tu QC kena teliti |
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan  yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
 | 20:30 | Fashion Threads | Uniqlo yg korang kenal sekarang.. asal dari kedai baju lelaki ayah dia kat pekan Ube, Jepun. (+5 reply) |
 
