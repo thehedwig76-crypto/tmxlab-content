@@ -175,3 +175,26 @@ Seterusnya: 23–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30) — tul
 
 **Hipotesis**: (1) cerita malam pukul 21:45 dapat 120+ view (vs 42 pada 20:30). Semak 10–12 Dis; kalau menang, pindah semua cerita 12–31 Dis ke 21:45. (2) 10:30 menang bila kenyataan tegas/kontra, bukan sebab topik pakaian vs bisnes. Banding 9 & 10 Dis (pakaian) dgn 11 Dis (bisnes).
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 10 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 10 Dis 01:11)
+- View 30 hari: 34,736 (naik sikit dari 34,521). Sehari (data lewat macam biasa): 8 Dis 388, 9 Dis 41 (belum lengkap). Follower 24 (rata).
+- Purata post 3–9 Dis = 141 view; ambang meletup = 282. **Tiada post meletup 9 Dis.** Meletup terakhir: 10:30 8 Dis 'brand yang posting hari-hari belum tentu hidup' 511.
+
+**9 Dis ikut view**: 12:30 baju gym air panas 123 · 10:30 beli ikut saiz badan sekarang (pakaian + setuju?) 76 · 21:45 collab hook aspirasi 11 (baru ~3 jam, 4 reply sendiri) · 08:30 pasar malam 10 · 17:00 baju print penuh 8. Hari lemah menyeluruh; 08:30 & 17:00 jatuh walaupun format menang (mungkin capaian akaun turun / data lewat).
+
+**Purata slot 3–9 Dis**: 17:00 = 213 · 10:30 = 127 · 08:30 = 121 · 12:30 = 115 · 20:30 = 36 (6 hari) · 21:55 SVG = 810 · 21:45 = 11 (n=1).
+**Purata tag**: Streetwear 345 (n=3) > Fashion Threads 149 > Business Threads 120 > Brand Lokal 50 > Behind The Scenes 30 > Usahawan 14.
+**Format**: kenyataan tegas bisnes 10:30 = 511 vs kenyataan pakaian 10:30 = 76–214. Soalan kosong kekal paling lemah.
+
+**Apa diubah** (5 post, lama dalam simpanan.json tanda 'audit 2026-12-10')
+- 23 Dis 08:30: soalan kosong 'polo dengan jeans ok ke outdated?' → situasi + tips + soalan (lepak dgn geng lama).
+- 23 Dis 10:30 & 24 Dis 10:30: soalan bisnes kosong (cuti ke kerja / modal kecik ke besar) → kenyataan tegas bisnes + setuju? (Business Threads), ulang format 511.
+- 24 Dis 12:30: soalan kosong 'brand lokal kena improve' → tips pilling (Fashion Threads).
+- 14 Dis 12:30: tag Brand Lokal Malaysia → Fashion Threads (tukar tag sahaja).
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, ≤500 aksara.
+
+**Hipotesis**: (1) 10:30 kenyataan tegas BISNES (11, 23, 24 Dis) kalahkan kenyataan pakaian; semak 11 Dis. (2) Eksperimen 21:45 belum boleh dinilai (9 Dis baru 3 jam). Kalau 10 & 11 Dis pun bawah 60, cerita malam kekal (permintaan Hasnan) tapi hook ditukar ke gaya komen isu/kenyataan orang dalam macam SVG.
+Seterusnya: 25–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30, 17:00) — tulis semula dalam audit akan datang.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).

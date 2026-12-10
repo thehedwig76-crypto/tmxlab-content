@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 9 Dis 2026 (audit harian 10:40). Eksperimen 9–11 Dis: cerita malam pukul 21:45 (bukan 20:30).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 10 Dis 2026 (audit harian 10:40). Eksperimen 9–11 Dis: cerita malam pukul 21:45 (bukan 20:30).
 
 
 ## Isnin, 23 Nov 2026
@@ -176,7 +176,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | kerja field, keluar masuk kereta sepanjang hari  tee cvc lagi tahan dari kapas penuh. kurang kedut, cepat keri… |
-| 10:30 | Business Threads | brand yang ada 20 design belum tentu kuat.  brand yang ada satu tee orang beli ulang 3 kali.. tu yang susah nak lawan. se… |
+| 10:30 | Business Threads | brand yang ada 20 design belum tentu kuat.  brand yang ada satu tee orang beli ulang 3 kali.. tu yang susah na… |
 | 12:30 | Fashion Threads | nak tahu kain tebal ke nipis tanpa tengok label?  angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track  bukan gaya. itu menyerah |
 | 21:45 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
@@ -207,7 +207,7 @@
 |---|---|---|
 | 08:30 | Fashion Threads | masuk mall dari parking, panas ke sejuk dalam 10 saat  baju basah peluh terus kena aircond, tu yang menggigil.… |
 | 10:30 | Fashion Threads | kasut mahal dengan tee lusuh  lagi teruk dari kasut biasa dengan tee yang kemas. setuju? |
-| 12:30 | Brand Lokal Malaysia | kenapa harga baju lokal berbeza2  kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
+| 12:30 | Fashion Threads | kenapa harga baju lokal berbeza2  kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna  benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
 | 20:30 | Fashion Threads | logo kecik kat dada baju tu.. dulu benda tu x wujud.  brand pertama yg letak logo nampak kat luar baju ialah L… (+5 reply) |
 
@@ -295,8 +295,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | polo dengan jeans  masih ok ke dah outdated? |
-| 10:30 | Usahawan Malaysia | owner brand, hujung tahun ni korang cuti ke kerja? 😅 |
+| 08:30 | Fashion Threads | lepak kedai kopi petang dengan geng lama, x nak nampak macam baru balik ofis  polo warna lembut + jeans biru g… |
+| 10:30 | Business Threads | customer yang komplen tu bukan musuh brand.  yang bahaya.. customer yang senyap, terus x beli lagi. dia x bagi… |
 | 12:30 | Menswear | kolar polo nak kekal elok  jangan gosok terus atas kolar dengan iron panas sangat. lapik kain |
 | 17:00 | Fashion Threads | oversized ke regular fit  korang team mana |
 | 20:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
@@ -306,8 +306,8 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | warna baju paling susah nak jaga?  aku undi putih. sekali kena kuah, habis |
-| 10:30 | Brand Lokal Malaysia | bisnes korang start dengan modal kecik ke besar?  x payah sebut angka pun takpe |
-| 12:30 | Brand Lokal Malaysia | satu benda yang brand lokal kena improve? |
+| 10:30 | Business Threads | brand kecil kena berani cakap 'tak' pada sesetengah permintaan customer.  ikut semua orang punya request, last… |
+| 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
 | 20:30 | Fashion Threads | 2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. (+5 reply) |
 
