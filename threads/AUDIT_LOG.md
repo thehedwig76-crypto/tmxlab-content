@@ -198,3 +198,9 @@ Seterusnya: 23–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30) — tul
 **Hipotesis**: (1) 10:30 kenyataan tegas BISNES (11, 23, 24 Dis) kalahkan kenyataan pakaian; semak 11 Dis. (2) Eksperimen 21:45 belum boleh dinilai (9 Dis baru 3 jam). Kalau 10 & 11 Dis pun bawah 60, cerita malam kekal (permintaan Hasnan) tapi hook ditukar ke gaya komen isu/kenyataan orang dalam macam SVG.
 Seterusnya: 25–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30, 17:00) — tulis semula dalam audit akan datang.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 10 Dis 2026 (23:00, kajian profil @lamanisgm atas permintaan Hasnan)
+- Lamani: 296 follower, 259K view terkini. 1–2 thread panjang sehari, sasar owner brand, hook paradoks/soalan owner, isu semasa, kisah klien dialog.
+- Kita: cerita malam 8 Dis 36 view, 9 Dis 11 view. Hook kita bentuk trivia untuk pembeli, bukan soalan untuk owner.
+- Tindakan: hook 15 thread cerita malam (11–28 Dis) ditulis semula ikut formula Lamani (soalan owner / paradoks / aspirasi). Isi cerita & fakta kekal.
+- Perlu Hasnan: 3 kisah klien sebenar (format babak), bio & post pinned perkenalan.

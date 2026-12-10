@@ -106,3 +106,19 @@ Jenis cerita:
 - Komen Industri (Rabu): isu semasa brand lokal, puji dulu, kritik membina.
 - "Cerita aku": HANYA fakta Hasnan beri (sejak 2010 zaman offset, sijil kemahiran printing, gelar bidang 'pembuatan pakaian', yang kekal = orang dari dulu bukan instant join, newcomer fikir overhead, fokus marketing & sales). Jangan tambah pengalaman/klien rekaan.
 Slot lain (8:30 pagi, 10:30, 12:30, 5:00 ptg) kekal tips/fakta pendek yang menang; audit harian boleh tukar ke storytelling jika slot 8:30 malam meletup.
+
+## Kajian penuh profil @lamanisgm (10 Dis) — macam mana dia capai 259K view dgn 296 follower
+- Kekerapan: 1–2 THREAD sehari (3–9 bahagian, Threads tunjuk "1/7"), bukan banyak post pendek.
+- Penonton: OWNER brand / bisnes pakaian, bukan pembeli biasa. Topik naik ke tahap model bisnes (capability vs transaction, nilai bila brand diacquire, technical assets, AI dlm production).
+- Formula hook (ulang-ulang):
+  1. Panggil audiens + nama misteri: "Awak tailor? Pernah dengar nama Kanko?"
+  2. Paradoks: "Uniqlo tak ada kilang sendiri. Dengar pelik kan?"
+  3. Dari kecik ke besar: "Macam mana Supreme jadi USD2.1 bilion sedangkan asalnya kedai skateboard?"
+  4. Aspirasi: "Nak brand kau jadi macam SVG? … Mesti nak kan?"
+  5. Berita + soalan: "Saltycustoms kena acquire USD500,000. Kenapa syarikat teknologi nak beli syarikat merchandise?"
+  6. Soalan owner: "Kalau ada orang nak acquire brand korang, selain sales & followers, apa lagi dia dapat?"
+- Badan: senario 'katakan…' dgn angka andaian; kisah klien bergaya babak & dialog ("Bulan lepas dia wasap… Aku tanya… Dia diam."); KAPITAL / ❌ untuk tekanan sekali-sekala.
+- Penutup: soalan refleksi pada owner + tagline tetap.
+- Identiti: bio jelas dgn tagline, post pinned perkenalan diri (nama, umur, sejak bila) + kisah klien.
+- Isu semasa: cepat ulas berita industri (collab, acquisition, statistik) dalam 1–2 hari, buat sekuel bila isu masih panas.
+- Kita guna: hook formula 1–6 untuk cerita malam; kisah klien HANYA bila Hasnan beri cerita sebenar (jangan reka).

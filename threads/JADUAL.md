@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 10 Dis 2026 (audit harian 10:40). Eksperimen 9–11 Dis: cerita malam pukul 21:45 (bukan 20:30).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 10 Dis 2026 (hook cerita malam ikut formula Lamani).
 
 
 ## Isnin, 23 Nov 2026
@@ -179,7 +179,7 @@
 | 10:30 | Business Threads | brand yang ada 20 design belum tentu kuat.  brand yang ada satu tee orang beli ulang 3 kali.. tu yang susah na… |
 | 12:30 | Fashion Threads | nak tahu kain tebal ke nipis tanpa tengok label?  angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track  bukan gaya. itu menyerah |
-| 21:45 | Fashion Threads | Ralph Lauren x mula dgn polo shirt. dia mula dgn tali leher. lebar pulak tu, masa orang tengah pakai tali lehe… (+5 reply) |
+| 21:45 | Fashion Threads | brand baru semua nak launch 10 design sekali.  Ralph Lauren mula dgn SATU produk je. tali leher. lebar pulak t… (+5 reply) |
 
 ## Sabtu, 12 Dis 2026
 
@@ -189,7 +189,7 @@
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
 | 12:30 | Fashion Threads | benda orang kilang paling tak suka  benang terjulur yang terlepas QC. sebab tu QC kena teliti |
 | 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan  yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
-| 20:30 | Fashion Threads | Uniqlo yg korang kenal sekarang.. asal dari kedai baju lelaki ayah dia kat pekan Ube, Jepun. (+5 reply) |
+| 20:30 | Fashion Threads | Uniqlo jual berjuta helai baju setahun. tapi asal dia.. kedai baju lelaki ayah dia kat pekan kecik Ube, Jepun.… (+5 reply) |
 
 ## Ahad, 13 Dis 2026
 
@@ -199,7 +199,7 @@
 | 10:30 | Menswear | lelaki patut ada lebih banyak tee polos dari tee bergrafik.  grafik cepat bosan. polos boleh ulang tiap minggu… |
 | 12:30 | Fashion Threads | hoodie kat malaysia  bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
 | 17:00 | Fashion Threads | kasut putih bersih  naikkan semua outfit, walaupun baju biasa je |
-| 20:30 | Fashion Threads | 1889. dua mesin jahit. satu loft kecik kat Detroit.  itu permulaan Carhartt. (+5 reply) |
+| 20:30 | Fashion Threads | brand kau launch, x laku. lepas tu buat apa?  1889, Carhartt mula dgn dua mesin jahit dalam satu loft kecik ka… (+5 reply) |
 
 ## Isnin, 14 Dis 2026
 
@@ -209,7 +209,7 @@
 | 10:30 | Fashion Threads | kasut mahal dengan tee lusuh  lagi teruk dari kasut biasa dengan tee yang kemas. setuju? |
 | 12:30 | Fashion Threads | kenapa harga baju lokal berbeza2  kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna  benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
-| 20:30 | Fashion Threads | logo kecik kat dada baju tu.. dulu benda tu x wujud.  brand pertama yg letak logo nampak kat luar baju ialah L… (+5 reply) |
+| 20:30 | Fashion Threads | owner brand.. logo korang letak kat mana?  sebelum 1933, x ada brand letak logo nampak kat luar baju. yg mula2… (+5 reply) |
 
 ## Selasa, 15 Dis 2026
 
@@ -219,7 +219,7 @@
 | 10:30 | Menswear | baju kerja paling bijak kat malaysia: polo warna gelap.  kemas untuk meeting, x seksa bila keluar panas. setuj… |
 | 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air seju… |
 | 17:00 | Fashion Threads | satu baju bagus  lagi berbaloi dari tiga baju yang pakai sekali |
-| 20:30 | Streetwear | logo Stüssy tu asalnya bukan design logo pun. itu tandatangan yg diconteng atas papan luncur. (+5 reply) |
+| 20:30 | Streetwear | korang habis berapa buat logo?  logo Stüssy tu asalnya bukan design logo pun. itu tandatangan yg diconteng ata… (+5 reply) |
 
 ## Rabu, 16 Dis 2026
 
@@ -239,7 +239,7 @@
 | 10:30 | Streetwear | earth tone memang selamat  tapi coklat satu badan.. macam askar padang pasir 😂 setuju? |
 | 12:30 | Fashion Threads | baju melayu baru, basuh sekali sebelum raya  kalau kain nak kecut, biar dia kecut sekarang. bukan pagi raya 😅 |
 | 17:00 | Fashion Threads | saiz yang betul  lagi penting dari brand apa korang pakai |
-| 20:30 | Streetwear | salah satu inovasi kasut paling besar Nike.. bermula dgn waffle iron isteri founder dia 😂 (+6 reply) |
+| 20:30 | Streetwear | idea korang pernah kena gelak?  salah satu inovasi kasut paling besar Nike bermula dgn.. waffle iron isteri fo… (+6 reply) |
 
 ## Jumaat, 18 Dis 2026
 
@@ -249,7 +249,7 @@
 | 10:30 | Fashion Threads | tee putih lagi susah nak pakai dari tee hitam.  nipis sikit dah nampak dalam. kotor sikit semua orang nampak. … |
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | 'enzyme wash' kat label tu maksud kain dibasuh dengan enzim  supaya rasa lembut dari hari pertama |
-| 20:30 | Streetwear | 1993. Nigo mula A Bathing Ape kat Harajuku. t-shirt dia dibuat sikit je. satu batch sekitar 30 helai. (+5 reply) |
+| 20:30 | Streetwear | nak buat limited drop macam brand hype?  1993, Nigo mula A Bathing Ape kat Harajuku. satu batch t-shirt sekita… (+5 reply) |
 
 ## Sabtu, 19 Dis 2026
 
@@ -259,7 +259,7 @@
 | 10:30 | Streetwear | jaket denim kat malaysia  cantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju  orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua  bukan malas. itu strategi |
-| 20:30 | Fashion Threads | kebanyakan brand fesyen rancang koleksi berbulan2 awal. Zara pulak terkenal sebab boleh design, buat & hantar … (+5 reply) |
+| 20:30 | Fashion Threads | brand korang ambil masa berapa lama dari idea sampai baju siap?  Zara terkenal boleh design, buat & hantar baj… (+5 reply) |
 
 ## Ahad, 20 Dis 2026
 
@@ -269,7 +269,7 @@
 | 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
 | 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang  kemas, tapi tak nampak macam salah masuk majlis malam |
 | 17:00 | Fashion Threads | potongan 'drop shoulder' tu jahitan bahu jatuh bawah sikit dari bahu sebenar  sebab tu oversized nampak santai |
-| 20:30 | Fashion Threads | ada satu brand Jepun yg nama dia sendiri maksudnya.. 'tiada jenama'. (+5 reply) |
+| 20:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 
 ## Isnin, 21 Dis 2026
 
@@ -279,7 +279,7 @@
 | 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
-| 20:30 | Streetwear | kos buka kedai pertama Supreme tahun 1994.. dikatakan lebih kurang $12,000 je.  26 tahun lepas tu, brand tu di… (+5 reply) |
+| 20:30 | Streetwear | modal korang kecik?  kedai pertama Supreme tahun 1994 dikatakan buka dgn lebih kurang $12,000. 26 tahun lepas … (+5 reply) |
 
 ## Selasa, 22 Dis 2026
 
@@ -289,7 +289,7 @@
 | 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
-| 20:30 | Streetwear | nama kat patch buku lali Converse tu.. bukan nama founder. itu nama seorang salesman. (+5 reply) |
+| 20:30 | Streetwear | siapa paling kenal customer brand korang? owner, atau staf depan kaunter?  nama kat patch buku lali Converse t… (+5 reply) |
 
 ## Rabu, 23 Dis 2026
 
@@ -309,7 +309,7 @@
 | 10:30 | Business Threads | brand kecil kena berani cakap 'tak' pada sesetengah permintaan customer.  ikut semua orang punya request, last… |
 | 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
-| 20:30 | Fashion Threads | 2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. (+5 reply) |
+| 20:30 | Fashion Threads | produk korang tengah laku gila? hati2.  2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. punca … (+5 reply) |
 
 ## Jumaat, 25 Dis 2026
 
@@ -319,7 +319,7 @@
 | 10:30 | Usahawan Malaysia | apa yang buat korang terus unfollow sesuatu brand? |
 | 12:30 | Malaysia Threads | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 17:00 | Fashion Threads | tuck in tee  boleh ke tak boleh |
-| 20:30 | Fashion Threads | seluar jeans yg korang pakai hari ni.. lahir sebab seorang tukang jahit penat tengok seluar customer dia koyak… (+6 reply) |
+| 20:30 | Fashion Threads | inovasi paling besar dalam sejarah seluar.. datang dari seorang tukang jahit yg x cukup duit nak daftar patent… (+6 reply) |
 
 ## Sabtu, 26 Dis 2026
 
@@ -329,7 +329,7 @@
 | 10:30 | Brand Lokal Malaysia | satu benda korang belajar tentang customer tahun ni? |
 | 12:30 | Fashion Threads | boxing day sale  korang beli baju ke tengok je? |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
-| 20:30 | Fashion Threads | musim sale hujung tahun. semua brand jerit diskaun.  aku teringat satu iklan paling pelik pernah keluar hari s… (+5 reply) |
+| 20:30 | Fashion Threads | musim sale. semua brand jerit diskaun.  satu brand pernah keluar iklan satu muka penuh suratkhabar.. suruh ora… (+5 reply) |
 
 ## Ahad, 27 Dis 2026
 
@@ -349,7 +349,7 @@
 | 10:30 | Brand Lokal Malaysia | bisnes sampingan ke sepenuh masa?  korang sekarang kat mana? |
 | 12:30 | Streetwear | outfit paling best korang tahun ni  tee je ke ada jaket sekali? |
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada  aku undi tee hitam tebal |
-| 20:30 | Fashion Threads | 2017, satu kilang denim kat amerika tutup. peminat jeans satu dunia macam berkabung. (+6 reply) |
+| 20:30 | Fashion Threads | kain nampak sama, harga jauh beza. kenapa?  2017, satu kilang denim 112 tahun kat amerika tutup. peminat jeans… (+6 reply) |
 
 ## Selasa, 29 Dis 2026
 
