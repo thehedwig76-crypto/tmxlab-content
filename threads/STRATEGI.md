@@ -122,3 +122,18 @@ Slot lain (8:30 pagi, 10:30, 12:30, 5:00 ptg) kekal tips/fakta pendek yang menan
 - Identiti: bio jelas dgn tagline, post pinned perkenalan diri (nama, umur, sejak bila) + kisah klien.
 - Isu semasa: cepat ulas berita industri (collab, acquisition, statistik) dalam 1–2 hari, buat sekuel bila isu masih panas.
 - Kita guna: hook formula 1–6 untuk cerita malam; kisah klien HANYA bila Hasnan beri cerita sebenar (jangan reka).
+
+## Anatomi thread Lamani (dibedah 10 Dis dari 4 thread penuh: pinned 300 helai saiz lari, Kanko, Bulk Fabric Approval, Supreme)
+Satu kepercayaan diulang dalam SEMUA cerita ("bina sistem/keupayaan, bukan jual stok je"). Setiap thread = cerita lain, mesej sama.
+Pilih topik: (a) berita/isu industri dlm 48 jam, (b) brand terkenal tapi ambil sudut 'apa brand lokal boleh belajar', (c) kisah klien/masalah sebenar, (d) panggil satu kumpulan ('Awak tailor?', 'Owner bisnes').
+Bahagian 1 (BERHENTI SKROL): 2–3 baris je. Soalan/paradoks + nombor spesifik + janji pelajaran ('Ada sesuatu yg brand lokal boleh belajar', 'Cerita penuh di bawah 😔'). JANGAN bagi jawapan.
+Bahagian 2 (KENAL DIRI): babak sakit dlm baris pendek bertingkat, satu fakta satu baris. Tutup dgn baris sengat ('Tapi 300 helai itu tetap client yang tanggung.').
+Bahagian 3 (KENAPA): dedah mekanisme tersembunyi ala orang dalam ('Itulah masalahnya.' / 'Empat perkara kecil…'). Hujung bahagian = soalan/ketegangan yg tarik ke bahagian seterusnya.
+Bahagian 4 (ISTILAH): namakan konsep profesional (Bulk Fabric Approval, size set, grading) = autoriti + benda baru dipelajari.
+Bahagian 5 (DUIT): 'Katakan…' angka bulat RM → taruhan jelas.
+Bahagian 6 (CERMIN): 'Sekarang cuba tengok brand korang sendiri…' soalan pada pembaca.
+Bahagian 7 (TINDAKAN): satu langkah / senarai 3 perkara yg boleh buat minggu ni.
+Penutup: tagline tetap. Kita guna: 'kain dulu, baru logo.' (Hasnan boleh tukar).
+Gaya: ayat lengkap, tenang, berautoriti; satu ayat satu baris; emoji 0–1 di hook je; 6–8 bahagian, 50–110 patah perkataan sebahagian. Singkatan (x, yg) kurangkan dlm thread panjang supaya senang baca.
+Selepas post: balas komen dgn tambah ilmu (bukan 'terima kasih' je).
+Contoh siap ikut anatomi: 11 Dis Ralph Lauren, 12 Dis Uniqlo, 13 Dis Carhartt. Audit harian tulis semula thread lain ikut anatomi ni, 2–3 sehari.
