@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 10 Dis 2026 (hook cerita malam ikut formula Lamani).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 11 Dis 2026 (audit harian: 12 & 25–26 Dis ditulis semula).
 
 
 ## Isnin, 23 Nov 2026
@@ -187,8 +187,8 @@
 |---|---|---|
 | 08:30 | Fashion Threads | main futsal malam, terus pergi makan  jersi cepat kering, tapi bau dia melekat. bawa satu tee kapas dalam beg.… |
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
-| 12:30 | Fashion Threads | benda orang kilang paling tak suka  benang terjulur yang terlepas QC. sebab tu QC kena teliti |
-| 17:00 | Fashion Threads | tee 'side seam' ada jahitan kat tepi badan  yang 'tubular' tak ada. kain dia ditenun bulat macam tiub |
+| 12:30 | Fashion Threads | '100% cotton' kat label tak semestinya kain bagus  kapas pun ada gred. carded = serat pendek masih ada, cepat … |
+| 17:00 | Fashion Threads | gsm tu bukan ukuran tebal kain  itu berat kain dalam gram setiap meter persegi. 180 gsm dua jenis tenunan bole… |
 | 20:30 | Fashion Threads | Uniqlo jual berjuta helai baju setahun. tapi asal dia.. kedai baju lelaki ayah dia kat pekan kecik Ube, Jepun.… (+5 reply) |
 
 ## Ahad, 13 Dis 2026
@@ -315,8 +315,8 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | musim hujan  kasut putih korang selamat ke? |
-| 10:30 | Usahawan Malaysia | apa yang buat korang terus unfollow sesuatu brand? |
+| 08:30 | Fashion Threads | musim hujan, kasut putih kena percik air lopak  jangan terus sental masa basah. biar kering, berus kotoran dul… |
+| 10:30 | Business Threads | brand yang reply dm lambat 3 hari  dah hilang customer tu sebelum sempat jual. setuju? |
 | 12:30 | Malaysia Threads | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 17:00 | Fashion Threads | tuck in tee  boleh ke tak boleh |
 | 20:30 | Fashion Threads | inovasi paling besar dalam sejarah seluar.. datang dari seorang tukang jahit yg x cukup duit nak daftar patent… (+6 reply) |
@@ -326,7 +326,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | musim hujan ni  korang jemur baju macam mana? |
-| 10:30 | Brand Lokal Malaysia | satu benda korang belajar tentang customer tahun ni? |
+| 10:30 | Business Threads | customer x beli sebab brand korang paling murah.  dia beli sebab dia percaya. murah tu orang lain boleh lawan … |
 | 12:30 | Fashion Threads | boxing day sale  korang beli baju ke tengok je? |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
 | 20:30 | Fashion Threads | musim sale. semua brand jerit diskaun.  satu brand pernah keluar iklan satu muka penuh suratkhabar.. suruh ora… (+5 reply) |

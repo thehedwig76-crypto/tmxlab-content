@@ -204,3 +204,28 @@ Seterusnya: 25–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30, 17:00) 
 - Kita: cerita malam 8 Dis 36 view, 9 Dis 11 view. Hook kita bentuk trivia untuk pembeli, bukan soalan untuk owner.
 - Tindakan: hook 15 thread cerita malam (11–28 Dis) ditulis semula ikut formula Lamani (soalan owner / paradoks / aspirasi). Isi cerita & fakta kekal.
 - Perlu Hasnan: 3 kisah klien sebenar (format babak), bio & post pinned perkenalan.
+
+## 11 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 10 Dis 17:08 UTC)
+- View 30 hari: 34,682 (rata, 10 Dis: 34,736). Sehari: 8 Dis 388 · 9 Dis 174 · 10 Dis 65 (belum lengkap). Follower 24 (rata).
+- **Amaran**: 14 & 15 Nov (3,986 + 6,842) keluar dari tetingkap 30 hari dalam 3–4 hari ni. Kalau sehari kekal ~200, view 30 hari jatuh ke ~23K minggu depan, bawah sasaran 30K.
+- Purata post 4–10 Dis = 131 (median 49); ambang meletup = 263. **Tiada post meletup 10 Dis** (3 hari berturut). Meletup terakhir: 10:30 8 Dis 511.
+
+**10 Dis ikut view**: 10:30 slack hitam + tee putih (Menswear) 71 · 17:00 single jersey 27 · 08:30 konvo 26 · 12:30 cari 3 benda dlm description 16 · 21:45 'aku nak jujur' 14 (6 reply sendiri). 9 Dis hampir tak bergerak dari semalam (130/76/16/11/10) — jatuh ni betul, bukan data lewat.
+
+**Purata slot 4–10 Dis**: 17:00 = 191 · 08:30 = 123 · 12:30 = 109 · 10:30 = 107 · 20:30 = 34 · 21:45 = 15 (n=2). 21:45 x lebih baik dari 20:30.
+**Purata tag**: Streetwear 282 > Fashion Threads 145 > Business Threads 120 > Menswear 71 > Brand Lokal 50 > Behind The Scenes 30 > Usahawan 14.
+**Format**: 17:00 kalah 3 hari berturut (tagless 52, print penuh 11, single jersey 27) — semua *definisi istilah*. Yang dulu meletup di slot sama (combed cotton 853, cotton 30s, tee kuning ketiak 731) = *betulkan salah faham* ('X tu bukan Y'). Cerita malam kalah 6 malam berturut (9–50); hook baru Lamani mula diuji malam ni (Ralph Lauren).
+**Nota teknikal**: post keluar lewat — 17:00 keluar 18:33/18:42, 08:30 keluar 09:19/09:45 (11 Dis). Mungkin jejas capaian waktu puncak.
+
+**Apa diubah** (5 post, lama dalam simpanan.json tanda 'audit 2026-12-11')
+- 12 Dis 12:30: 'benang terjulur QC' → salah faham '100% cotton tak semestinya bagus (carded vs combed)'. Sekuel post combed 853. Fakta disemak web.
+- 12 Dis 17:00: definisi side seam/tubular → salah faham 'gsm bukan ukuran tebal, itu berat g/m²'. Fakta disemak web.
+- 25 Dis 08:30: soalan kosong kasut putih → situasi + tips + soalan.
+- 25 Dis 10:30 & 26 Dis 10:30: soalan kosong (unfollow / belajar pasal customer) → kenyataan tegas bisnes + setuju? (Business Threads), format 511.
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) jatuh 9–10 Dis seluruh akaun (semua slot), bukan satu format; mungkin capaian akaun turun selepas banyak thread 6-reply berturut + post lewat. (2) Format 'betulkan salah faham' bawa balik 17:00 ke 150+ (semak 12 Dis). (3) Kalau cerita malam 11–13 Dis (hook Lamani) masih bawah 50, cadang ke Hasnan: pendekkan ke 3–4 bahagian atau pindah cerita ke slot 17:00.
+Seterusnya: 27–31 Dis masih banyak soalan kosong — tulis semula dlm audit akan datang.
+**Perlu dari Hasnan**: semak kenapa scheduler post lewat ~1 jam; cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
