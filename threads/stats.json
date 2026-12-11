@@ -91,12 +91,12 @@
   {
    "tag": null,
    "text": "",
-   "time": "2026-11-21T11:49:45+0000"
+   "time": "2026-12-11T04:23:46+0000"
   },
   {
    "tag": null,
    "text": "",
-   "time": "2026-11-19T01:37:12+0000"
+   "time": "2026-11-21T11:49:45+0000"
   }
  ],
  "account_top": [
@@ -142,7 +142,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 817
+   "views": 835
   },
   {
    "likes": 2,
@@ -154,6 +154,17 @@
    "text": "kenapa tee putih cepat kuning kat ketiak?\n\nselalunya peluh dengan deodoran melekat kat kain. basuh cepat, jangan biar la",
    "time": "2026-11-25T12:45:30+0000",
    "views": 731
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "polo dengan seluar track\n\nbukan gaya. itu menyerah",
+   "time": "2026-12-11T10:31:27+0000",
+   "views": 675
   },
   {
    "likes": 3,
@@ -217,6 +228,17 @@
    "reposts": 0,
    "shares": 0,
    "tag": "Fashion Threads",
+   "text": "nak tahu kain tebal ke nipis tanpa tengok label?\n\nangkat ke arah lampu. kalau nampak jari tembus, nipis",
+   "time": "2026-12-11T05:07:41+0000",
+   "views": 396
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
    "text": "baju paling mahal dalam almari\n\nselalunya yang paling jarang dipakai",
    "time": "2026-11-30T10:07:27+0000",
    "views": 378
@@ -253,6 +275,17 @@
    "text": "ofis aircond 16 darjah, luar 35 darjah\n\ntrick dia lapisan nipis, bukan satu baju tebal. senang buka bila keluar panas\n\nk",
    "time": "2026-12-08T01:23:30+0000",
    "views": 268
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "kerja field, keluar masuk kereta sepanjang hari\n\ntee cvc lagi tahan dari kapas penuh. kurang kedut, cepat kering. korang",
+   "time": "2026-12-11T01:45:39+0000",
+   "views": 257
   },
   {
    "likes": 2,
@@ -299,17 +332,6 @@
    "views": 226
   },
   {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": null,
-   "text": "tee dengan seluar warna sama dari atas sampai bawah\n\nberani pakai tak?",
-   "time": "2026-11-19T02:31:00+0000",
-   "views": 221
-  },
-  {
    "likes": 3,
    "quotes": 0,
    "replies": 3,
@@ -352,33 +374,10 @@
    "text": "tee berbau walaupun dah basuh?\n\nselalunya sebab dibiar dalam mesin lama lepas siap. sidai terus, jangan tunggu esok",
    "time": "2026-12-07T05:05:37+0000",
    "views": 209
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": null,
-   "text": "tee berat jangan gantung lama2\n\nbahu dia boleh tertarik. lipat lagi selamat",
-   "time": "2026-11-24T00:30:13+0000",
-   "views": 189
-  },
-  {
-   "likes": 3,
-   "quotes": 0,
-   "replies": 2,
-   "reposts": 1,
-   "shares": 0,
-   "tag": "Menswear",
-   "text": "polo kami guna cvc pique 210 gsm\n\ncukup tebal untuk nampak kemas, tak panas sangat untuk cuaca sini",
-   "time": "2026-11-18T12:29:57+0000",
-   "views": 187
   }
  ],
- "account_views_30d": 34682,
+ "account_views_30d": 35883,
  "account_views_daily": {
-  "2026-11-10": 364,
   "2026-11-11": 213,
   "2026-11-12": 1158,
   "2026-11-13": 1159,
@@ -408,7 +407,8 @@
   "2026-12-07": 1526,
   "2026-12-08": 388,
   "2026-12-09": 174,
-  "2026-12-10": 65
+  "2026-12-10": 829,
+  "2026-12-11": 801
  },
  "followers": 24,
  "posts": {
@@ -817,7 +817,7 @@
    "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "aku masuk bidang ni dengan sijil kemahiran printing.\n\nbukan jahit. bukan fesyen.",
-   "views": 99
+   "views": 100
   },
   "2026-12-03_0830": {
    "likes": 0,
@@ -927,7 +927,7 @@
    "shares": 0,
    "tag": "Behind The Scenes",
    "text": "sulaman logo kecil kat dada tu ada proses dia.\n\nlogo kena 'digitize' dulu. tukar",
-   "views": 58
+   "views": 60
   },
   "2026-12-05_0830": {
    "likes": 2,
@@ -993,7 +993,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "lepak mamak sampai pukul 2 pagi\n\nbaju paling selesa korang untuk mamak?",
-   "views": 48
+   "views": 50
   },
   "2026-12-06_1030": {
    "likes": 0,
@@ -1048,7 +1048,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 817
+   "views": 835
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1103,7 +1103,7 @@
    "shares": 0,
    "tag": "Brand Lokal Malaysia",
    "text": "habis seribu dua buat logo, produk belum siap 😅\n\nlogo tu muka je. bukan brand 👇",
-   "views": 50
+   "views": 51
   },
   "2026-12-08_0830": {
    "likes": 1,
@@ -1191,7 +1191,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "baju gym jangan basuh air panas\n\nkain sukan banyak campur spandex. panas buat di",
-   "views": 130
+   "views": 131
   },
   "2026-12-09_1700": {
    "likes": 0,
@@ -1202,7 +1202,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "baju print penuh depan belakang\n\ncantik sekali pakai. lepas tu malu nak ulang",
-   "views": 11
+   "views": 12
   },
   "2026-12-09_2145": {
    "likes": 0,
@@ -1224,7 +1224,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "majlis konvo, pakai jubah atas baju.. panas gila\n\nbaju dalam paling selamat: kap",
-   "views": 26
+   "views": 27
   },
   "2026-12-10_1030": {
    "likes": 0,
@@ -1235,7 +1235,7 @@
    "shares": 0,
    "tag": "Menswear",
    "text": "seluar slack hitam dengan tee putih tebal\n\noutfit paling underrated untuk lelaki",
-   "views": 71
+   "views": 74
   },
   "2026-12-10_1230": {
    "likes": 0,
@@ -1246,7 +1246,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "nak beli tee online, cari tiga benda dalam description:\n\njenis kain, gsm, ukuran",
-   "views": 16
+   "views": 19
   },
   "2026-12-10_1700": {
    "likes": 0,
@@ -1257,10 +1257,10 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "kain 'single jersey' tu kain tee biasa\n\nsebelah licin, sebelah lagi ada corak ke",
-   "views": 27
+   "views": 33
   },
   "2026-12-10_2145": {
-   "likes": 0,
+   "likes": 1,
    "quotes": 0,
    "replies": 6,
    "reposts": 0,
@@ -1268,8 +1268,63 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "aku nak jujur sikit pasal bidang ni.\n\naku masuk sejak 2010, zaman offset lagi.\ns",
-   "views": 14
+   "views": 22
+  },
+  "2026-12-11_0830": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "kerja field, keluar masuk kereta sepanjang hari\n\ntee cvc lagi tahan dari kapas p",
+   "views": 257
+  },
+  "2026-12-11_1030": {
+   "likes": 1,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 1,
+   "series": false,
+   "shares": 0,
+   "tag": "Business Threads",
+   "text": "brand yang ada 20 design belum tentu kuat.\n\nbrand yang ada satu tee orang beli u",
+   "views": 96
+  },
+  "2026-12-11_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "nak tahu kain tebal ke nipis tanpa tengok label?\n\nangkat ke arah lampu. kalau na",
+   "views": 396
+  },
+  "2026-12-11_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "polo dengan seluar track\n\nbukan gaya. itu menyerah",
+   "views": 675
+  },
+  "2026-12-11_2145": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 6,
+   "reposts": 0,
+   "series": true,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "brand baru semua nak launch 10 design sekali.\n\nRalph Lauren mula dgn SATU produk",
+   "views": 19
   }
  },
- "updated": "2026-12-10T17:08:40.157994+00:00"
+ "updated": "2026-12-11T17:02:53.748969+00:00"
 }
