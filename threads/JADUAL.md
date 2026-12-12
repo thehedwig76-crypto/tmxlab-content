@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 11 Dis 2026 (audit harian: 12 & 25–26 Dis ditulis semula).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 12 Dis 2026 (audit harian: hook cerita malam 12–15 Dis jadi kenyataan, 13 Dis 17:00 ditukar).
 
 
 ## Isnin, 23 Nov 2026
@@ -189,7 +189,7 @@
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
 | 12:30 | Fashion Threads | '100% cotton' kat label tak semestinya kain bagus  kapas pun ada gred. carded = serat pendek masih ada, cepat … |
 | 17:00 | Fashion Threads | gsm tu bukan ukuran tebal kain  itu berat kain dalam gram setiap meter persegi. 180 gsm dua jenis tenunan bole… |
-| 20:30 | Fashion Threads | Uniqlo jual berjuta helai baju setahun. tapi asal dia.. kedai baju lelaki ayah dia kat pekan kecik Ube, Jepun.… (+5 reply) |
+| 20:30 | Fashion Threads | brand baju paling besar dari Jepun tak mula dari kosong. Uniqlo asalnya kedai baju lelaki ayah Tadashi Yanai, … (+6 reply) |
 
 ## Ahad, 13 Dis 2026
 
@@ -198,8 +198,8 @@
 | 08:30 | Fashion Threads | naik motor musim hujan, baju kena percik lumpur  jangan gosok masa basah. biar kering, berus dulu, baru basuh.… |
 | 10:30 | Menswear | lelaki patut ada lebih banyak tee polos dari tee bergrafik.  grafik cepat bosan. polos boleh ulang tiap minggu… |
 | 12:30 | Fashion Threads | hoodie kat malaysia  bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
-| 17:00 | Fashion Threads | kasut putih bersih  naikkan semua outfit, walaupun baju biasa je |
-| 20:30 | Fashion Threads | brand kau launch, x laku. lepas tu buat apa?  1889, Carhartt mula dgn dua mesin jahit dalam satu loft kecik ka… (+5 reply) |
+| 17:00 | Fashion Threads | kolar polo diangkat tegak bukan gaya. itu tahun 2005 yang tak nak balik 😅 |
+| 20:30 | Fashion Threads | Carhartt gagal masa mula-mula. yang selamatkan dia bukan design baru. dia pergi tanya sendiri orang yang pakai… (+6 reply) |
 
 ## Isnin, 14 Dis 2026
 
@@ -209,7 +209,7 @@
 | 10:30 | Fashion Threads | kasut mahal dengan tee lusuh  lagi teruk dari kasut biasa dengan tee yang kemas. setuju? |
 | 12:30 | Fashion Threads | kenapa harga baju lokal berbeza2  kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna  benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
-| 20:30 | Fashion Threads | owner brand.. logo korang letak kat mana?  sebelum 1933, x ada brand letak logo nampak kat luar baju. yg mula2… (+5 reply) |
+| 20:30 | Fashion Threads | logo kat dada baju tu dulu benda pelik. sebelum 1933 x ada brand buat. kawan René Lacoste sendiri suruh dia ja… (+5 reply) |
 
 ## Selasa, 15 Dis 2026
 
@@ -219,7 +219,7 @@
 | 10:30 | Menswear | baju kerja paling bijak kat malaysia: polo warna gelap.  kemas untuk meeting, x seksa bila keluar panas. setuj… |
 | 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air seju… |
 | 17:00 | Fashion Threads | satu baju bagus  lagi berbaloi dari tiga baju yang pakai sekali |
-| 20:30 | Streetwear | korang habis berapa buat logo?  logo Stüssy tu asalnya bukan design logo pun. itu tandatangan yg diconteng ata… (+5 reply) |
+| 20:30 | Streetwear | logo Stüssy tu bukan hasil agensi branding. itu tandatangan yang diconteng atas papan luncur. (+5 reply) |
 
 ## Rabu, 16 Dis 2026
 

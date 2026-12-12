@@ -229,3 +229,25 @@ Seterusnya: 25–31 Dis masih banyak soalan kosong (08:30, 10:30, 12:30, 17:00) 
 **Hipotesis**: (1) jatuh 9–10 Dis seluruh akaun (semua slot), bukan satu format; mungkin capaian akaun turun selepas banyak thread 6-reply berturut + post lewat. (2) Format 'betulkan salah faham' bawa balik 17:00 ke 150+ (semak 12 Dis). (3) Kalau cerita malam 11–13 Dis (hook Lamani) masih bawah 50, cadang ke Hasnan: pendekkan ke 3–4 bahagian atau pindah cerita ke slot 17:00.
 Seterusnya: 27–31 Dis masih banyak soalan kosong — tulis semula dlm audit akan datang.
 **Perlu dari Hasnan**: semak kenapa scheduler post lewat ~1 jam; cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 12 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 11 Dis 17:02 UTC)
+- View 30 hari: 35,883 (naik dari 34,682). Sehari: 10 Dis 829 · 11 Dis 801 (dah pulih dari 174 pada 9 Dis). Follower 24 (rata).
+- Amaran kekal: 14–15 Nov (3,986 + 6,842) keluar tetingkap 30 hari dlm 2–3 hari. Perlu ~1,000/hari untuk kekal 30K.
+- Purata post 5–11 Dis = 140 (median 52); ambang meletup = 281.
+
+**11 Dis ikut view**: 17:00 'polo dengan seluar track / bukan gaya. itu menyerah' **675 (MELETUP, 4.8x)** · 12:30 'nak tahu kain tebal ke nipis tanpa tengok label? angkat ke arah lampu' **396 (MELETUP, 2.8x)** · 08:30 kerja field tee cvc 257 · 10:30 kenyataan bisnes '20 design belum tentu kuat' 96 · 21:45 Ralph Lauren (hook Lamani) 19.
+
+**Purata slot 5–11 Dis**: 17:00 = 167 · 12:30 = 165 · 08:30 = 128 · 10:30 = 118 · 20:30 = 28 · 21:45 = 19 (n=3) · 21:55 SVG = 835.
+**Purata tag**: Streetwear 291 > Fashion Threads 144 > Business Threads 135 > Menswear 74 > Brand Lokal 51 > Behind The Scenes 26 > Usahawan 14.
+**Format**: pendapat tegas 'X / bukan gaya. itu Y' (roast outfit) = format paling kuat semalam. Tips praktikal satu langkah (lampu) juga menang. Cerita malam kalah 3 malam berturut (16, 22, 19) walaupun hook ditukar ke gaya Lamani (soalan owner/aspirasi) dan masa ditukar ke 21:45 — masalahnya bukan masa. Semua hook malam yg kalah ialah SOALAN; satu-satunya yg menang (SVG) ialah kenyataan/isu.
+
+**Apa diubah** (5 post, lama dalam simpanan.json tanda 'audit 2026-12-12')
+- Hook cerita malam 12 (Uniqlo), 13 (Carhartt), 14 (Lacoste), 15 Dis (Stüssy): soalan → kenyataan 2 baris yg berdiri sendiri (paradoks/fakta mengejut), tiada soalan di post utama. Isi reply kekal; storytelling malam diteruskan (permintaan Hasnan). Fakta disemak web.
+- 13 Dis 17:00: 'kasut putih bersih' (umum) → 'kolar polo diangkat tegak / bukan gaya. itu tahun 2005 yang tak nak balik 😅', ulang format 675.
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) hook kenyataan bawa cerita malam ke 60+ view (semak 12–13 Dis). Kalau masih bawah 50 sampai 14 Dis, cadang ke Hasnan: pindah cerita ke 12:30 atau pendekkan ke 3 bahagian. (2) roast outfit 'bukan gaya. itu…' boleh diulang 2–3 kali seminggu di 17:00/10:30 tanpa letih.
+Seterusnya: 16–31 Dis hook malam masih soalan — tukar ke kenyataan dlm audit akan datang; 27–31 Dis masih ada soalan kosong.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
