@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 12 Dis 2026 (audit harian: hook cerita malam 12–15 Dis jadi kenyataan, 13 Dis 17:00 ditukar).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 13 Dis 2026 (audit harian: hook cerita malam 17–19 Dis jadi kenyataan, 17:00 16 & 18 Dis jadi format salah faham).
 
 
 ## Isnin, 23 Nov 2026
@@ -179,7 +179,7 @@
 | 10:30 | Business Threads | brand yang ada 20 design belum tentu kuat.  brand yang ada satu tee orang beli ulang 3 kali.. tu yang susah na… |
 | 12:30 | Fashion Threads | nak tahu kain tebal ke nipis tanpa tengok label?  angkat ke arah lampu. kalau nampak jari tembus, nipis |
 | 17:00 | Fashion Threads | polo dengan seluar track  bukan gaya. itu menyerah |
-| 21:45 | Fashion Threads | brand baru semua nak launch 10 design sekali.  Ralph Lauren mula dgn SATU produk je. tali leher. lebar pulak t… (+5 reply) |
+| 21:45 | Fashion Threads | brand baru semua nak launch 10 design sekali.  Ralph Lauren mula dgn SATU produk je. tali leher. ada satu bend… (+6 reply) |
 
 ## Sabtu, 12 Dis 2026
 
@@ -189,7 +189,7 @@
 | 10:30 | Streetwear | tee oversized yang labuh sampai paha  bukan oversized. tu saiz salah 😅 setuju? |
 | 12:30 | Fashion Threads | '100% cotton' kat label tak semestinya kain bagus  kapas pun ada gred. carded = serat pendek masih ada, cepat … |
 | 17:00 | Fashion Threads | gsm tu bukan ukuran tebal kain  itu berat kain dalam gram setiap meter persegi. 180 gsm dua jenis tenunan bole… |
-| 20:30 | Fashion Threads | brand baju paling besar dari Jepun tak mula dari kosong. Uniqlo asalnya kedai baju lelaki ayah Tadashi Yanai, … (+6 reply) |
+| 20:30 | Fashion Threads | brand baju paling besar dari Jepun tak mula dari kosong.  Uniqlo asalnya kedai baju lelaki ayah Tadashi Yanai,… (+6 reply) |
 
 ## Ahad, 13 Dis 2026
 
@@ -198,8 +198,8 @@
 | 08:30 | Fashion Threads | naik motor musim hujan, baju kena percik lumpur  jangan gosok masa basah. biar kering, berus dulu, baru basuh.… |
 | 10:30 | Menswear | lelaki patut ada lebih banyak tee polos dari tee bergrafik.  grafik cepat bosan. polos boleh ulang tiap minggu… |
 | 12:30 | Fashion Threads | hoodie kat malaysia  bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
-| 17:00 | Fashion Threads | kolar polo diangkat tegak bukan gaya. itu tahun 2005 yang tak nak balik 😅 |
-| 20:30 | Fashion Threads | Carhartt gagal masa mula-mula. yang selamatkan dia bukan design baru. dia pergi tanya sendiri orang yang pakai… (+6 reply) |
+| 17:00 | Fashion Threads | kolar polo diangkat tegak  bukan gaya. itu tahun 2005 yang tak nak balik 😅 |
+| 20:30 | Fashion Threads | Carhartt gagal masa mula-mula.  yang selamatkan dia bukan design baru. dia pergi tanya sendiri orang yang paka… (+6 reply) |
 
 ## Isnin, 14 Dis 2026
 
@@ -209,7 +209,7 @@
 | 10:30 | Fashion Threads | kasut mahal dengan tee lusuh  lagi teruk dari kasut biasa dengan tee yang kemas. setuju? |
 | 12:30 | Fashion Threads | kenapa harga baju lokal berbeza2  kain, jahitan, kuantiti order, siapa yang buat. empat benda tu je sebenarnya |
 | 17:00 | Fashion Threads | warna 'heather grey' tu bukan satu warna  benang terang dan gelap dicampur. sebab tu nampak berbintik halus |
-| 20:30 | Fashion Threads | logo kat dada baju tu dulu benda pelik. sebelum 1933 x ada brand buat. kawan René Lacoste sendiri suruh dia ja… (+5 reply) |
+| 20:30 | Fashion Threads | logo kat dada baju tu dulu benda pelik.  sebelum 1933 x ada brand buat. kawan René Lacoste sendiri suruh dia j… (+5 reply) |
 
 ## Selasa, 15 Dis 2026
 
@@ -219,7 +219,7 @@
 | 10:30 | Menswear | baju kerja paling bijak kat malaysia: polo warna gelap.  kemas untuk meeting, x seksa bila keluar panas. setuj… |
 | 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air seju… |
 | 17:00 | Fashion Threads | satu baju bagus  lagi berbaloi dari tiga baju yang pakai sekali |
-| 20:30 | Streetwear | logo Stüssy tu bukan hasil agensi branding. itu tandatangan yang diconteng atas papan luncur. (+5 reply) |
+| 20:30 | Streetwear | logo Stüssy tu bukan hasil agensi branding.  itu tandatangan yang diconteng atas papan luncur. (+5 reply) |
 
 ## Rabu, 16 Dis 2026
 
@@ -228,7 +228,7 @@
 | 08:30 | Fashion Threads | ofis bagi pakai santai hari jumaat  seluar pendek tetap risiko. chino atau slack nipis lagi selamat, selesa sa… |
 | 10:30 | Fashion Threads | beli baju sebab diskaun, bukan sebab perlu..  tu punca almari penuh tapi takde baju nak pakai 😅 setuju? |
 | 12:30 | Fashion Threads | sublimation boleh buat corak penuh satu baju  sebab tu jersi boleh warna-warni tanpa rasa berat |
-| 17:00 | Fashion Threads | sweater 'french terry' dalam dia ada gelung-gelung kecil  fleece pula gelung tu dah disikat jadi gebu |
+| 17:00 | Fashion Threads | french terry dengan fleece tu bukan dua kain lain  kain sama. fleece tu french terry yang gelung dalam dia dis… |
 | 20:30 | Streetwear | baru2 ni ada satu collab lokal yg aku rasa patut dapat lebih perhatian.  New Era x AGAINST LAB. (+5 reply) |
 
 ## Khamis, 17 Dis 2026
@@ -239,7 +239,7 @@
 | 10:30 | Streetwear | earth tone memang selamat  tapi coklat satu badan.. macam askar padang pasir 😂 setuju? |
 | 12:30 | Fashion Threads | baju melayu baru, basuh sekali sebelum raya  kalau kain nak kecut, biar dia kecut sekarang. bukan pagi raya 😅 |
 | 17:00 | Fashion Threads | saiz yang betul  lagi penting dari brand apa korang pakai |
-| 20:30 | Streetwear | idea korang pernah kena gelak?  salah satu inovasi kasut paling besar Nike bermula dgn.. waffle iron isteri fo… (+6 reply) |
+| 20:30 | Streetwear | inovasi kasut paling besar Nike tak lahir dalam makmal.  dia lahir kat dapur.. atas waffle iron isteri founder… (+6 reply) |
 
 ## Jumaat, 18 Dis 2026
 
@@ -248,8 +248,8 @@
 | 08:30 | Fashion Threads | beratur kat kaunter, orang depan pakai baju sama macam korang  tegur, senyum, atau buat-buat tak nampak? |
 | 10:30 | Fashion Threads | tee putih lagi susah nak pakai dari tee hitam.  nipis sikit dah nampak dalam. kotor sikit semua orang nampak. … |
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
-| 17:00 | Fashion Threads | 'enzyme wash' kat label tu maksud kain dibasuh dengan enzim  supaya rasa lembut dari hari pertama |
-| 20:30 | Streetwear | nak buat limited drop macam brand hype?  1993, Nigo mula A Bathing Ape kat Harajuku. satu batch t-shirt sekita… (+5 reply) |
+| 17:00 | Fashion Threads | tee rasa lembut gila masa cuba kat kedai  belum tentu kain bagus. ada yang lembut sebab softener masa proses s… |
+| 20:30 | Streetwear | 1993, Nigo buka A Bathing Ape kat Harajuku.  satu batch t-shirt sekitar 30 helai je. limited tu yang buat oran… (+5 reply) |
 
 ## Sabtu, 19 Dis 2026
 
@@ -259,7 +259,7 @@
 | 10:30 | Streetwear | jaket denim kat malaysia  cantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju  orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua  bukan malas. itu strategi |
-| 20:30 | Fashion Threads | brand korang ambil masa berapa lama dari idea sampai baju siap?  Zara terkenal boleh design, buat & hantar baj… (+5 reply) |
+| 20:30 | Fashion Threads | Zara boleh design, buat & hantar baju baru ke kedai bawah 3 minggu.  rahsia dia bukan mesin laju. bukan pekerj… (+5 reply) |
 
 ## Ahad, 20 Dis 2026
 

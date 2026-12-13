@@ -251,3 +251,26 @@ Seterusnya: 27–31 Dis masih banyak soalan kosong — tulis semula dlm audit ak
 **Hipotesis**: (1) hook kenyataan bawa cerita malam ke 60+ view (semak 12–13 Dis). Kalau masih bawah 50 sampai 14 Dis, cadang ke Hasnan: pindah cerita ke 12:30 atau pendekkan ke 3 bahagian. (2) roast outfit 'bukan gaya. itu…' boleh diulang 2–3 kali seminggu di 17:00/10:30 tanpa letih.
 Seterusnya: 16–31 Dis hook malam masih soalan — tukar ke kenyataan dlm audit akan datang; 27–31 Dis masih ada soalan kosong.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 13 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 12 Dis 16:39 UTC)
+- View 30 hari: 37,074 (naik dari 35,883). Sehari: 11 Dis 1,398 (naik dari 801 yg dilapor semalam, data lewat) · 12 Dis 807 (belum lengkap). Follower 24 (rata).
+- Amaran kekal: 14–15 Nov (3,986 + 6,842) keluar tetingkap 30 hari dlm 1–2 hari. Tanpa dua hari tu, asas = ~23.9K; perlu purata ~1,000/hari untuk kekal 30K.
+- Purata post 6–12 Dis = 162 (median 89); ambang meletup = 324.
+
+**12 Dis ikut view**: 20:30 Uniqlo 'brand baju paling besar dari Jepun tak mula dari kosong.' **361 (MELETUP, 2.2x, 6 reply sendiri)** · 17:00 'gsm tu bukan ukuran tebal kain' 235 · 12:30 '100% cotton tak semestinya kain bagus' 221 · 08:30 futsal + jersi 171 · 10:30 'tee oversized labuh sampai paha / bukan oversized. tu saiz salah' 150. Semua 5 slot atas 150 = hari paling sekata setakat ni.
+
+**Purata slot 6–12 Dis**: 17:00 = 202 · 12:30 = 165 · malam = 174 (termasuk SVG 845) · 10:30 = 139 · 08:30 = 131.
+**Purata tag**: Streetwear 259 > Business Threads 168 > Fashion Threads 165 > Menswear 75 > Brand Lokal 52 > Behind The Scenes 27 > Usahawan 11.
+**Format**: hipotesis semalam DISAHKAN — hook malam kenyataan (Uniqlo 361) kalahkan hook soalan (16/22/19, 3 malam sebelum). 'Betulkan salah faham' bawa 17:00 & 12:30 balik ke 220+ (definisi istilah dulu 13–53). Roast 'bukan X. tu Y' menang lagi di 10:30 (150 vs purata 10:30 ~80).
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-13')
+- Hook cerita malam 17 (Nike), 18 (BAPE), 19 Dis (Zara): soalan ('idea korang pernah kena gelak?', 'nak buat limited drop?', 'brand korang ambil masa berapa lama?') → kenyataan/paradoks 2 baris. Fakta & reply kekal (dah disemak).
+- 16 Dis 17:00: definisi french terry/fleece → salah faham 'french terry dengan fleece tu bukan dua kain lain'.
+- 18 Dis 17:00: definisi enzyme wash → salah faham 'tee lembut masa cuba belum tentu kain bagus (softener hilang lepas basuh)'.
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) hook kenyataan = cerita malam boleh capai 300+ secara konsisten; semak Carhartt (13), Lacoste (14), Stüssy (15). (2) Kalau 14–15 Nov keluar tetingkap dan sehari kekal ~800–1,400, view 30 hari jatuh ke ~27–30K minggu depan — perlu 1–2 post meletup 600+ sehari.
+Seterusnya: hook malam 21 (Supreme), 22 (Converse), 24 (Crocs), 28 Dis (White Oak) masih soalan; 17:00 definisi 20 & 29 Dis; 26–31 Dis banyak soalan kosong — tukar dlm audit akan datang.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
