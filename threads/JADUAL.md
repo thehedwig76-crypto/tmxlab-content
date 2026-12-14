@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 13 Dis 2026 (audit harian: hook cerita malam 17–19 Dis jadi kenyataan, 17:00 16 & 18 Dis jadi format salah faham).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 14 Dis 2026 (audit harian: hook cerita malam 21 & 22 Dis jadi kenyataan, 17:00 15 Dis jadi roast, 17:00 20 & 29 Dis jadi format salah faham).
 
 
 ## Isnin, 23 Nov 2026
@@ -218,7 +218,7 @@
 | 08:30 | Streetwear | keluar hujung minggu, sarung tee oversized  rule senang: atas longgar, bawah kemas sikit. dua2 longgar nampak … |
 | 10:30 | Menswear | baju kerja paling bijak kat malaysia: polo warna gelap.  kemas untuk meeting, x seksa bila keluar panas. setuj… |
 | 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air seju… |
-| 17:00 | Fashion Threads | satu baju bagus  lagi berbaloi dari tiga baju yang pakai sekali |
+| 17:00 | Fashion Threads | sarung selipar dengan stokin putih panjang  bukan gaya. itu malas yang yakin diri 😂 |
 | 20:30 | Streetwear | logo Stüssy tu bukan hasil agensi branding.  itu tandatangan yang diconteng atas papan luncur. (+5 reply) |
 
 ## Rabu, 16 Dis 2026
@@ -268,7 +268,7 @@
 | 08:30 | Menswear | makan dengan family hujung minggu, x nak nampak terlalu santai  polo warna gelap macam maroon atau coffee sena… |
 | 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
 | 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang  kemas, tapi tak nampak macam salah masuk majlis malam |
-| 17:00 | Fashion Threads | potongan 'drop shoulder' tu jahitan bahu jatuh bawah sikit dari bahu sebenar  sebab tu oversized nampak santai |
+| 17:00 | Fashion Threads | 'drop shoulder' tu bukan saiz besar  itu cara potong. jahitan bahu sengaja jatuh bawah bahu sebenar. saiz M pu… |
 | 20:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 
 ## Isnin, 21 Dis 2026
@@ -279,7 +279,7 @@
 | 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
-| 20:30 | Streetwear | modal korang kecik?  kedai pertama Supreme tahun 1994 dikatakan buka dgn lebih kurang $12,000. 26 tahun lepas … (+5 reply) |
+| 20:30 | Streetwear | kedai pertama Supreme tahun 1994 dikatakan buka dgn lebih kurang $12,000.  26 tahun lepas tu, brand tu dijual … (+5 reply) |
 
 ## Selasa, 22 Dis 2026
 
@@ -289,7 +289,7 @@
 | 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
-| 20:30 | Streetwear | siapa paling kenal customer brand korang? owner, atau staf depan kaunter?  nama kat patch buku lali Converse t… (+5 reply) |
+| 20:30 | Streetwear | nama kat patch buku lali Converse tu.. bukan nama founder.  nama seorang salesman. (+5 reply) |
 
 ## Rabu, 23 Dis 2026
 
@@ -358,7 +358,7 @@
 | 08:30 | Fashion Threads | aksesori paling simple yang naikkan outfit  jam, topi, atau beg? |
 | 10:30 | Usahawan Malaysia | customer tanya "boleh kurang tak?"..  korang jawab macam mana? 😂 |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
-| 17:00 | Fashion Threads | pique tu tenunan polo yang ada tekstur kecil2 macam jaring  sebab tu polo nampak lain dari tshirt biasa |
+| 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, tenunan bertekstur kecil2 macam jaring.… |
 | 20:30 | Fashion Threads | dua minggu ni aku cerita pasal brand2 besar dunia. Champion. Carhartt. Converse. Levi's. Nike.  rupanya ada sa… (+4 reply) |
 
 ## Rabu, 30 Dis 2026

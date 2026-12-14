@@ -274,3 +274,28 @@ Seterusnya: 16–31 Dis hook malam masih soalan — tukar ke kenyataan dlm audit
 **Hipotesis**: (1) hook kenyataan = cerita malam boleh capai 300+ secara konsisten; semak Carhartt (13), Lacoste (14), Stüssy (15). (2) Kalau 14–15 Nov keluar tetingkap dan sehari kekal ~800–1,400, view 30 hari jatuh ke ~27–30K minggu depan — perlu 1–2 post meletup 600+ sehari.
 Seterusnya: hook malam 21 (Supreme), 22 (Converse), 24 (Crocs), 28 Dis (White Oak) masih soalan; 17:00 definisi 20 & 29 Dis; 26–31 Dis banyak soalan kosong — tukar dlm audit akan datang.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 14 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 13 Dis 16:38 UTC)
+- View 30 hari: **38,255** (naik dari 37,074). Sehari: 12 Dis **2,336** (naik dari 807 yg dilapor semalam, data lewat — hari terbaik Dis setakat ni) · 13 Dis 810 (belum lengkap). Follower 24 (rata).
+- Amaran kekal: 14–15 Nov (3,986 + 6,842) keluar tetingkap dlm 1–2 hari → asas jatuh ~10.8K. Kalau sehari kekal 1,500–2,300, 30 hari kekal ~30K+.
+- Purata post 7–13 Dis = 200 (median 132); ambang meletup = 400.
+
+**13 Dis ikut view**: 17:00 'kolar polo diangkat tegak / bukan gaya. itu tahun 2005…' **631 (MELETUP, 3.2x)** · 08:30 motor musim hujan + lumpur (situasi+tips) **542 (MELETUP)** · 12:30 'hoodie kat malaysia / bukan untuk jalan tengah hari…' **486 (MELETUP)** · 10:30 'lelaki patut ada lebih banyak tee polos' 344 (4 reply, 2 like) · 20:30 Carhartt 70 (~4 jam; Uniqlo pada umur sama 361).
+12 Dis kini: Uniqlo 425 (MELETUP) · 12:30 100% cotton 273 · 17:00 gsm 268 · 08:30 & 10:30 180.
+
+**Purata slot 7–13 Dis**: 17:00 = 279 · 12:30 = 238 · 08:30 = 202 · 10:30 = 186 · 20:30 = 146 · 21:45 = 27 (dah tamat).
+**Purata tag**: Business Threads 306 (n=2) > Fashion Threads 218 > Menswear 210 > Streetwear 74 > Brand Lokal 52 > Usahawan 11.
+**Format**: (1) roast/pendapat 'X / bukan Y. itu Z' menang 3 hari berturut (706, 180, 631, + hoodie 486 bentuk sama) — format paling kuat. (2) situasi+tips 08:30 naik (542). (3) 'betulkan salah faham' kekal 220–270. (4) cerita malam hook kenyataan: Uniqlo menang, Carhartt lemah — hook Carhartt ('pernah gagal') kurang mengejut dari paradoks Uniqlo. Tiada format kalah 3 hari berturut.
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-14')
+- 15 Dis 17:00: 'satu baju bagus lagi berbaloi…' (umum) → roast 'selipar + stokin putih panjang / bukan gaya. itu malas yang yakin diri 😂'.
+- 20 Dis 17:00: definisi drop shoulder → salah faham 'drop shoulder tu bukan saiz besar, itu cara potong'. Disemak web.
+- 29 Dis 17:00: definisi pique → salah faham 'polo tu bukan nama kain'. Disemak web.
+- Hook cerita malam 21 (Supreme) & 22 Dis (Converse): soalan → kenyataan/paradoks. Fakta & reply kekal (dah disemak audit lepas).
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) roast 'bukan gaya. itu…' boleh tahan 2–3 kali seminggu di 17:00; pantau tanda letih (bawah 200). (2) Hook malam yg menang = paradoks/angka mengejut (Uniqlo, SVG); 'pernah gagal' terlalu biasa. (3) 12 Dis 2,336 = semua slot sekata 180+; sasaran sekarang: tiada slot bawah 150.
+Seterusnya: hook malam 24 (Crocs, 'hati2') & 28 Dis (White Oak, soalan) belum ditukar; 26–31 Dis banyak soalan kosong (26 jemur, 26 boxing day, 27 baju couple, 28 polo seminggu, 29 aksesori, 30 lengan panjang, 31 malam tahun baru) — tulis semula ke situasi+tips / roast dlm audit akan datang.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
