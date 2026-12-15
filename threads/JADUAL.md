@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 14 Dis 2026 (audit harian: hook cerita malam 21 & 22 Dis jadi kenyataan, 17:00 15 Dis jadi roast, 17:00 20 & 29 Dis jadi format salah faham).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 15 Dis 2026 (audit harian: 16 & 26 Dis 12:30 jadi pendapat banding, 18 & 26 Dis 08:30 jadi situasi+tips, hook Crocs 24 Dis jadi kenyataan).
 
 
 ## Isnin, 23 Nov 2026
@@ -227,7 +227,7 @@
 |---|---|---|
 | 08:30 | Fashion Threads | ofis bagi pakai santai hari jumaat  seluar pendek tetap risiko. chino atau slack nipis lagi selamat, selesa sa… |
 | 10:30 | Fashion Threads | beli baju sebab diskaun, bukan sebab perlu..  tu punca almari penuh tapi takde baju nak pakai 😅 setuju? |
-| 12:30 | Fashion Threads | sublimation boleh buat corak penuh satu baju  sebab tu jersi boleh warna-warni tanpa rasa berat |
+| 12:30 | Fashion Threads | baju mahal tapi berkedut  kalah dengan baju murah yang bergosok. setuju? |
 | 17:00 | Fashion Threads | french terry dengan fleece tu bukan dua kain lain  kain sama. fleece tu french terry yang gelung dalam dia dis… |
 | 20:30 | Streetwear | baru2 ni ada satu collab lokal yg aku rasa patut dapat lebih perhatian.  New Era x AGAINST LAB. (+5 reply) |
 
@@ -245,7 +245,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | beratur kat kaunter, orang depan pakai baju sama macam korang  tegur, senyum, atau buat-buat tak nampak? |
+| 08:30 | Fashion Threads | bawa beg galas pergi kerja hari2  kain kat bahu dengan belakang cepat berbulu sebab bergesel dengan beg. tee k… |
 | 10:30 | Fashion Threads | tee putih lagi susah nak pakai dari tee hitam.  nipis sikit dah nampak dalam. kotor sikit semua orang nampak. … |
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | tee rasa lembut gila masa cuba kat kedai  belum tentu kain bagus. ada yang lembut sebab softener masa proses s… |
@@ -309,7 +309,7 @@
 | 10:30 | Business Threads | brand kecil kena berani cakap 'tak' pada sesetengah permintaan customer.  ikut semua orang punya request, last… |
 | 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
-| 20:30 | Fashion Threads | produk korang tengah laku gila? hati2.  2007, saham Crocs cecah sekitar $75. nov 2008.. jatuh bawah $1. punca … (+5 reply) |
+| 20:30 | Fashion Threads | kasut yg orang ejek paling hodoh pernah laku $847 juta setahun.  setahun lepas tu, rugi $185 juta. (+5 reply) |
 
 ## Jumaat, 25 Dis 2026
 
@@ -325,9 +325,9 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | musim hujan ni  korang jemur baju macam mana? |
+| 08:30 | Fashion Threads | hujan berhari2, jemur baju dalam rumah, lepas tu bau hapak  bukan salah sabun. bakteria suka kain yang lambat … |
 | 10:30 | Business Threads | customer x beli sebab brand korang paling murah.  dia beli sebab dia percaya. murah tu orang lain boleh lawan … |
-| 12:30 | Fashion Threads | boxing day sale  korang beli baju ke tengok je? |
+| 12:30 | Fashion Threads | beli lima baju murah masa sale sebab "alang2"  lagi membazir dari beli satu yang korang pakai tiap minggu. set… |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
 | 20:30 | Fashion Threads | musim sale. semua brand jerit diskaun.  satu brand pernah keluar iklan satu muka penuh suratkhabar.. suruh ora… (+5 reply) |
 

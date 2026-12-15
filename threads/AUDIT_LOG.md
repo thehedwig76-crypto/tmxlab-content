@@ -299,3 +299,29 @@ Seterusnya: hook malam 21 (Supreme), 22 (Converse), 24 (Crocs), 28 Dis (White Oa
 **Hipotesis**: (1) roast 'bukan gaya. itu…' boleh tahan 2–3 kali seminggu di 17:00; pantau tanda letih (bawah 200). (2) Hook malam yg menang = paradoks/angka mengejut (Uniqlo, SVG); 'pernah gagal' terlalu biasa. (3) 12 Dis 2,336 = semua slot sekata 180+; sasaran sekarang: tiada slot bawah 150.
 Seterusnya: hook malam 24 (Crocs, 'hati2') & 28 Dis (White Oak, soalan) belum ditukar; 26–31 Dis banyak soalan kosong (26 jemur, 26 boxing day, 27 baju couple, 28 polo seminggu, 29 aksesori, 30 lengan panjang, 31 malam tahun baru) — tulis semula ke situasi+tips / roast dlm audit akan datang.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 15 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 14 Dis 17:13 UTC)
+- View 30 hari: **41,684** (naik dari 38,255). Sehari: 13 Dis **3,680** (naik dari 810 yg dilapor semalam, data lewat) · 14 Dis 1,718 (belum lengkap). Follower 24 (rata).
+- Amaran kekal: 14–15 Nov (3,986 + 6,842) keluar tetingkap → asas ~30.9K sebelum campur hari baru.
+- Purata post 8–14 Dis = 307 (median 132; tanpa post 3,708 = 207); ambang meletup = 614.
+
+**14 Dis ikut view**: 10:30 'kasut mahal dengan tee lusuh / lagi teruk dari kasut biasa dengan tee yang kemas. setuju?' **3,708 (MELETUP, 12x, rekod dalam stats.json, 8 like, 6 reply termasuk balasan kita)** · 08:30 mall panas ke sejuk 338 · 17:00 heather grey 126 · 12:30 harga baju lokal 93 (keluar lewat, 14:56) · 20:30 Lacoste 48 (~4 jam).
+
+**Purata slot 8–14 Dis**: 10:30 = 714 (tanpa 3,708 = 216) · 17:00 = 264 · 08:30 = 237 · 12:30 = 222 · 20:30 = 149 (n=4) · 21:45 = 27 (n=3, dah tamat).
+**Purata tag**: Fashion Threads 339 (n=28) > Business Threads 306 (n=2) > Menswear 210 (n=2) > Streetwear 74 (n=3).
+**Format**: (1) pendapat BANDING 'X lagi teruk dari Y. setuju?' menang besar sebab orang boleh bantah (tiga komen orang luar, dua tak setuju). (2) situasi+tips 08:30 kekal kuat (570, 338). (3) definisi/fakta tanpa salah faham lemah (126, 93). (4) cerita malam: Uniqlo 427, lepas tu Carhartt 83, Lacoste 48. Hook yg ada angka/paradoks besar je yg jalan.
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-15')
+- 16 Dis 12:30: fakta sublimation → banding 'baju mahal tapi berkedut / kalah dengan baju murah yang bergosok'.
+- 26 Dis 12:30: soalan boxing day → banding 'lima baju murah masa sale vs satu yang dipakai tiap minggu'.
+- 18 Dis 08:30: soalan kosong → situasi+tips beg galas (geseran = pilling, disemak REI).
+- 26 Dis 08:30: soalan jemur → situasi+tips bau hapak (bakteria pada kain lambat kering, disemak Panasonic).
+- 24 Dis 20:30 (Crocs): hook 'hati2' → '$847 juta setahun, setahun lepas tu rugi $185 juta'. Reply 1 & 3 diselaras. Disemak Ries & Entrepreneur.
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) pendapat banding boleh ulang 400+ (semak 16 Dis 12:30); satu post 3,708 belum cukup bukti, jadi jangan tukar semua slot. (2) Tag Streetwear mungkin tahan cerita malam (Stüssy malam ni, AGAINST LAB 16 Dis); kalau bawah 60, cuba Fashion Threads.
+**Masalah scheduler**: semua workflow berjadual GitHub (post, komen, IG) tiada run sejak 14 Dis 20:27 UTC (04:27 pagi 15 Dis). Setakat 10:39, post 08:30 15 Dis belum keluar. Biasanya run setiap ~1–2 jam. Punca belum diketahui; workflow masih 'active'. Skrip skip post yg lewat >3 jam.
+Seterusnya: hook 28 Dis (White Oak) masih soalan; 27–31 Dis masih banyak soalan kosong.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
