@@ -326,4 +326,4 @@ Seterusnya: hook malam 24 (Crocs, 'hati2') & 28 Dis (White Oak, soalan) belum di
 Seterusnya: hook 28 Dis (White Oak) masih soalan; 27–31 Dis masih banyak soalan kosong.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
 
-**Kemas kini 15 Dis 10:55**: run gagal 14 Dis di-re-run 2 kali. Re-run guna commit lama (tiada rekod 14–15 Dis), jadi post 08:30 15 Dis keluar 2 kali (10:49 & 10:50) dan rekod gagal push (conflict). Dibaiki: rekod 08:30 ditambah manual (tanpa media_id), workflow post kini checkout `ref: main`. Untuk hantar manual: 'Run workflow', bukan 're-run' pada run lama.
+**Kemas kini 15 Dis 10:55**: run gagal 14 Dis di-re-run 3 kali. Re-run guna commit lama (tiada rekod 14–15 Dis), jadi post 08:30 15 Dis keluar 3 kali (10:49, 10:50 & 10:55) dan rekod gagal push (conflict). Dibaiki: rekod 08:30 ditambah manual (tanpa media_id), workflow post kini checkout `ref: main`. Untuk hantar manual: 'Run workflow', bukan 're-run' pada run lama.
