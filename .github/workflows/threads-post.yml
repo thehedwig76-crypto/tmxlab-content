@@ -31,6 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # sentiasa guna rekod terkini, walaupun run lama di-re-run
           sparse-checkout: |
             threads
             scripts
