@@ -621,8 +621,9 @@
   "status": "posted"
  },
  "2026-12-15_0830": {
-  "at": "2026-12-15T02:49:22+00:00",
-  "nota": "keluar 3x (re-run lama 02:49, 02:50 & 02:55 UTC), media_id tak terekod",
+  "at": "2026-12-15T02:50:20+00:00",
+  "media_id": "17966419151998484",
+  "nota": "keluar 3x (re-run lama); simpan yang 02:50 UTC (ada like), dua lagi perlu dipadam manual",
   "status": "posted"
  }
 }
