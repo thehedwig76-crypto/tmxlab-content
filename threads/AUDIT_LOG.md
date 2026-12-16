@@ -354,3 +354,8 @@ Masih naik: 14 Dis 10:30 'kasut mahal dengan tee lusuh' 3,708 → **3,869** · 1
 **Scheduler**: jadual GitHub masih tak konsisten (run berjadual terakhir untuk post: 15 Dis 14:48 UTC). Backup dah jalan: post 08:30 & 10:30 hari ni keluar ikut masa melalui workflow_dispatch.
 Seterusnya: polo warna gelap (15 Dis 10:30, tak keluar) boleh diguna semula; 25 Dis 17:00 dan 27–31 Dis masih banyak soalan kosong.
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
+
+## 16 Dis 2026 (21:15, keputusan Hasnan)
+- Hasnan setuju: cerita 2 kali seminggu, selebihnya format roast/banding; dan hadkan 3 post sehari (10:30, 12:30, 17:00) mulai 17 Dis hingga 2027.
+- Post 08:30 & 20:30 (17–31 Dis) dipindah ke simpanan.json. Cerita Ahad/Rabu (20 Muji, 23 Komen F&B, 27 cerita 'printing', 30 Komen raya) diletak di slot 12:30. Penutup tahun 31 Dis dipindah ke 12:30.
+- Post 15 Dis yg tak keluar bukan disekat Threads: jadual GitHub (cron) tak jalan pada masanya, jadi status skipped_late. Backup Claude (10:36, 12:36, 17:06) kini cetus post yg tertinggal.

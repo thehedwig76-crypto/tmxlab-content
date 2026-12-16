@@ -137,3 +137,8 @@ Penutup: tagline tetap. Kita guna: 'kain dulu, baru logo.' (Hasnan boleh tukar).
 Gaya: ayat lengkap, tenang, berautoriti; satu ayat satu baris; emoji 0–1 di hook je; 6–8 bahagian, 50–110 patah perkataan sebahagian. Singkatan (x, yg) kurangkan dlm thread panjang supaya senang baca.
 Selepas post: balas komen dgn tambah ilmu (bukan 'terima kasih' je).
 Contoh siap ikut anatomi: 11 Dis Ralph Lauren, 12 Dis Uniqlo, 13 Dis Carhartt. Audit harian tulis semula thread lain ikut anatomi ni, 2–3 sehari.
+
+## 3 post sehari (keputusan Hasnan 16 Dis, terpakai sampai 2027)
+- Slot: 10:30 (roast/banding 'bukan X. itu Y' — format 3,869 view), 12:30 (betulkan salah faham / tips), 17:00 (fakta kain / roast).
+- Cerita (thread anatomi Lamani / Komen Industri) 2 kali seminggu sahaja: RABU & AHAD, di slot 12:30. Hari lain tiada thread cerita.
+- Slot 08:30 dan 20:30 dimansuhkan.

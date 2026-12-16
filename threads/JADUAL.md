@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 16 Dis 2026 (audit harian: hook & tag cerita 16 Dis, tag cerita 17 Dis ke Fashion Threads, roast selipar+stokin ke 17 Dis 17:00, 23 Dis 17:00 pendapat banding, 27 Dis 12:30 tips).
+3 post sehari mulai 17 Dis (10:30, 12:30, 17:00). Cerita Rabu & Ahad di 12:30. Panduan: `STRATEGI.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -199,7 +199,7 @@
 | 10:30 | Menswear | lelaki patut ada lebih banyak tee polos dari tee bergrafik.  grafik cepat bosan. polos boleh ulang tiap minggu… |
 | 12:30 | Fashion Threads | hoodie kat malaysia  bukan untuk jalan tengah hari. untuk panggung wayang dan bas malam je 😂 |
 | 17:00 | Fashion Threads | kolar polo diangkat tegak  bukan gaya. itu tahun 2005 yang tak nak balik 😅 |
-| 20:30 | Fashion Threads | Carhartt gagal masa mula-mula.  yang selamatkan dia bukan design baru. dia pergi tanya sendiri orang yang paka… (+6 reply) |
+| 20:30 | Fashion Threads | Carhartt pernah gagal masa mula2.  yg selamatkan dia bukan design baru. tapi satu benda yg dia buat dgn pekerj… (+6 reply) |
 
 ## Isnin, 14 Dis 2026
 
@@ -229,154 +229,124 @@
 | 10:30 | Fashion Threads | beli baju sebab diskaun, bukan sebab perlu..  tu punca almari penuh tapi takde baju nak pakai 😅 setuju? |
 | 12:30 | Fashion Threads | baju mahal tapi berkedut  kalah dengan baju murah yang bergosok. setuju? |
 | 17:00 | Fashion Threads | french terry dengan fleece tu bukan dua kain lain  kain sama. fleece tu french terry yang gelung dalam dia dis… |
-| 20:30 | Fashion Threads | sulaman tradisional Kadazan, atas cap New Era.  yang buat collab tu brand streetwear dari KL. nama dia AGAINS… (+5 reply) |
+| 20:30 | Fashion Threads | sulaman tradisional Kadazan, atas cap New Era.  yang buat collab tu brand streetwear dari KL. nama dia AGAINST… (+5 reply) |
 
 ## Khamis, 17 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | buka almari pagi, yang tinggal semua tee warna terang  padankan dengan seluar gelap atau denim. jangan atas ba… |
 | 10:30 | Streetwear | earth tone memang selamat  tapi coklat satu badan.. macam askar padang pasir 😂 setuju? |
 | 12:30 | Fashion Threads | baju melayu baru, basuh sekali sebelum raya  kalau kain nak kecut, biar dia kecut sekarang. bukan pagi raya 😅 |
 | 17:00 | Fashion Threads | sarung selipar dengan stokin putih panjang  bukan gaya. itu malas yang yakin diri 😂 |
-| 20:30 | Fashion Threads | inovasi kasut paling besar Nike tak lahir dalam makmal.  dia lahir kat dapur.. atas waffle iron isteri founde… (+6 reply) |
 
 ## Jumaat, 18 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | bawa beg galas pergi kerja hari2  kain kat bahu dengan belakang cepat berbulu sebab bergesel dengan beg. tee k… |
 | 10:30 | Fashion Threads | tee putih lagi susah nak pakai dari tee hitam.  nipis sikit dah nampak dalam. kotor sikit semua orang nampak. … |
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | tee rasa lembut gila masa cuba kat kedai  belum tentu kain bagus. ada yang lembut sebab softener masa proses s… |
-| 20:30 | Streetwear | 1993, Nigo buka A Bathing Ape kat Harajuku.  satu batch t-shirt sekitar 30 helai je. limited tu yang buat oran… (+5 reply) |
 
 ## Sabtu, 19 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | masuk meeting, baru perasan label baju terkeluar kat tengkuk dari pagi  siapa pernah? berapa jam baru perasan |
 | 10:30 | Streetwear | jaket denim kat malaysia  cantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju  orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua  bukan malas. itu strategi |
-| 20:30 | Fashion Threads | Zara boleh design, buat & hantar baju baru ke kedai bawah 3 minggu.  rahsia dia bukan mesin laju. bukan pekerj… (+5 reply) |
 
 ## Ahad, 20 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Menswear | makan dengan family hujung minggu, x nak nampak terlalu santai  polo warna gelap macam maroon atau coffee sena… |
 | 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
-| 12:30 | Fashion Threads | navy lagi selamat dari hitam untuk majlis siang  kemas, tapi tak nampak macam salah masuk majlis malam |
+| 12:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 | 17:00 | Fashion Threads | 'drop shoulder' tu bukan saiz besar  itu cara potong. jahitan bahu sengaja jatuh bawah bahu sebenar. saiz M pu… |
-| 20:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 
 ## Isnin, 21 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | jalan pasar tani pagi, matahari dah terik  tee warna cerah + topi lagi selamat. warna gelap serap panas lebih.… |
 | 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
-| 20:30 | Streetwear | kedai pertama Supreme tahun 1994 dikatakan buka dgn lebih kurang $12,000.  26 tahun lepas tu, brand tu dijual … (+5 reply) |
 
 ## Selasa, 22 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | musim kenduri hujung tahun, bawah khemah panas, beratur ambil nasi  batik kain kapas lagi selamat dari kain be… |
 | 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
-| 20:30 | Streetwear | nama kat patch buku lali Converse tu.. bukan nama founder.  nama seorang salesman. (+5 reply) |
 
 ## Rabu, 23 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | lepak kedai kopi petang dengan geng lama, x nak nampak macam baru balik ofis  polo warna lembut + jeans biru g… |
 | 10:30 | Business Threads | customer yang komplen tu bukan musuh brand.  yang bahaya.. customer yang senyap, terus x beli lagi. dia x bagi… |
-| 12:30 | Menswear | kolar polo nak kekal elok  jangan gosok terus atas kolar dengan iron panas sangat. lapik kain |
+| 12:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
 | 17:00 | Fashion Threads | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. setuju? |
-| 20:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
 
 ## Khamis, 24 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | warna baju paling susah nak jaga?  aku undi putih. sekali kena kuah, habis |
 | 10:30 | Business Threads | brand kecil kena berani cakap 'tak' pada sesetengah permintaan customer.  ikut semua orang punya request, last… |
 | 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
-| 20:30 | Fashion Threads | kasut yg orang ejek paling hodoh pernah laku $847 juta setahun.  setahun lepas tu, rugi $185 juta. (+5 reply) |
 
 ## Jumaat, 25 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | musim hujan, kasut putih kena percik air lopak  jangan terus sental masa basah. biar kering, berus kotoran dul… |
 | 10:30 | Business Threads | brand yang reply dm lambat 3 hari  dah hilang customer tu sebelum sempat jual. setuju? |
 | 12:30 | Malaysia Threads | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 17:00 | Fashion Threads | tuck in tee  boleh ke tak boleh |
-| 20:30 | Fashion Threads | inovasi paling besar dalam sejarah seluar.. datang dari seorang tukang jahit yg x cukup duit nak daftar patent… (+6 reply) |
 
 ## Sabtu, 26 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | hujan berhari2, jemur baju dalam rumah, lepas tu bau hapak  bukan salah sabun. bakteria suka kain yang lambat … |
 | 10:30 | Business Threads | customer x beli sebab brand korang paling murah.  dia beli sebab dia percaya. murah tu orang lain boleh lawan … |
 | 12:30 | Fashion Threads | beli lima baju murah masa sale sebab "alang2"  lagi membazir dari beli satu yang korang pakai tiap minggu. set… |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
-| 20:30 | Fashion Threads | musim sale. semua brand jerit diskaun.  satu brand pernah keluar iklan satu muka penuh suratkhabar.. suruh ora… (+5 reply) |
 
 ## Ahad, 27 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | baju couple  setuju ke cringe? |
 | 10:30 | Usahawan Malaysia | brand lokal yang korang beli lebih dari sekali..  sebab apa? |
-| 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air sej… |
+| 12:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 | 17:00 | Fashion Threads | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
-| 20:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 
 ## Isnin, 28 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | berapa helai polo cukup untuk seminggu? |
 | 10:30 | Brand Lokal Malaysia | bisnes sampingan ke sepenuh masa?  korang sekarang kat mana? |
 | 12:30 | Streetwear | outfit paling best korang tahun ni  tee je ke ada jaket sekali? |
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada  aku undi tee hitam tebal |
-| 20:30 | Fashion Threads | kain nampak sama, harga jauh beza. kenapa?  2017, satu kilang denim 112 tahun kat amerika tutup. peminat jeans… (+6 reply) |
 
 ## Selasa, 29 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | aksesori paling simple yang naikkan outfit  jam, topi, atau beg? |
 | 10:30 | Usahawan Malaysia | customer tanya "boleh kurang tak?"..  korang jawab macam mana? 😂 |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
 | 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, tenunan bertekstur kecil2 macam jaring.… |
-| 20:30 | Fashion Threads | dua minggu ni aku cerita pasal brand2 besar dunia. Champion. Carhartt. Converse. Levi's. Nike.  rupanya ada sa… (+4 reply) |
 
 ## Rabu, 30 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | tee lengan panjang kat cuaca malaysia  berani? |
 | 10:30 | Brand Lokal Malaysia | satu brand yang korang admire cara dia layan customer? |
-| 12:30 | Malaysia Threads | hari kerja terakhir tahun ni untuk ramai  pakai yang paling selesa je |
+| 12:30 | Streetwear | raya 2027 dijangka jatuh awal. sekitar 9-10 Mac. maksudnya puasa mula awal Februari. (+5 reply) |
 | 17:00 | Fashion Threads | pengering panas tu musuh kain kapas  mengecut. jemur je kalau boleh |
-| 20:30 | Streetwear | raya 2027 dijangka jatuh awal. sekitar 9-10 Mac. maksudnya puasa mula awal Februari. (+5 reply) |
 
 ## Khamis, 31 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 08:30 | Fashion Threads | sebelum tahun baru, keluarkan baju yang setahun tak pakai  12 bulan tak sentuh, tahun depan pun takkan pakai |
 | 10:30 | Usahawan Malaysia | 2027 nak buat apa dengan brand korang?  satu ayat je |
-| 12:30 | Fashion Threads | malam tahun baru  korang pakai santai ke kemas? |
+| 12:30 | Malaysia Threads | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
 | 17:00 | Fashion Threads | seluar baggy dengan tee fit  atau seluar slim dengan tee oversized? |
-| 20:30 | Malaysia Threads | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
