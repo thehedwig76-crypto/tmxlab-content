@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 15 Dis 2026 (audit harian: 16 & 26 Dis 12:30 jadi pendapat banding, 18 & 26 Dis 08:30 jadi situasi+tips, hook Crocs 24 Dis jadi kenyataan).
+5 post sehari. Panduan: `STRATEGI.md`. Kemas kini: 16 Dis 2026 (audit harian: hook & tag cerita 16 Dis, tag cerita 17 Dis ke Fashion Threads, roast selipar+stokin ke 17 Dis 17:00, 23 Dis 17:00 pendapat banding, 27 Dis 12:30 tips).
 
 
 ## Isnin, 23 Nov 2026
@@ -229,7 +229,7 @@
 | 10:30 | Fashion Threads | beli baju sebab diskaun, bukan sebab perlu..  tu punca almari penuh tapi takde baju nak pakai 😅 setuju? |
 | 12:30 | Fashion Threads | baju mahal tapi berkedut  kalah dengan baju murah yang bergosok. setuju? |
 | 17:00 | Fashion Threads | french terry dengan fleece tu bukan dua kain lain  kain sama. fleece tu french terry yang gelung dalam dia dis… |
-| 20:30 | Streetwear | baru2 ni ada satu collab lokal yg aku rasa patut dapat lebih perhatian.  New Era x AGAINST LAB. (+5 reply) |
+| 20:30 | Fashion Threads | sulaman tradisional Kadazan, atas cap New Era.  yang buat collab tu brand streetwear dari KL. nama dia AGAINS… (+5 reply) |
 
 ## Khamis, 17 Dis 2026
 
@@ -238,8 +238,8 @@
 | 08:30 | Fashion Threads | buka almari pagi, yang tinggal semua tee warna terang  padankan dengan seluar gelap atau denim. jangan atas ba… |
 | 10:30 | Streetwear | earth tone memang selamat  tapi coklat satu badan.. macam askar padang pasir 😂 setuju? |
 | 12:30 | Fashion Threads | baju melayu baru, basuh sekali sebelum raya  kalau kain nak kecut, biar dia kecut sekarang. bukan pagi raya 😅 |
-| 17:00 | Fashion Threads | saiz yang betul  lagi penting dari brand apa korang pakai |
-| 20:30 | Streetwear | inovasi kasut paling besar Nike tak lahir dalam makmal.  dia lahir kat dapur.. atas waffle iron isteri founder… (+6 reply) |
+| 17:00 | Fashion Threads | sarung selipar dengan stokin putih panjang  bukan gaya. itu malas yang yakin diri 😂 |
+| 20:30 | Fashion Threads | inovasi kasut paling besar Nike tak lahir dalam makmal.  dia lahir kat dapur.. atas waffle iron isteri founde… (+6 reply) |
 
 ## Jumaat, 18 Dis 2026
 
@@ -298,7 +298,7 @@
 | 08:30 | Fashion Threads | lepak kedai kopi petang dengan geng lama, x nak nampak macam baru balik ofis  polo warna lembut + jeans biru g… |
 | 10:30 | Business Threads | customer yang komplen tu bukan musuh brand.  yang bahaya.. customer yang senyap, terus x beli lagi. dia x bagi… |
 | 12:30 | Menswear | kolar polo nak kekal elok  jangan gosok terus atas kolar dengan iron panas sangat. lapik kain |
-| 17:00 | Fashion Threads | oversized ke regular fit  korang team mana |
+| 17:00 | Fashion Threads | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. setuju? |
 | 20:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
 
 ## Khamis, 24 Dis 2026
@@ -337,7 +337,7 @@
 |---|---|---|
 | 08:30 | Fashion Threads | baju couple  setuju ke cringe? |
 | 10:30 | Usahawan Malaysia | brand lokal yang korang beli lebih dari sekali..  sebab apa? |
-| 12:30 | Usahawan Malaysia | satu benda aku belajar buat brand tahun ni  sabar tu bukan pilihan. memang kena |
+| 12:30 | Fashion Threads | tee baru beli, basuh dulu sebelum pakai  buang kanji dan warna lebihan dari proses kain. terbalikkan, air sej… |
 | 17:00 | Fashion Threads | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
 | 20:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 

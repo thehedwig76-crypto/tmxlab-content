@@ -327,3 +327,30 @@ Seterusnya: hook 28 Dis (White Oak) masih soalan; 27–31 Dis masih banyak soala
 **Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
 
 **Kemas kini 15 Dis 10:55**: run gagal 14 Dis di-re-run 3 kali. Re-run guna commit lama (tiada rekod 14–15 Dis), jadi post 08:30 15 Dis keluar 3 kali (10:49, 10:50 & 10:55) dan rekod gagal push (conflict). Dibaiki: rekod 08:30 ditambah manual (tanpa media_id), workflow post kini checkout `ref: main`. Untuk hantar manual: 'Run workflow', bukan 're-run' pada run lama.
+
+## 16 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 15 Dis 17:02 UTC = 01:02 pagi 16 Dis)
+- View 30 hari: **38,781** (turun dari 41,684). Sebab utama: 14 Nov (3,986) keluar tetingkap. 14 Dis kini **2,725** (dilapor 1,718 semalam) · 15 Dis **76** (belum lengkap: post 08:30 sahaja dah tunjuk 383). Follower 24 (rata).
+- Amaran: 15 Nov (6,842) keluar tetingkap seterusnya → asas ~31.9K sebelum campur hari baru. Lepas tu 16–19 Nov (8,332) pun keluar. Perlu ~1,300 sehari (16–20 Dis) untuk kekal 30K.
+- Purata post 9–15 Dis = 323 (median 132; tanpa post 3,869 = 205); ambang meletup = 646. Post 08:30 15 Dis tiada dalam `posts` (media_id ditambah manual), jadi tak dikira dalam purata.
+
+**15 Dis**: 2 dari 5 post je keluar. 08:30 tee oversized longgar/kemas **383** (2 like; salinan yg nampak dalam account_top) · 20:30 Stüssy 20 (~3.5 jam). 10:30, 12:30, 17:00 = skipped_late sebab jadual GitHub berhenti. Tiada post meletup.
+Masih naik: 14 Dis 10:30 'kasut mahal dengan tee lusuh' 3,708 → **3,869** · 13 Dis 17:00 kolar polo 631 → **648** (lepas ambang tipis).
+
+**Purata slot 9–15 Dis**: 10:30 = 775 (tanpa 3,869 = 156) · 17:00 = 308 · 12:30 = 239 · 08:30 = 234 · 20:30 = 146 (n=4) · 21:45 = 28 (n=3, dah tamat).
+**Purata tag**: Fashion Threads 385 (n=24; tanpa 3,869 = 234) > Menswear 211 (n=2) > Business Threads 100 (n=1) > Streetwear 61 (n=4).
+**Format**: roast/banding dan situasi+tips kekal kuat. **Cerita malam kalah 3 malam berturut**: Carhartt 83, Lacoste 55, Stüssy 20. Uniqlo (428) satu2nya menang minggu ni.
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-16')
+- 16 Dis 20:30 (New Era x AGAINST LAB): hook 'patut dapat lebih perhatian' → terus buka dengan sulaman Kadazan atas cap New Era; tag Streetwear → Fashion Threads. Reply kekal. Disemak SAYS (26 Nov), The Smart Local, HBX.
+- 17 Dis 20:30 (Nike): tag je, Streetwear → Fashion Threads. Hook & reply kekal, fakta disemak di about.nike.com.
+- 17 Dis 17:00: 'saiz yang betul' → roast selipar + stokin (post 15 Dis yg tak sempat keluar).
+- 23 Dis 17:00: soalan kosong oversized/regular → banding 'tee takde logo tapi fit ngam'.
+- 27 Dis 12:30: 'satu benda aku belajar buat brand tahun ni' (cerita 'aku' bukan dari fakta Hasnan) → tips basuh tee baru (post 15 Dis yg tak sempat keluar) + soalan.
+- Semakan: 183 post, semua ada id/time/text/topic_tag, id sepadan time, unik, ≤500 aksara.
+
+**Hipotesis**: (1) cerita malam mati sebab tag Streetwear + hook yg perlu kenal brand dulu. Ujian: 16 & 17 Dis guna Fashion Threads, 18 Dis (BAPE) kekal Streetwear sebagai banding. Kalau 16 & 17 masih bawah 100 lepas 24 jam, cuba malam = roast/banding pendek dan kurangkan cerita ke 2–3 malam seminggu (perlu Hasnan setuju). (2) 16 Dis 12:30 'baju mahal tapi berkedut' = ujian ulangan format 3,869.
+**Scheduler**: jadual GitHub masih tak konsisten (run berjadual terakhir untuk post: 15 Dis 14:48 UTC). Backup dah jalan: post 08:30 & 10:30 hari ni keluar ikut masa melalui workflow_dispatch.
+Seterusnya: polo warna gelap (15 Dis 10:30, tak keluar) boleh diguna semula; 25 Dis 17:00 dan 27–31 Dis masih banyak soalan kosong.
+**Perlu dari Hasnan**: cerita sebenar suara 'aku' + gambar kerja sebenar (masih tertunggak).
