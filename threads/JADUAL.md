@@ -291,7 +291,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Business Threads | brand kecil kena berani cakap 'tak' pada sesetengah permintaan customer.  ikut semua orang punya request, last… |
+| 10:30 | Fashion Threads | jam mahal dengan tee kolar kembang  lagi teruk dari takde jam dengan tee yang kemas. setuju? |
 | 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
 
@@ -299,15 +299,15 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Business Threads | brand yang reply dm lambat 3 hari  dah hilang customer tu sebelum sempat jual. setuju? |
+| 10:30 | Fashion Threads | baju sedondon satu family  yang susah bukan cari warna. yang susah tu nak pujuk ayah pakai 😂 |
 | 12:30 | Malaysia Threads | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
-| 17:00 | Fashion Threads | tuck in tee  boleh ke tak boleh |
+| 17:00 | Fashion Threads | tuck in tee yang labuh dan nipis  bukan smart casual. itu baju tidur yang pergi kerja 😂 |
 
 ## Sabtu, 26 Dis 2026
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Business Threads | customer x beli sebab brand korang paling murah.  dia beli sebab dia percaya. murah tu orang lain boleh lawan … |
+| 10:30 | Menswear | kemeja linen berkedut  bukan selekeh. itu memang perangai kain dia. yang selekeh tu kolar kuning |
 | 12:30 | Fashion Threads | beli lima baju murah masa sale sebab "alang2"  lagi membazir dari beli satu yang korang pakai tiap minggu. set… |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
 
@@ -333,7 +333,7 @@
 |---|---|---|
 | 10:30 | Usahawan Malaysia | customer tanya "boleh kurang tak?"..  korang jawab macam mana? 😂 |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
-| 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, tenunan bertekstur kecil2 macam jaring.… |
+| 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, kain rajut yang ada tekstur kecil2. seb… |
 
 ## Rabu, 30 Dis 2026
 
