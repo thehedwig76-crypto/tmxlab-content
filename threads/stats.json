@@ -3,17 +3,6 @@
   {
    "likes": 0,
    "quotes": 0,
-   "replies": 6,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Business Threads",
-   "text": "baju dah siap 500 helai. customer pakai sekali, basuh sekali..\n\nterus jadi saiz S 🥲\n\nni jadi kat ramai owner brand. ceri",
-   "time": "2026-12-05T13:37:18+0000",
-   "views": 11
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
    "replies": 0,
    "reposts": 0,
    "shares": 0,
@@ -65,6 +54,17 @@
    "text": "baju mahal tapi berkedut\n\nkalah dengan baju murah yang bergosok. setuju?",
    "time": "2026-12-16T04:37:20+0000",
    "views": 7
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee putih lagi susah nak pakai dari tee hitam.\n\nnipis sikit dah nampak dalam. kotor sikit semua orang nampak. setuju?",
+   "time": "2026-12-18T02:37:31+0000",
+   "views": 4
   },
   {
    "likes": 0,
@@ -126,7 +126,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 859
+   "views": 861
   },
   {
    "likes": 4,
@@ -305,17 +305,6 @@
    "views": 274
   },
   {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Behind The Scenes",
-   "text": "kena cerewet bila nama sendiri ada kat label\n\n\"made at TMX FACTORY\" tu bukan hiasan",
-   "time": "2026-11-26T12:44:16+0000",
-   "views": 273
-  },
-  {
    "likes": 1,
    "quotes": 0,
    "replies": 0,
@@ -380,9 +369,20 @@
    "text": "hujan lebat, baju dah sidai 3 hari tak kering\n\nbau apek tu datang dari kain yang lembap terlalu lama. jarakkan baju masa",
    "time": "2026-12-04T01:21:10+0000",
    "views": 227
+  },
+  {
+   "likes": 3,
+   "quotes": 0,
+   "replies": 3,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Menswear",
+   "text": "polo yang ramai pakai pergi ofis tu asalnya baju tenis.\n\n1920an, pemain tenis René Lacoste rasa kemeja lengan panjang ta",
+   "time": "2026-11-30T12:31:43+0000",
+   "views": 218
   }
  ],
- "account_views_30d": 30355,
+ "account_views_30d": 30372,
  "account_views_daily": {
   "2026-11-17": 940,
   "2026-11-18": 2432,
@@ -414,7 +414,7 @@
   "2026-12-14": 2725,
   "2026-12-15": 141,
   "2026-12-16": 126,
-  "2026-12-17": 29
+  "2026-12-17": 46
  },
  "followers": 25,
  "posts": {
@@ -1054,7 +1054,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 859
+   "views": 861
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1109,7 +1109,7 @@
    "shares": 0,
    "tag": "Brand Lokal Malaysia",
    "text": "habis seribu dua buat logo, produk belum siap 😅\n\nlogo tu muka je. bukan brand 👇",
-   "views": 53
+   "views": 54
   },
   "2026-12-08_0830": {
    "likes": 1,
@@ -1505,7 +1505,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "logo Stüssy tu bukan hasil agensi branding.\n\nitu tandatangan yang diconteng atas",
-   "views": 33
+   "views": 35
   },
   "2026-12-16_0830": {
    "likes": 0,
@@ -1560,7 +1560,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "sulaman tradisional Kadazan, atas cap New Era.\n\nyang buat collab tu brand street",
-   "views": 28
+   "views": 30
   },
   "2026-12-17_1030": {
    "likes": 0,
@@ -1593,8 +1593,19 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "sarung selipar dengan stokin putih panjang\n\nbukan gaya. itu malas yang yakin dir",
-   "views": 16
+   "views": 18
+  },
+  "2026-12-18_1030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee putih lagi susah nak pakai dari tee hitam.\n\nnipis sikit dah nampak dalam. ko",
+   "views": 4
   }
  },
- "updated": "2026-12-17T19:56:10.911734+00:00"
+ "updated": "2026-12-18T04:46:55.267627+00:00"
 }
