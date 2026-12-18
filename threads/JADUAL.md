@@ -251,7 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 20:00 | Fashion Threads | baju yang paling kerap korang pakai tahun ni..  selalunya bukan yang paling mahal. tapi yang paling selesa  baju a… |
+| 20:00 | Fashion Threads | baju sukan rumah zaman sekolah dulu..  kain nipis, warna cepat pudar, tapi pakai sampai tingkatan 5 😂  rumah s… |
 
 ## Sabtu, 19 Dis 2026
 
