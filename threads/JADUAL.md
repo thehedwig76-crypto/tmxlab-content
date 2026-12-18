@@ -251,7 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 20:00 | Fashion Threads | baju sukan rumah zaman sekolah dulu..  kain nipis, warna cepat pudar, tapi pakai sampai tingkatan 5 😂  rumah s… |
+| 20:00 | Fashion Threads | minyak wangi mahal dengan tee yang tak kering betul  bau apek tetap menang 😂 setuju? |
 
 ## Sabtu, 19 Dis 2026
 
