@@ -251,7 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 20:00 | Fashion Threads | minyak wangi mahal dengan tee yang tak kering betul  bau apek tetap menang 😂 setuju? |
+| 20:00 | Fashion Threads | pendapat tak popular: lelaki tak perlu lebih dari 7 helai tee.  yang perlu tu 7 helai yang betul2 muat. selebihn… |
 
 ## Sabtu, 19 Dis 2026
 
