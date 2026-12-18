@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-3 post sehari mulai 17 Dis (10:30, 12:30, 17:00). Cerita Rabu & Ahad di 12:30. Panduan: `STRATEGI.md`.
+4 post sehari mulai 19 Dis (08:30, 10:30, 12:30, 17:00). Cerita Rabu & Ahad di 12:30. Panduan: `STRATEGI.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -251,6 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | basuh jersi futsal campur dengan tuala  bulu tuala melekat satu baju. asingkan kain licin dengan kain berbulu.… |
 | 10:30 | Streetwear | jaket denim kat malaysia  cantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju? |
 | 12:30 | Behind The Scenes | satu salah faham pasal kilang baju  orang ingat mesin buat semua. sebenarnya tangan orang yang buat kebanyakan |
 | 17:00 | Fashion Threads | baju hitam semua  bukan malas. itu strategi |
@@ -259,6 +260,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | balik jogging, terus campak baju dalam bakul  baju peluh yang terperap tu punca bau melekat. sidai dulu bagi k… |
 | 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
 | 12:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 | 17:00 | Fashion Threads | 'drop shoulder' tu bukan saiz besar  itu cara potong. jahitan bahu sengaja jatuh bawah bahu sebenar. saiz M pu… |
@@ -267,6 +269,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | bawa kemeja dalam beg masa travel, sampai hotel kedut teruk  gulung, jangan lipat. kedut dia kurang sikit. kor… |
 | 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
@@ -275,6 +278,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | kena hujan separuh jalan nak ke ofis  baju kapas basah lambat kering kat badan. musim hujan ni, simpan satu te… |
 | 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
@@ -283,6 +287,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | sidai baju gelap terus bawah matahari terik  warna cepat pudar. terbalikkan baju dulu sebelum sidai. korang si… |
 | 10:30 | Fashion Threads | beg kulit mahal dengan tee yang dah pudar  bukan gaya. itu bajet habis kat satu tempat 😅 setuju? |
 | 12:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
 | 17:00 | Fashion Threads | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. setuju? |
@@ -291,6 +296,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | goreng ikan kat dapur, satu rumah bau.. baju pun bau  jangan terus masuk almari. sidai kat tempat berangin dul… |
 | 10:30 | Fashion Threads | jam mahal dengan tee kolar kembang  lagi teruk dari takde jam dengan tee yang kemas. setuju? |
 | 12:30 | Fashion Threads | tee kesayangan mula ada bebola kecil2 kat bawah lengan?  itu 'pilling'. serat pendek bergesel, lepas tu bergum… |
 | 17:00 | Fashion Threads | baju putih lama jadi kekuningan  rendam dengan sikit baking soda sebelum basuh |
@@ -299,6 +305,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | cuti umum, lepak rumah je seharian  baju tidur pun ada had umur. tee yang dah berlubang tu dah boleh bersara 😅… |
 | 10:30 | Fashion Threads | baju sedondon satu family  yang susah bukan cari warna. yang susah tu nak pujuk ayah pakai 😂 |
 | 12:30 | Malaysia Threads | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 17:00 | Fashion Threads | tuck in tee yang labuh dan nipis  bukan smart casual. itu baju tidur yang pergi kerja 😂 |
@@ -307,6 +314,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | cuba baju dalam fitting room yang sempit  angkat tangan, duduk, pusing badan sekali. kalau ketat masa bergerak… |
 | 10:30 | Menswear | kemeja linen berkedut  bukan selekeh. itu memang perangai kain dia. yang selekeh tu kolar kuning |
 | 12:30 | Fashion Threads | beli lima baju murah masa sale sebab "alang2"  lagi membazir dari beli satu yang korang pakai tiap minggu. set… |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
@@ -315,6 +323,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | pergi pasar pagi beli ikan dengan sayur  baju gelap, kasut yang boleh basuh. lantai pasar mmg basah 😂 korang t… |
 | 10:30 | Fashion Threads | jeans koyak lutut pergi kenduri  bukan streetwear. itu tak baca suasana 😂 |
 | 12:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 | 17:00 | Fashion Threads | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
@@ -323,6 +332,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | masuk kereta yang parking tengah panas, belakang terus melekat kat kerusi  tee kapas yang tebal sikit lagi sel… |
 | 10:30 | Fashion Threads | tee putih nipis sampai nampak singlet kat dalam  bukan minimalis. itu dua lapis yang tak dirancang 😅 |
 | 12:30 | Streetwear | outfit paling best korang tahun ni  tee je ke ada jaket sekali? |
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada  aku undi tee hitam tebal |
@@ -331,6 +341,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | basuh jeans baru kali pertama  basuh asing, terbalikkan, air sejuk. warna indigo boleh luntur kena baju lain. … |
 | 10:30 | Fashion Threads | kemeja batik dengan seluar track  bukan santai. itu separuh siap nak pergi majlis 😂 setuju? |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
 | 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, kain rajut yang ada tekstur kecil2. seb… |
@@ -339,6 +350,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | kemas almari hujung tahun  baju yang setahun x pakai, selalunya mmg x akan pakai. asingkan untuk derma. korang… |
 | 10:30 | Fashion Threads | outfit serba putih dengan kasut yang dah berlumpur  satu benda kotor, satu outfit jatuh. setuju? |
 | 12:30 | Streetwear | raya 2027 dijangka jatuh awal. sekitar 9-10 Mac. maksudnya puasa mula awal Februari. (+5 reply) |
 | 17:00 | Fashion Threads | pengering panas tu musuh kain kapas  mengecut. jemur je kalau boleh |
@@ -347,6 +359,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
+| 08:30 | Fashion Threads | malam tahun baru, keluar tengok bunga api, orang sesak  pakai seluar yang ada poket zip. telefon dengan dompet… |
 | 10:30 | Usahawan Malaysia | 2027 nak buat apa dengan brand korang?  satu ayat je |
 | 12:30 | Malaysia Threads | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
 | 17:00 | Fashion Threads | seluar baggy dengan tee fit  atau seluar slim dengan tee oversized? |
