@@ -146,3 +146,13 @@ Contoh siap ikut anatomi: 11 Dis Ralph Lauren, 12 Dis Uniqlo, 13 Dis Carhartt. A
 ## 4 post sehari (keputusan Hasnan 18 Dis, ganti '3 post sehari' di atas)
 - Slot: 08:30 (situasi Malaysia + tips + soalan, tag Fashion Threads — median 141 view, format pagi paling kuat), 10:30, 12:30, 17:00 (formula sama macam di atas).
 - Mula 19 Dis. Slot 20:30 kekal dimansuhkan.
+
+## Format "Hook 100K" (research 18 Dis, ganti post 18 Dis 20:00)
+Dari kajian post Threads yang capai 100K+ view (contoh 120K/330K/2.4M) + data sendiri (3,876 view 'kasut mahal dengan tee lusuh'):
+1. Tunggang isu panas dalam 48–72 jam (Threads beri ruang lebih pada topik trending). Bidang kita: berita brand/baju lokal.
+2. Ayat pertama = NOMBOR spesifik + kejutan, berdiri sendiri sebelum "more" (cth. "RM40 juta dalam 24 jam.").
+3. Sudut orang dalam yang orang ramai tak nampak — puji dulu, lepas tu "tapi sebagai orang production, aku terfikir benda lain.."
+4. Soalan yang ada pihak (bukan soalan kosong) supaya orang berdebat dalam reply.
+5. Post utama 3–5 baris; ilmu/anggaran 'katakan…' dalam reply sendiri.
+Alternatif bila tiada isu panas: "pendapat tak popular: …" dengan nombor spesifik, atau situasi yang buat orang cakap "ni aku".
+Jangan: kritik/tuduh brand yang dinamakan, reka fakta, menjual. Fakta isu WAJIB disemak dari berita.
