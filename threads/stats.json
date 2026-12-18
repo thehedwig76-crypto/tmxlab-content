@@ -17,17 +17,6 @@
    "replies": 0,
    "reposts": 0,
    "shares": 0,
-   "tag": "Menswear",
-   "text": "lelaki, berapa helai polo dalam almari korang sekarang?\n\njujur",
-   "time": "2026-11-27T05:20:41+0000",
-   "views": 10
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
    "tag": "Usahawan Malaysia",
    "text": "tempah baju team atau company, paling lama korang pernah tunggu baju siap?\n\n___ minggu. cerita sikit",
    "time": "2026-12-01T02:49:19+0000",
@@ -58,13 +47,24 @@
   {
    "likes": 0,
    "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Brand Lokal Malaysia",
+   "text": "RM40 juta dalam 24 jam. baju melayu RM159 seset.\nkira kasar, lebih 250 ribu set.\n\nrespect gila marketing dia.\nyang buat ",
+   "time": "2026-12-18T12:06:15+0000",
+   "views": 5
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
    "replies": 0,
    "reposts": 0,
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee putih lagi susah nak pakai dari tee hitam.\n\nnipis sikit dah nampak dalam. kotor sikit semua orang nampak. setuju?",
    "time": "2026-12-18T02:37:31+0000",
-   "views": 4
+   "views": 5
   },
   {
    "likes": 0,
@@ -126,7 +126,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 861
+   "views": 863
   },
   {
    "likes": 4,
@@ -382,9 +382,8 @@
    "views": 218
   }
  ],
- "account_views_30d": 30372,
+ "account_views_30d": 29488,
  "account_views_daily": {
-  "2026-11-17": 940,
   "2026-11-18": 2432,
   "2026-11-19": 3156,
   "2026-11-20": 504,
@@ -414,7 +413,8 @@
   "2026-12-14": 2725,
   "2026-12-15": 141,
   "2026-12-16": 126,
-  "2026-12-17": 46
+  "2026-12-17": 55,
+  "2026-12-18": 47
  },
  "followers": 25,
  "posts": {
@@ -482,7 +482,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "soalan untuk yang pernah tempah baju event\n\napa yang paling menyusahkan masa tem",
-   "views": 404
+   "views": 405
   },
   "2026-11-24_2030": {
    "likes": 3,
@@ -1054,7 +1054,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 861
+   "views": 863
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1164,7 +1164,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "hoodie kesayangan korang tu.. lepas basuh makin pendek?\n\nmasalah ni dah ada seja",
-   "views": 37
+   "views": 38
   },
   "2026-12-09_0830": {
    "likes": 0,
@@ -1208,7 +1208,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "baju print penuh depan belakang\n\ncantik sekali pakai. lepas tu malu nak ulang",
-   "views": 13
+   "views": 14
   },
   "2026-12-09_2145": {
    "likes": 0,
@@ -1241,7 +1241,7 @@
    "shares": 0,
    "tag": "Menswear",
    "text": "seluar slack hitam dengan tee putih tebal\n\noutfit paling underrated untuk lelaki",
-   "views": 76
+   "views": 78
   },
   "2026-12-10_1230": {
    "likes": 0,
@@ -1582,7 +1582,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "baju melayu baru, basuh sekali sebelum raya\n\nkalau kain nak kecut, biar dia kecu",
-   "views": 25
+   "views": 26
   },
   "2026-12-17_1700": {
    "likes": 0,
@@ -1593,7 +1593,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "sarung selipar dengan stokin putih panjang\n\nbukan gaya. itu malas yang yakin dir",
-   "views": 18
+   "views": 21
   },
   "2026-12-18_1030": {
    "likes": 0,
@@ -1604,8 +1604,41 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "tee putih lagi susah nak pakai dari tee hitam.\n\nnipis sikit dah nampak dalam. ko",
-   "views": 4
+   "views": 5
+  },
+  "2026-12-18_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "cotton 100% ke cvc?\n\ncotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut h",
+   "views": 11
+  },
+  "2026-12-18_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "tee rasa lembut gila masa cuba kat kedai\n\nbelum tentu kain bagus. ada yang lembu",
+   "views": 19
+  },
+  "2026-12-18_2000": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "series": true,
+   "shares": 0,
+   "tag": "Brand Lokal Malaysia",
+   "text": "RM40 juta dalam 24 jam. baju melayu RM159 seset.\nkira kasar, lebih 250 ribu set.",
+   "views": 5
   }
  },
- "updated": "2026-12-18T04:46:55.267627+00:00"
+ "updated": "2026-12-18T19:59:56.540680+00:00"
 }
