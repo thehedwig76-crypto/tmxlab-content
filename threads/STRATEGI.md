@@ -151,8 +151,19 @@ Contoh siap ikut anatomi: 11 Dis Ralph Lauren, 12 Dis Uniqlo, 13 Dis Carhartt. A
 Dari kajian post Threads yang capai 100K+ view (contoh 120K/330K/2.4M) + data sendiri (3,876 view 'kasut mahal dengan tee lusuh'):
 1. Tunggang isu panas dalam 48–72 jam (Threads beri ruang lebih pada topik trending). Bidang kita: berita brand/baju lokal.
 2. Ayat pertama = NOMBOR spesifik + kejutan, berdiri sendiri sebelum "more" (cth. "RM40 juta dalam 24 jam.").
-3. Sudut orang dalam yang orang ramai tak nampak — puji dulu, lepas tu "tapi sebagai orang production, aku terfikir benda lain.."
+3. Sudut orang dalam yang orang ramai tak nampak — puji dulu, lepas tu pusing ("respect gila marketing dia. yang buat aku tak senang duduk bukan angka jualan.. tapi ni:"). Hasnan tak suka "sebagai orang production" — jangan guna.
 4. Soalan yang ada pihak (bukan soalan kosong) supaya orang berdebat dalam reply.
 5. Post utama 3–5 baris; ilmu/anggaran 'katakan…' dalam reply sendiri.
 Alternatif bila tiada isu panas: "pendapat tak popular: …" dengan nombor spesifik, atau situasi yang buat orang cakap "ni aku".
 Jangan: kritik/tuduh brand yang dinamakan, reka fakta, menjual. Fakta isu WAJIB disemak dari berita.
+
+## Tangga 1 juta (matlamat Hasnan 18 Dis: satu post capai 1,000,000 view dalam 2027)
+Naik setangga demi setangga — jangan lompat. Rekod terbaik semasa: 3,876 view (14 Dis, 'kasut mahal dengan tee lusuh').
+- Tangga 1: 4K, 5K, 6K, 7K, 8K, 9K, 10K (naik 1K setiap kali)
+- Tangga 2: 20K, 30K, 40K, 50K, 60K, 70K, 80K, 90K, 100K (naik 10K)
+- Tangga 3: 200K, 300K … 1,000,000 (naik 100K)
+Setiap audit harian:
+1. Rekod terbaik baharu? Kemas kini baris "Rekod terbaik semasa" di atas dan catat dalam AUDIT_LOG.md.
+2. Tangga seterusnya = sasaran minggu ini. Bedah post yang paling hampir (hook, format, topik, masa, isu semasa) dan ulang unsur yang menang dengan topik baharu — jangan salin ayat.
+3. Setiap hari sekurang-kurangnya SATU post 'cubaan tangga' ikut format Hook 100K (isu panas 48–72 jam bila ada; kalau tiada, pendapat tak popular dengan nombor spesifik).
+4. Bila 3 cubaan berturut-turut tak naik tangga, tukar satu pemboleh ubah sahaja (hook, topik, masa, atau panjang) dan catat hipotesis.
