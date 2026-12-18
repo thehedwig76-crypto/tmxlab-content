@@ -251,7 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 20:00 | Fashion Threads | keluar makan malam terus dari ofis  buka butang atas, lipat lengan kemeja dua kali. terus nampak santai, x payah… |
+| 20:00 | Fashion Threads | baju yang paling kerap korang pakai tahun ni..  selalunya bukan yang paling mahal. tapi yang paling selesa  baju a… |
 
 ## Sabtu, 19 Dis 2026
 
