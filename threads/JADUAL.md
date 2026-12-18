@@ -251,7 +251,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 20:00 | Brand Lokal Malaysia | RM40 juta dalam 24 jam. baju melayu RM159 seset. kira kasar, lebih 250 ribu set.  respect marketing dia. tapi s… (+2 reply) |
+| 20:00 | Brand Lokal Malaysia | RM40 juta dalam 24 jam. baju melayu RM159 seset. kira kasar, lebih 250 ribu set.  respect gila marketing dia. y… (+2 reply) |
 
 ## Sabtu, 19 Dis 2026
 
