@@ -247,6 +247,12 @@
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | tee rasa lembut gila masa cuba kat kedai  belum tentu kain bagus. ada yang lembut sebab softener masa proses s… |
 
+## Jumaat, 18 Dis 2026 (tambahan)
+
+| Masa | Tag | Post |
+|---|---|---|
+| 20:00 | Fashion Threads | keluar makan malam terus dari ofis  buka butang atas, lipat lengan kemeja dua kali. terus nampak santai, x payah… |
+
 ## Sabtu, 19 Dis 2026
 
 | Masa | Tag | Post |
