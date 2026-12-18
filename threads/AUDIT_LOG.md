@@ -390,3 +390,30 @@ Jadi ujian 16 Dis 12:30 (banding) dan tag Fashion untuk cerita malam = **tak sah
 **Ujian seterusnya**: tengok 17–18 Dis. Kalau post naik semula 100+, penurunan sementara; terus roast/banding. Kalau masih bawah 30 sampai 19 Dis, anggap akaun disekat edaran: jangan tambah post, utamakan Hasnan reply sendiri kat post orang lain. Meta (7 Dis 2026, about.fb.com) sahkan reply boleh direcommend macam post, dan prestasi awal tentukan sama ada post disebar lagi.
 Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tambah jadual Januari sebelum 21 Dis. `RESEARCH_2027.md` belum ada.
 **Perlu dari Hasnan**: buka profil Threads, padam salinan lebih post 'sarung tee oversized' (tinggal satu), dan semak Settings > Account > Account status. Cerita sebenar + gambar kerja masih tertunggak.
+
+## 18 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 17 Dis 19:56 UTC = 03:56 pagi 18 Dis)
+- View 30 hari: **30,355** (turun dari 32,070). Follower **25** (sama).
+- Sehari: 15 Dis 141 · 16 Dis 126 · 17 Dis **29** (data 17 Dis mungkin naik sikit).
+- Amaran: 17–19 Nov (940 + 2,432 + 3,156 = 6,528) keluar tetingkap dalam 3 hari ni. Kalau edaran tak pulih, 30 hari jatuh ke ~24K menjelang 20 Dis.
+
+**17 Dis ikut view** (umur 18–24 jam, 3/3 keluar ikut masa): 12:30 baju melayu basuh sebelum raya 25 · 10:30 earth tone 20 · 17:00 selipar + stokin 16. 0 like, 0 reply. **Tiada post meletup** (ambang 670). Tiada skipped_late baru (yang terakhir 15 Dis 10:30/12:30/17:00). 18 Dis 10:30 dah keluar 10:37.
+
+**Purata 11–17 Dis** = 335 (median 181, n=29).
+- Slot: 10:30 = 754 (tanpa 3,876 = 130) · 17:00 = 306 · 12:30 = 219 · 20:30 = 127.
+- Tag: Fashion Threads 377 (n=24) > Menswear 347 (n=1) > Business Threads 100 (n=1) > Streetwear 78 (n=3).
+- Format: roast/banding 11–14 Dis = 181–3,876; 15–17 Dis semua format 3–33.
+
+**Bacaan**: hari ke-3 edaran jatuh serentak untuk semua slot, format dan tag (roast 16, tips 25, banding 20). Masih nampak macam masalah reach akaun, bukan format. Jadi tiada format yg boleh dikira 'kalah 3 hari' secara adil.
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-18'): semua slot 10:30 yg masih soalan kosong/topik bisnes ditukar ke roast/banding 'bukan X. itu Y' + tag Fashion Threads (format & tag paling kuat sebelum jatuh).
+- 23 Dis 10:30: 'customer yg komplen bukan musuh brand' (Business Threads) → beg kulit mahal + tee pudar.
+- 27 Dis 10:30: 'brand lokal yg korang beli lebih dari sekali' → jeans koyak lutut pergi kenduri.
+- 28 Dis 10:30: 'bisnes sampingan ke sepenuh masa?' → tee putih nipis nampak singlet.
+- 29 Dis 10:30: 'customer tanya boleh kurang tak?' → kemeja batik + seluar track.
+- 30 Dis 10:30: 'brand yg korang admire layan customer' → outfit serba putih + kasut berlumpur.
+- Semakan: 153 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, 3 post sehari 19–31 Dis tepat 10:30/12:30/17:00, tiada 08:30/20:30, thread cerita hanya 20/23/27/30 Dis (Ahad/Rabu) 12:30. Jadual sampai 31 Dis (13 hari) — belum tambah Januari sebab edaran tengah jatuh (ikut pelan 17 Dis: jangan tambah post masa disekat).
+
+**Hipotesis**: post 'sarung tee oversized' keluar 3 kali dalam 6 minit (15 Dis) mungkin buat Threads kurangkan edaran. Kalau 18–19 Dis masih bawah 30, anggap akaun disekat edaran sementara: kekal 3 post, jangan tambah, dan Hasnan perlu aktif reply kat post orang lain. Kalau pulih (100+), sambung roast/banding & tambah jadual Januari pada audit 20–21 Dis.
+**Perlu dari Hasnan** (masih tertunggak): padam 2 salinan lebih post 'sarung tee oversized' 15 Dis + semak Settings > Account > Account status.

@@ -283,7 +283,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Business Threads | customer yang komplen tu bukan musuh brand.  yang bahaya.. customer yang senyap, terus x beli lagi. dia x bagi… |
+| 10:30 | Fashion Threads | beg kulit mahal dengan tee yang dah pudar  bukan gaya. itu bajet habis kat satu tempat 😅 setuju? |
 | 12:30 | Streetwear | perasan tak.. sekarang brand minuman pun nak buat baju.  Chagee pernah collab dgn Pestle & Mortar. New Era pul… (+5 reply) |
 | 17:00 | Fashion Threads | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. setuju? |
 
@@ -315,7 +315,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Usahawan Malaysia | brand lokal yang korang beli lebih dari sekali..  sebab apa? |
+| 10:30 | Fashion Threads | jeans koyak lutut pergi kenduri  bukan streetwear. itu tak baca suasana 😂 |
 | 12:30 | Streetwear | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran ak… (+5 reply) |
 | 17:00 | Fashion Threads | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
 
@@ -323,7 +323,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Brand Lokal Malaysia | bisnes sampingan ke sepenuh masa?  korang sekarang kat mana? |
+| 10:30 | Fashion Threads | tee putih nipis sampai nampak singlet kat dalam  bukan minimalis. itu dua lapis yang tak dirancang 😅 |
 | 12:30 | Streetwear | outfit paling best korang tahun ni  tee je ke ada jaket sekali? |
 | 17:00 | Fashion Threads | satu baju yang semua lelaki patut ada  aku undi tee hitam tebal |
 
@@ -331,7 +331,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Usahawan Malaysia | customer tanya "boleh kurang tak?"..  korang jawab macam mana? 😂 |
+| 10:30 | Fashion Threads | kemeja batik dengan seluar track  bukan santai. itu separuh siap nak pergi majlis 😂 setuju? |
 | 12:30 | Fashion Threads | kalau boleh pakai satu jenis baju je setahun  tee, polo, atau kemeja? |
 | 17:00 | Fashion Threads | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, kain rajut yang ada tekstur kecil2. seb… |
 
@@ -339,7 +339,7 @@
 
 | Masa | Tag | Post |
 |---|---|---|
-| 10:30 | Brand Lokal Malaysia | satu brand yang korang admire cara dia layan customer? |
+| 10:30 | Fashion Threads | outfit serba putih dengan kasut yang dah berlumpur  satu benda kotor, satu outfit jatuh. setuju? |
 | 12:30 | Streetwear | raya 2027 dijangka jatuh awal. sekitar 9-10 Mac. maksudnya puasa mula awal Februari. (+5 reply) |
 | 17:00 | Fashion Threads | pengering panas tu musuh kain kapas  mengecut. jemur je kalau boleh |
 
