@@ -417,3 +417,35 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 
 **Hipotesis**: post 'sarung tee oversized' keluar 3 kali dalam 6 minit (15 Dis) mungkin buat Threads kurangkan edaran. Kalau 18–19 Dis masih bawah 30, anggap akaun disekat edaran sementara: kekal 3 post, jangan tambah, dan Hasnan perlu aktif reply kat post orang lain. Kalau pulih (100+), sambung roast/banding & tambah jadual Januari pada audit 20–21 Dis.
 **Perlu dari Hasnan** (masih tertunggak): padam 2 salinan lebih post 'sarung tee oversized' 15 Dis + semak Settings > Account > Account status.
+
+## 19 Dis 2026 (10:40, audit harian)
+
+**Angka utama** (stats.json, kemas kini 18 Dis 19:59 UTC = 03:59 pagi 19 Dis)
+- View 30 hari: **29,488** (turun dari 30,355), kini bawah 30K. Follower **25** (sama).
+- Sehari: 16 Dis 126 · 17 Dis **55** · 18 Dis **47**.
+- Ramalan: 20–26 Nov (~3,200 view) keluar tetingkap minggu depan. Kalau edaran kekal ~50 sehari, 30 hari jatuh ke ~26.6K sekitar 26 Dis.
+
+**18 Dis ikut view** (umur 14–24 jam): 17:00 tee lembut kat kedai 19 · 12:30 cotton vs cvc 11 · 10:30 tee putih susah pakai 5 · 20:00 'RM40 juta dalam 24 jam' (cubaan tangga #1, Hook 100K) 5. 0 like, 0 reply orang luar. **Tiada post meletup** (ambang 590).
+- Jadual: 18 Dis 12:30 keluar lewat (14:05, bukan skipped). Tiada skipped_late baru (terakhir 15 Dis). 19 Dis 08:30 & 10:30 keluar tepat masa.
+
+**Purata 12–18 Dis** = 295 (median 71, n=28).
+- Slot: 10:30 = 739 (tanpa 3,876 = 112) · 08:30 = 279 · 17:00 = 192 · 12:30 = 153 · 20:30 = 127.
+- Tag: Fashion Threads 333 (n=23) > Streetwear 79 (n=3) > Brand Lokal Malaysia 5 (n=1).
+- 15–18 Dis: semua slot purata 5–32. Hari ke-5 edaran jatuh serentak; masih masalah reach akaun, bukan format.
+
+**Tangga 1 juta**: rekod terbaik kekal **3,876** (14 Dis, 'kasut mahal dengan tee lusuh'). Tangga seterusnya: **4K**.
+- Post paling hampir = rekod itu sendiri: hook 2 baris roast, banding barang mahal vs baju lusuh, 'setuju?', slot 10:30, tag Fashion Threads, tiada isu semasa.
+- Cubaan #1 (18 Dis 20:00, isu baju raya RM40 juta) = 5 view. Belum 3 cubaan, jadi tiada pemboleh ubah ditukar ikut peraturan.
+- Isu panas 48–72 jam: web search (BERNAMA, The Star, Seth Lui, carian BM) tak jumpa isu baju/brand Malaysia yg panas dalam 48–72 jam. Jadi guna alternatif 'pendapat tak popular + nombor spesifik'.
+
+**Apa diubah** (5 post, lama dlm simpanan.json tanda 'audit 2026-12-19'): slot 10:30 dijadikan slot cubaan tangga setiap hari 20–31 Dis (slot terkuat sebelum jatuh + format rekod).
+- 20 Dis 10:30: cap dengan kemeja (Streetwear) → 'sanggup beratur 3 jam untuk sneakers limited.. tak sanggup 30 saat baca label' + reply.
+- 21 Dis 10:30: seluar track pergi mall (Streetwear) → 'RM3,000 telefon berbaloi, RM150 seluar fit membazir' + reply 'katakan'.
+- 22 Dis 10:30: sneakers putih + slack (Menswear) → 'tee RM29 vs RM129, basuhan ke-20 semua orang nampak' + reply 'katakan'.
+- 26 Dis 10:30: kemeja linen berkedut (Menswear) → 'jersi bola ratus ringgit tiap musim vs tee kosong RM50 fikir 3 hari'.
+- 31 Dis 10:30: '2027 nak buat apa dgn brand korang' (Usahawan Malaysia) → 'azam 2027 nak nampak kemas: 3 benda'.
+- 23, 24, 25, 27, 28, 29, 30 Dis 10:30 dah format roast/banding atau situasi 'ni aku' + Fashion Threads → dikira cubaan tangga, tak diubah.
+- Semakan: 167 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, post akan datang hanya 08:30/10:30/12:30/17:00, tiada 20:30. Jadual sampai 31 Dis (12 hari), belum perlu tambah Januari.
+
+**Hipotesis**: dengan edaran tersekat, cubaan tangga 20–22 Dis menguji sama ada nombor spesifik dalam hook (bukan isu semasa) boleh tembus semula. Kalau 20–22 Dis semua bawah 100, tukar SATU pemboleh ubah: masa cubaan dari 10:30 ke 08:30 (slot kedua terkuat, purata 279).
+**Perlu dari Hasnan** (masih tertunggak): padam 2 salinan lebih post 'sarung tee oversized' 15 Dis + semak Settings > Account > Account status. Aktif reply post orang lain 15–20 minit sehari untuk bantu edaran pulih.

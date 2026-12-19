@@ -1,6 +1,7 @@
 # Jadual Threads @tmxlab
 
 4 post sehari mulai 19 Dis (08:30, 10:30, 12:30, 17:00). Cerita Rabu & Ahad di 12:30. Panduan: `STRATEGI.md`.
+Cubaan tangga (Hook 100K / roast pendapat tak popular) setiap hari di slot 10:30, 20–31 Dis.
 
 
 ## Isnin, 23 Nov 2026
@@ -246,12 +247,7 @@
 | 10:30 | Fashion Threads | tee putih lagi susah nak pakai dari tee hitam.  nipis sikit dah nampak dalam. kotor sikit semua orang nampak. … |
 | 12:30 | Fashion Threads | cotton 100% ke cvc?  cotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut hari korang |
 | 17:00 | Fashion Threads | tee rasa lembut gila masa cuba kat kedai  belum tentu kain bagus. ada yang lembut sebab softener masa proses s… |
-
-## Jumaat, 18 Dis 2026 (tambahan)
-
-| Masa | Tag | Post |
-|---|---|---|
-| 20:00 | Brand Lokal Malaysia | RM40 juta dalam 24 jam. baju melayu RM159 seset. kira kasar, lebih 250 ribu set.  respect gila marketing dia. y… (+2 reply) |
+| 20:00 | Brand Lokal Malaysia | RM40 juta dalam 24 jam. baju melayu RM159 seset. kira kasar, lebih 250 ribu set.  respect gila marketing dia. … (+2 reply) |
 
 ## Sabtu, 19 Dis 2026
 
@@ -267,7 +263,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | balik jogging, terus campak baju dalam bakul  baju peluh yang terperap tu punca bau melekat. sidai dulu bagi k… |
-| 10:30 | Streetwear | cap dengan kemeja  boleh jadi, tapi kena betul. kebanyakan orang x jadi 😅 setuju? |
+| 10:30 | Fashion Threads | sanggup beratur 3 jam untuk sneakers limited.  tapi tak sanggup 30 saat baca label kain baju sendiri 😅  betul … (+1 reply) |
 | 12:30 | Fashion Threads | brand lokal semua nak logo besar.  satu brand Jepun buat terbalik. nama dia sendiri maksudnya 'tiada jenama'. … (+5 reply) |
 | 17:00 | Fashion Threads | 'drop shoulder' tu bukan saiz besar  itu cara potong. jahitan bahu sengaja jatuh bawah bahu sebenar. saiz M pu… |
 
@@ -276,7 +272,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | bawa kemeja dalam beg masa travel, sampai hotel kedut teruk  gulung, jangan lipat. kedut dia kurang sikit. kor… |
-| 10:30 | Streetwear | seluar track pergi mall  boleh je. tapi kena dengan tee yang kemas, bukan tee tidur semalam 😅 setuju? |
+| 10:30 | Fashion Threads | RM3,000 untuk telefon baru, semua kata berbaloi. RM150 untuk seluar yang betul-betul fit, semua kata membazir.… (+1 reply) |
 | 12:30 | Streetwear | tee basic tu macam nasi putih  tak menonjol, tapi semua benda kena dengan dia |
 | 17:00 | Fashion Threads | seluar terlalu panjang sampai berlipat kat kasut  rosakkan outfit yang dah elok |
 
@@ -285,7 +281,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | kena hujan separuh jalan nak ke ofis  baju kapas basah lambat kering kat badan. musim hujan ni, simpan satu te… |
-| 10:30 | Menswear | sneakers putih dengan seluar slack  jawapan paling selamat bila dress code 'smart casual' tapi x pasti maksud … |
+| 10:30 | Fashion Threads | tee RM29 dengan tee RM129.  hari pertama, orang tak nampak beza. basuhan ke-20, semua orang nampak.  setuju? a… (+1 reply) |
 | 12:30 | Fashion Threads | pernah beli baju online, sampai rumah saiz lari?  ukur baju yang paling muat kat rumah, banding dengan carta s… |
 | 17:00 | Fashion Threads | tee mengecut lepas basuh  biasanya sebab kain tak pre-shrunk. bukan salah mesin basuh korang |
 
@@ -321,7 +317,7 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | cuba baju dalam fitting room yang sempit  angkat tangan, duduk, pusing badan sekali. kalau ketat masa bergerak… |
-| 10:30 | Menswear | kemeja linen berkedut  bukan selekeh. itu memang perangai kain dia. yang selekeh tu kolar kuning |
+| 10:30 | Fashion Threads | jersi bola ratus-ratus ringgit, beli tiap musim tanpa fikir panjang.  tee kosong RM50, fikir 3 hari, last2 tak… |
 | 12:30 | Fashion Threads | beli lima baju murah masa sale sebab "alang2"  lagi membazir dari beli satu yang korang pakai tiap minggu. set… |
 | 17:00 | Fashion Threads | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
 
@@ -366,6 +362,6 @@
 | Masa | Tag | Post |
 |---|---|---|
 | 08:30 | Fashion Threads | malam tahun baru, keluar tengok bunga api, orang sesak  pakai seluar yang ada poket zip. telefon dengan dompet… |
-| 10:30 | Usahawan Malaysia | 2027 nak buat apa dengan brand korang?  satu ayat je |
+| 10:30 | Fashion Threads | azam 2027 nak nampak lebih kemas?  tak payah beli 20 baju baru. cukup 3 benda: seluar yang fit. satu kasut yan… |
 | 12:30 | Malaysia Threads | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
 | 17:00 | Fashion Threads | seluar baggy dengan tee fit  atau seluar slim dengan tee oversized? |
