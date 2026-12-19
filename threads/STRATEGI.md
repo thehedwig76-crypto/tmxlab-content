@@ -176,3 +176,9 @@ Setiap audit harian:
 - Waktu paling aktif (MYT): Isnin 2–5 ptg (13K), Selasa 5–8 mlm (12.9K), Rabu 8–11 mlm (12.7K).
 - Slot mulai 20 Dis: 08:30 dipindah ke slot puncak → Isnin 15:00, Selasa 18:30, Rabu 21:00, hari lain 15:00. Slot 10:30, 12:30, 17:00 kekal. (4 post sehari.)
 - Interaksi: setiap post tutup dgn soalan yg senang jawab (A atau B / undi / 'setuju?'), bukan soalan terbuka panjang.
+
+## Jadual Jan–Mac 2027 (ditulis 19 Dis atas permintaan Hasnan: "human touch, jangan pelik, yang tak best jangan post")
+- 3 post sehari (kualiti > kuantiti): 10:30 roast/banding · 12:30 salah faham/tips (Rabu & Ahad = thread perbincangan 2–3 bahagian) · petang/malam ikut waktu aktif: Isnin 15:00, Selasa 18:30, Rabu 21:00 (masa Ramadan 8 Feb–8 Mac: 22:30, elak terawih), hari lain 17:00.
+- Musim: 4 Jan sekolah buka · 6–7 Feb Tahun Baru Cina · 8 Feb awal Ramadan · 9 Mac jangkaan Hari Raya (sahkan bila diumum; laras post 8–10 Mac jika tarikh berubah) · 6–14 Mac cuti penggal.
+- Semua post: soalan senang dijawab di hujung, sudut keluarga/kerja, tulis untuk semua jantina, tiada fakta angka yang tak disemak, tiada cerita peribadi rekaan.
+- Audit harian boleh tukar post yang kalah 3 hari berturut dan masukkan isu semasa (Komen Industri) bila ada berita sebenar.

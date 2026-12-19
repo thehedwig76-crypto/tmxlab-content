@@ -454,3 +454,7 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - 30 hari: view +44%, interaksi turun. 72% penonton umur 25–44; wanita 43% > lelaki 37%. Waktu aktif: Isnin 2–5 ptg, Selasa 5–8 mlm, Rabu 8–11 mlm.
 - Diubah: semua post 08:30 (20–31 Dis) dipindah ke 15:00 (Isnin 15:00, Selasa 18:30, Rabu 21:00). 28 Dis 17:00 'semua lelaki patut ada' → 'semua orang' + undi; 28 Dis 12:30 soalan kosong → 'beli baju untuk suami/ayah, saiz salah' (sasar wanita 25–44).
 - Hipotesis: slot puncak + sudut keluarga/wanita naikkan reach & interaksi. Banding purata slot 15:00/18:30/21:00 vs 08:30 lama selepas 7 hari.
+
+## 19 Dis 2026 (23:30) — jadual Jan–Mac 2027 ditulis
+- 270 post (3 sehari, 1 Jan–31 Mac). 26 thread perbincangan Rabu & Ahad. Ikut data Insights (25–44, wanita 43%, waktu aktif) dan musim (sekolah, TBC, Ramadan, Raya).
+- Semakan: tiada baris pertama yang sama dengan post lama/simpanan; id unik; ≤500 aksara.
