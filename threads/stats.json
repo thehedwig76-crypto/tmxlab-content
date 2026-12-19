@@ -6,10 +6,21 @@
    "replies": 0,
    "reposts": 0,
    "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "naik LRT waktu puncak, berdiri rapat-rapat\n\nbaju warna apa paling selamat dari nampak peluh?",
-   "time": "2026-12-03T00:50:51+0000",
-   "views": 11
+   "tag": "Streetwear",
+   "text": "jaket denim kat malaysia\n\ncantik dalam gambar. 10 minit kat luar dah rasa macam sauna 🥵 setuju?",
+   "time": "2026-12-19T02:37:35+0000",
+   "views": 10
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Brand Lokal Malaysia",
+   "text": "RM40 juta dalam 24 jam. baju melayu RM159 seset.\nkira kasar, lebih 250 ribu set.\n\nrespect gila marketing dia.\nyang buat ",
+   "time": "2026-12-18T12:06:15+0000",
+   "views": 9
   },
   {
    "likes": 0,
@@ -43,17 +54,6 @@
    "text": "baju mahal tapi berkedut\n\nkalah dengan baju murah yang bergosok. setuju?",
    "time": "2026-12-16T04:37:20+0000",
    "views": 7
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 2,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Brand Lokal Malaysia",
-   "text": "RM40 juta dalam 24 jam. baju melayu RM159 seset.\nkira kasar, lebih 250 ribu set.\n\nrespect gila marketing dia.\nyang buat ",
-   "time": "2026-12-18T12:06:15+0000",
-   "views": 5
   },
   {
    "likes": 0,
@@ -115,7 +115,7 @@
    "tag": "Fashion Threads",
    "text": "kasut mahal dengan tee lusuh\n\nlagi teruk dari kasut biasa dengan tee yang kemas. setuju?",
    "time": "2026-12-14T02:59:07+0000",
-   "views": 3876
+   "views": 3878
   },
   {
    "likes": 1,
@@ -126,7 +126,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 863
+   "views": 866
   },
   {
    "likes": 4,
@@ -382,9 +382,8 @@
    "views": 218
   }
  ],
- "account_views_30d": 29488,
+ "account_views_30d": 27142,
  "account_views_daily": {
-  "2026-11-18": 2432,
   "2026-11-19": 3156,
   "2026-11-20": 504,
   "2026-11-21": 191,
@@ -414,7 +413,8 @@
   "2026-12-15": 141,
   "2026-12-16": 126,
   "2026-12-17": 55,
-  "2026-12-18": 47
+  "2026-12-18": 109,
+  "2026-12-19": 24
  },
  "followers": 25,
  "posts": {
@@ -427,7 +427,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "kain kapas boleh kecut sikit lepas basuh pertama\n\nkalau suka fit ngam, tanya dul",
-   "views": 120
+   "views": 122
   },
   "2026-11-23_2030": {
    "likes": 0,
@@ -1054,7 +1054,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 863
+   "views": 866
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1241,7 +1241,7 @@
    "shares": 0,
    "tag": "Menswear",
    "text": "seluar slack hitam dengan tee putih tebal\n\noutfit paling underrated untuk lelaki",
-   "views": 78
+   "views": 79
   },
   "2026-12-10_1230": {
    "likes": 0,
@@ -1461,7 +1461,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "kasut mahal dengan tee lusuh\n\nlagi teruk dari kasut biasa dengan tee yang kemas.",
-   "views": 3876
+   "views": 3878
   },
   "2026-12-14_1230": {
    "likes": 0,
@@ -1472,7 +1472,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "kenapa harga baju lokal berbeza2\n\nkain, jahitan, kuantiti order, siapa yang buat",
-   "views": 112
+   "views": 113
   },
   "2026-12-14_1700": {
    "likes": 1,
@@ -1505,7 +1505,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "logo Stüssy tu bukan hasil agensi branding.\n\nitu tandatangan yang diconteng atas",
-   "views": 35
+   "views": 36
   },
   "2026-12-16_0830": {
    "likes": 0,
@@ -1615,7 +1615,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "cotton 100% ke cvc?\n\ncotton lagi serap peluh. cvc lagi tahan kedut. pilih ikut h",
-   "views": 11
+   "views": 12
   },
   "2026-12-18_1700": {
    "likes": 0,
@@ -1637,8 +1637,52 @@
    "shares": 0,
    "tag": "Brand Lokal Malaysia",
    "text": "RM40 juta dalam 24 jam. baju melayu RM159 seset.\nkira kasar, lebih 250 ribu set.",
-   "views": 5
+   "views": 9
+  },
+  "2026-12-19_0830": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "basuh jersi futsal campur dengan tuala\n\nbulu tuala melekat satu baju. asingkan k",
+   "views": 23
+  },
+  "2026-12-19_1030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Streetwear",
+   "text": "jaket denim kat malaysia\n\ncantik dalam gambar. 10 minit kat luar dah rasa macam ",
+   "views": 10
+  },
+  "2026-12-19_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Behind The Scenes",
+   "text": "satu salah faham pasal kilang baju\n\norang ingat mesin buat semua. sebenarnya tan",
+   "views": 18
+  },
+  "2026-12-19_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "baju hitam semua\n\nbukan malas. itu strategi",
+   "views": 18
   }
  },
- "updated": "2026-12-18T19:59:56.540680+00:00"
+ "updated": "2026-12-19T19:16:12.672601+00:00"
 }
