@@ -182,3 +182,8 @@ Setiap audit harian:
 - Musim: 4 Jan sekolah buka · 6–7 Feb Tahun Baru Cina · 8 Feb awal Ramadan · 9 Mac jangkaan Hari Raya (sahkan bila diumum; laras post 8–10 Mac jika tarikh berubah) · 6–14 Mac cuti penggal.
 - Semua post: soalan senang dijawab di hujung, sudut keluarga/kerja, tulis untuk semua jantina, tiada fakta angka yang tak disemak, tiada cerita peribadi rekaan.
 - Audit harian boleh tukar post yang kalah 3 hari berturut dan masukkan isu semasa (Komen Industri) bila ada berita sebenar.
+- KEMAS KINI 19 Dis 22:50 (arahan Hasnan): jangan topik membosankan (basuh/jemur/keluarga). FOKUS: dunia brand, fashion, custom made, pembuatan pakaian.
+  · 10:30 = roast dunia brand ('brand baru launch 20 design sekali.. setuju?') + roast fashion yg kuat.
+  · 12:30 = ilmu kilang & custom made (silkscreen vs DTF, sulam ikut jumlah jahitan, sublimation, MOQ, size set, grading, tech pack, lab dip, lot kain, QC, lead time, baju korporat/jersi/event, tempahan raya).
+  · petang = dunia brand & fashion (identiti brand, drop, produk teras, harga, unboxing, custom made untuk event, fashion lokal).
+  · Rabu & Ahad 12:30 = thread perbincangan brand/fashion.

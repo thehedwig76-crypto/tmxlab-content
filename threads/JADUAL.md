@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
+Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari, fokus dunia brand, fashion, custom made & pembuatan pakaian. Panduan: `STRATEGI.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -369,40 +369,40 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | azam tahun baru nak nampak kemas  tapi almari masih penuh baju yang dah 3 tahun tak sentuh 😅 mula dengan kosongkan dulu.… |
-| 12:30 | 100% kapas tak semestinya bagus  kapas serat pendek boleh berbulu dan cepat kecut. jenis kapas tu yang penting. korang b… |
-| 17:00 | malam tahun baru dah lepas, baju semalam bau asap  sidai dulu kat tempat berangin sebelum masuk bakul. bau lagi senang h… |
+| 10:30 | brand baru launch 20 design sekali  bukan berani. itu belum tahu design mana yang orang nak 😅 setuju? |
+| 12:30 | silkscreen vs DTF, mana lagi bagus?  silkscreen jimat untuk kuantiti banyak, warna sikit. DTF sesuai kuantiti kecil, war… |
+| 17:00 | brand yang kuat boleh terangkan diri dia dalam satu ayat  kalau perlu satu perenggan, orang dah skrol. brand korang, sat… |
 
 ## Sabtu, 2 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | kasut kerja dah 5 tahun tak tukar, baju kerja baru tiap bulan  orang selalu perasan kaki dulu sebelum baju 😅 setuju? |
-| 12:30 | baju tebal tak semestinya tahan lama  jahitan, kolar dan cara kain dipotong pun main peranan. setuju? |
+| 10:30 | logo siap, nama siap, akaun IG siap  kain belum pegang lagi 😂 brand korang mula dengan apa dulu? |
+| 12:30 | kenapa cetak silkscreen ada kos 'setup'?  setiap warna perlukan satu screen. 4 warna, 4 screen. sebab tu kuantiti sikit … |
 | 17:00 | 'gsm' tu berat kain dalam gram untuk setiap meter persegi  makin tinggi, kain makin padat. tapi tebal tak semestinya pan… |
 
 ## Ahad, 3 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai tee putih pergi makan laksa  itu bukan berani. itu menempah 😂 pernah kena? |
+| 10:30 | buat 500 helai untuk launch pertama sebab 'harga seunit murah'  murah seunit, tapi 400 helai duduk dalam stor setahun 😅 … |
 | 12:30 | kenapa baju yang paling kita sayang selalunya bukan yang paling mahal? (+3 reply) |
-| 17:00 | tee baru, basuh dulu sebelum pakai  buang sisa kanji dan pewarna. kalau nak kecut, biar kecut sebelum pakai keluar. kora… |
+| 17:00 | orang tak beli baju. orang beli rasa bila pakai baju tu  yakin, selesa, nampak kemas. tu yang brand jual sebenarnya. set… |
 
 ## Isnin, 4 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beg sekolah anak RM200, baju sendiri dah 3 tahun tak beli baru  mak ayah memang macam ni kan.. anak dulu, kita kemudian … |
-| 12:30 | baju mahal tak semestinya kain mahal  kadang yang mahal tu nama, kedai dan iklan. tengok kain dan jahitan sendiri. setuj… |
-| 15:00 | baju sekolah anak cepat kuning kat kolar  sental kolar dengan sabun buku sebelum masuk mesin. peluh kat kolar tu yang bu… |
+| 10:30 | copy design brand luar, tukar logo sikit  itu bukan brand. itu pantulan cermin brand orang lain. setuju? |
+| 12:30 | sulam dikira ikut jumlah jahitan, bukan saiz logo semata  logo kecil tapi padat boleh lagi mahal dari logo besar yang ri… |
+| 15:00 | customer pertama brand biasanya kawan dan keluarga  customer ke-100 baru ujian sebenar. dia tak kenal korang. setuju? |
 
 ## Selasa, 5 Jan 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | seluar slack dengan selipar jepun pergi ofis  bukan casual friday. itu lupa hari apa 😂 setuju? |
-| 12:30 | 'one size fits all' bukan untuk semua  selalunya untuk satu saiz badan purata je. pernah beli dan tak muat? |
+| 12:30 | sublimation hanya jadi atas kain polyester warna cerah  dakwat dia meresap masuk serat poly. kapas tak boleh. sebab tu j… |
 | 18:30 | 'combed cotton' maksudnya kapas yang dah disikat  serat pendek dibuang, tinggal serat panjang. kain lagi lembut, kurang … |
 
 ## Rabu, 6 Jan 2027
@@ -411,31 +411,31 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 |---|---|
 | 10:30 | kemeja putih dengan singlet berwarna kat dalam  semua orang nampak. semua orang diam je 😅 pernah jumpa? |
 | 12:30 | brand lokal patut jual murah untuk menang, atau jual kualiti dengan harga yang berpadanan? (+3 reply) |
-| 21:00 | baju gelap, terbalikkan sebelum basuh  geseran dalam mesin kena bahagian dalam, bukan luar. warna lagi tahan. korang bua… |
+| 21:00 | kenapa brand streetwear suka buat 'drop'?  stok sikit, masa terhad. orang rasa kena cepat. stok pun tak tersangkut. kora… |
 
 ## Khamis, 7 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju dah gosok licin, tapi kolar dah kembang  seterika tak boleh selamatkan kolar yang dah letih. setuju? |
-| 12:30 | kain berkilat tak semestinya mewah  ada kain sintetik yang berkilat, tapi panas dan cepat berpeluh. korang suka kain ber… |
+| 10:30 | tulis 'premium cotton' kat caption, tapi tak tahu gsm berapa  customer sekarang tanya. owner kena tahu. setuju? |
+| 12:30 | MOQ tu kuantiti minimum tempahan  kilang ada MOQ sebab setup mesin, potong kain dan beli kain ada kos tetap. korang pern… |
 | 17:00 | kolar rib tu kain berjalur yang anjal kat leher tee  kalau rib nipis, kolar cepat kembang. tengok kolar dulu sebelum bel… |
 
 ## Jumaat, 8 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju sebab diskaun 70%, sampai rumah tak pernah pakai  itu bukan jimat 70%. itu rugi 30% 😅 setuju? |
-| 12:30 | cuci kering bukan untuk semua baju  tengok label. kebanyakan tee dan kemeja kapas boleh basuh biasa je. korang selalu ha… |
-| 17:00 | kenapa tee putih cepat jadi kekuningan kat ketiak?  selalunya peluh campur deodoran. basuh cepat, jangan biar berhari da… |
+| 10:30 | harga baju RM89, tapi gambar produk ambil guna lampu bilik  harga premium, gambar bajet 😅 setuju? |
+| 12:30 | kain tee biasanya dibeli ikut kilogram, bukan meter  sebab tu gsm penting. kain tebal, kurang helai sekilo. baru tahu? |
+| 17:00 | brand besar pun mula dengan satu produk  tee, topi, atau satu jaket. yang laku tu dibesarkan. produk pertama brand koran… |
 
 ## Sabtu, 9 Jan 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | jaket tebal tengah hari kat malaysia  bukan gaya. itu sauna bergerak 😂 setuju? |
-| 12:30 | saiz M brand A bukan saiz M brand B  setiap brand ada carta saiz sendiri. tengok ukuran, bukan huruf. pernah kena? |
-| 17:00 | jemur baju terus bawah matahari terik  kering cepat, tapi warna cepat pudar. jemur tempat teduh berangin kalau boleh. ko… |
+| 12:30 | sampel bukan formaliti  sampel tu tempat semua salah faham dibetulkan sebelum ratus helai dipotong. korang pernah skip s… |
+| 17:00 | hitam, putih, kelabu, navy  empat warna paling selamat untuk koleksi pertama. senang padan, senang jual. setuju? |
 
 ## Ahad, 10 Jan 2027
 
@@ -450,47 +450,47 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | outfit semua hitam, tapi hitam dia 3 warna lain  hitam pudar, hitam baru, hitam kebiruan. orang perasan. setuju? |
-| 12:30 | slim fit bukan untuk semua badan  regular fit yang betul saiz lagi kemas dari slim fit yang tegang. korang pilih fit apa… |
+| 12:30 | sampel lulus satu saiz je tak cukup  minta 'size set': satu helai setiap saiz. saiz lain pun kena betul. pernah dengar s… |
 | 15:00 | baju berbebola kecil kat bawah lengan  itu 'pilling'. serat pendek bergesel sampai bergulung. korang buang ke biar je? |
 
 ## Selasa, 12 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju logo besar, tapi jahitan bahu dah terbuka  logo tak boleh tutup jahitan yang lari. setuju? |
-| 12:30 | hitam tak semestinya buat nampak kurus  yang buat nampak kemas ialah saiz yang betul. setuju? |
-| 18:30 | simpan baju lipat ke gantung?  tee dan baju rajut, lipat. gantung lama boleh buat bahu meregang. kemeja, gantung. korang… |
+| 10:30 | pre-order lambat 3 minggu, owner senyap tak update  customer tak marah sebab lambat. dia marah sebab senyap. setuju? |
+| 12:30 | 'grading' tu cara pola dibesarkan dari satu saiz ke saiz lain  kalau grading tak sekata, saiz XL boleh jadi pelik walaup… |
+| 18:30 | harga bukan je nombor. harga tu cerita  terlalu murah, orang ragu kualiti. mahal tanpa cerita, orang tak faham. setuju? |
 
 ## Rabu, 13 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | lipat lengan kemeja tak sama tinggi  satu kat siku, satu kat pergelangan. nampak macam tergesa-gesa 😅 korang lipat sampa… |
+| 10:30 | carta saiz ambil dari brand lain, kilang jahit ikut carta sendiri  lepas tu komplen 'saiz lari' 😅 pernah? |
 | 12:30 | kenapa kita suka beli baju baru setiap awal tahun? (+3 reply) |
-| 21:00 | kenapa seluar slack cepat berkilat kat punggung dan lutut?  geseran dan seterika panas terus atas kain. alas kain nipis … |
+| 21:00 | gambar flat lay vs gambar orang pakai  flat lay tunjuk design. orang pakai tunjuk jatuh dan saiz. dua2 perlu. korang lag… |
 
 ## Khamis, 14 Jan 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | seluar jeans ketat pergi makan kenduri  bukan fesyen. itu ujian kesabaran 😂 setuju? |
-| 12:30 | baju putih bukan susah sangat nak jaga  basuh asing, jangan biar kotor lama, jemur teduh. tu je. korang ada berapa baju … |
-| 17:00 | tee 'pre-shrunk' maksudnya kain dah dikecutkan masa proses  lepas basuh, kecut dia sikit je. pernah beli yang kecut teru… |
+| 12:30 | tech pack tu dokumen 'resepi' baju  ukuran, kain, warna, jahitan, label. kilang mana pun boleh faham. brand korang ada t… |
+| 17:00 | customer yang komplen tu sebenarnya masih peduli  yang senyap, terus tak beli lagi. setuju? |
 
 ## Jumaat, 15 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju anak saiz besar sebab 'boleh pakai lama'  tahun pertama labuh, tahun kedua dah lusuh 😅 mak ayah, betul tak? |
-| 12:30 | kolar kemeja lembik tak semestinya kemeja murah  ada kemeja yang sengaja tak letak lapisan keras dalam kolar, untuk gaya… |
-| 17:00 | kemeja berkedut lepas basuh  sidai terus masa basah, tarik sikit kolar dan tepi. kerja gosok jadi separuh. korang gosok … |
+| 10:30 | nak buat brand streetwear, tapi semua design cuma tulisan font sama  font bukan identiti. cerita tu identiti. setuju? |
+| 12:30 | kenapa warna kain lain sikit dari kod pantone?  kain diwarna ikut kelompok. setiap kelompok boleh beza sikit. sebab tu a… |
+| 17:00 | brand lokal boleh menang dengan satu benda: dekat dengan customer  balas DM sendiri, tahu nama customer tetap. brand lua… |
 
 ## Sabtu, 16 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | polo dengan kolar terlipat sebelah  cermin sesaat je sebelum keluar rumah. sesaat. setuju? |
-| 12:30 | minimalis bukan bermaksud membosankan  maksud dia sedikit baju, tapi semua boleh dipadankan. setuju? |
+| 10:30 | diskaun 50% minggu kedua lepas launch  customer yang beli harga penuh minggu pertama rasa tertipu 😅 setuju? |
+| 12:30 | kain 'lot' berbeza boleh beza warna  beli kain cukup untuk satu batch sekali gus. tambah kemudian, warna boleh lari. per… |
 | 17:00 | jahitan dua garis kat hujung lengan dan bawah tee  itu 'twin needle'. lagi kuat dari satu garis, tak senang terbuka. per… |
 
 ## Ahad, 17 Jan 2027
@@ -499,85 +499,85 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 |---|---|
 | 10:30 | baju kurung baru dengan kasut sukan buruk  baju dah siap ke majlis, kaki pulak nak pergi gym 😅 setuju? |
 | 12:30 | baju sekolah dulu dengan baju sekolah sekarang (+3 reply) |
-| 17:00 | jeans tak perlu basuh setiap kali pakai  sidai lepas pakai, basuh bila dah kotor atau bau. warna lagi tahan. korang basu… |
+| 17:00 | fashion bergerak cepat. brand yang bertahan bergerak tetap  ikut trend sikit, tapi identiti jangan berubah. setuju? |
 
 ## Isnin, 18 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | tee murah tahan 5 tahun, tee mahal kecut lepas sebulan  harga bukan jaminan. kain yang jamin. pernah kena? |
-| 12:30 | jeans mahal pun tetap luntur sikit  indigo memang keluar sikit2. itu sifat dia. korang suka jeans pudar ke gelap? |
-| 15:00 | tee hitam pudar jadi kelabu  selalunya sebab sabun kuat, air panas dan jemur bawah matahari terik. basuh terbalik, air s… |
+| 10:30 | collab dengan influencer, tapi stok tak cukup  viral sehari, komen 'sold out' seminggu 😂 pernah jumpa? |
+| 12:30 | kenapa ada kain lebih lepas potong?  pola disusun atas kain macam puzzle. ruang antara pola tu tak boleh guna semua. bar… |
+| 15:00 | kenapa baju kosong tanpa logo boleh mahal?  sebab yang dijual kain, potongan dan jahitan. bukan cetakan. korang sanggup … |
 
 ## Selasa, 19 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | simpan baju 'untuk majlis nanti' sampai dah tak muat  majlis ada. baju dah tak ada 😂 pernah? |
-| 12:30 | tee oversized bukan tee saiz besar  oversized dipotong khas: bahu jatuh, badan lebar, panjang terkawal. saiz XL biasa la… |
-| 18:30 | kenapa kemeja linen cepat berkedut?  serat linen keras, tak kembali ke bentuk asal macam kapas. kedut tu sebahagian dari… |
+| 10:30 | tukar kilang setiap batch sebab nak harga paling murah  setiap batch rasa lain. customer perasan. setuju? |
+| 12:30 | QC bukan tengok sekali lalu  semak ukuran, jahitan, cetakan, kotoran, benang terjuntai. satu2. brand korang QC sendiri? |
+| 18:30 | brand yang baik ada 'produk teras'  produk yang sentiasa ada, sentiasa sama, orang boleh beli ulang tanpa fikir. brand k… |
 
 ## Rabu, 20 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai kemeja sama 3 hari, tukar seluar je  korang ingat orang tak perasan. orang perasan 😅 setuju? |
+| 10:30 | brand kata 'limited edition', restock 4 kali  limited tu janji. jangan main2 😅 setuju? |
 | 12:30 | logo besar atau tiada logo langsung? (+3 reply) |
-| 21:00 | ukur baju yang paling muat kat rumah, bukan ukur badan  lepas tu banding dengan carta saiz bila beli online. kurang sala… |
+| 21:00 | nama brand yang pendek senang diingat  senang sebut, senang cari, senang cadangkan. brand lokal mana nama dia paling mel… |
 
 ## Khamis, 21 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | gosok baju jam 7:55 pagi, masuk kerja jam 8  itu bukan rajin. itu bertarung dengan masa 😂 siapa macam ni? |
-| 12:30 | baju kerja tak semestinya kemeja  polo atau tee yang kemas pun boleh nampak profesional, ikut ofis. ofis korang macam ma… |
+| 10:30 | bayar deposit penuh sebelum tengok sampel  itu bukan percaya. itu berjudi. setuju? |
+| 12:30 | label kain kat leher tu ada jenis  label tenun (woven) tahan lama, label cetak lebih lembut kat kulit. korang suka yang … |
 | 17:00 | kain 'single jersey' tu kain tee yang paling biasa  satu muka licin, satu muka berbulu halus. ringan, sesuai cuaca panas… |
 
 ## Jumaat, 22 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | tee hitam yang dah jadi kelabu pergi kerja  rumah boleh. ofis jangan 😅 setuju? |
-| 12:30 | baju wangi lepas basuh tak semestinya bersih  wangi pelembut boleh tutup bau peluh yang tak tertanggal. setuju? |
-| 17:00 | baju bau hapak lepas hujan  baju lambat kering, bau pun datang. sidai jarak2, bagi angin lalu. jangan bertindih. musim h… |
+| 10:30 | mockup cantik dalam phone, bila cetak warna lain  skrin guna cahaya, kain guna dakwat. dua dunia lain. pernah kena? |
+| 12:30 | logo untuk cetak atau sulam, hantar fail vector  AI, PDF atau SVG. jpeg kecil akan pecah bila dibesarkan. pernah kena? |
+| 17:00 | trend sebenar selalunya nampak kat jalan dulu, bukan kat pentas  pasar malam, kafe, stesen LRT. tu runway sebenar. setuj… |
 
 ## Sabtu, 23 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju tidur yang jadi baju pergi kedai runcit  lepas tu terjumpa bekas cikgu sekolah 😂 pernah? |
-| 12:30 | label 'made in' bukan penentu kualiti  kualiti ikut standard dan kawalan kilang, bukan negara semata. setuju? |
-| 17:00 | jahit balik butang kemeja yang longgar sebelum tercabut  satu butang hilang, kemeja terus tak boleh pakai pergi kerja. k… |
+| 10:30 | brand baru terus sewa kedai fizikal  sewa datang setiap bulan. jualan belum tentu. setuju? |
+| 12:30 | baju korporat: cetak atau sulam logo?  sulam nampak eksklusif dan tahan lama. cetak sesuai untuk logo banyak warna atau … |
+| 17:00 | brand bukan logo  brand ialah apa yang orang cakap pasal korang bila korang tak ada. setuju? |
 
 ## Ahad, 24 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli 3 helai warna sama sebab 'senang'  betul senang. tapi orang ingat korang tak tukar baju seminggu 😅 setuju? |
+| 10:30 | logo besar penuh dada untuk brand 'minimalis'  minimalis tu nama je 😂 setuju? |
 | 12:30 | kenapa ramai brand pakaian lokal susah nak bertahan lama? (+3 reply) |
-| 17:00 | kenapa tee lembut kat kedai, keras lepas basuh?  setengah kain diberi pelembut masa proses. lepas basuh, hilang. kain se… |
+| 17:00 | streetwear asalnya dari budaya jalanan: skate, muzik, seni  bila brand tak ada budaya, dia cuma baju bergrafik. setuju? |
 
 ## Isnin, 25 Jan 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | kemeja slim fit, butang kat perut dah tegang  bukan salah kemeja. masa untuk naik satu saiz 😅 setuju? |
-| 12:30 | baju berkedut tak selalu salah seterika  setengah kain memang mudah berkedut, macam linen. korang kisah kedut tak? |
-| 15:00 | baju berbau walaupun baru basuh  selalunya mesin basuh yang perlu dibersihkan. getah pintu dan laci sabun tu tempat bau … |
+| 12:30 | kenapa tempahan custom ambil masa minggu, bukan hari?  beli kain, potong, cetak/sulam, jahit, QC, lipat. setiap langkah … |
+| 15:00 | kenapa brand pakaian lokal ramai yang start dengan tee?  modal kecil, saiz senang, semua orang pakai. tapi sebab tu juga… |
 
 ## Selasa, 26 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | seluar terlalu panjang sampai terpijak hujung  hantar tukang jahit potong, seluar terus nampak mahal. setuju? |
-| 12:30 | harga baju sekolah bukan ukuran tahan lama  periksa jahitan ketiak dan butang sebelum beli banyak. mak ayah setuju? |
-| 18:30 | baju anak kena krayon  jangan terus masuk mesin. gosok kesan tu dengan sabun pencuci pinggan dulu, baru basuh. mak ayah … |
+| 10:30 | launch baju baru tanpa satu pun gambar orang pakai  orang nak tengok jatuh dia kat badan, bukan kat penyangkut. setuju? |
+| 12:30 | saiz breakdown tu senarai berapa helai untuk setiap saiz  bagi awal. kain dipotong ikut senarai tu. pernah kelam kabut k… |
+| 18:30 | restock yang konsisten bina kepercayaan  customer tahu bila dia boleh dapat semula. korang suka brand yang selalu restoc… |
 
 ## Rabu, 27 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | tee dengan tulisan yang korang tak faham maksud  hati-hati. ada yang lebih baik tak tahu 😂 pernah? |
+| 10:30 | tempah baju korporat, logo hantar dalam jpeg kecil  sulam dan cetak perlukan logo yang jelas. vector lagi elok. pernah k… |
 | 12:30 | baju yang tahan lama vs baju ikut trend (+3 reply) |
 | 21:00 | kain 'pique' tu kain polo yang ada tekstur kecil macam sarang lebah  lebih tebal dan bernafas dari kain tee biasa. koran… |
 
@@ -586,71 +586,71 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | pakai cap pergi kenduri kahwin  bukan streetwear. itu tak baca suasana 😅 setuju? |
-| 12:30 | seluar ada gelung tali pinggang, tapi kosong  ruang kosong tu orang nampak. satu tali pinggang ringkas dah cukup. korang… |
-| 17:00 | baju tak muat lagi tapi masih elok  derma, bagi adik-beradik, atau jual semula. jangan biar jadi penghuni tetap almari. … |
+| 12:30 | cetak warna atas baju hitam perlukan 'underbase'  lapisan putih dulu, baru warna atas. kalau tak, warna nampak malap. ba… |
+| 17:00 | unboxing pertama tu macam salam pertama  balutan kemas, baju terlipat elok, satu nota ringkas. orang ingat. korang suka … |
 
 ## Jumaat, 29 Jan 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | beli baju online ikut gambar model  model tinggi 180cm. kita tak 😂 pernah kena? |
-| 12:30 | 'tak kecut' kat label bukan janji 100%  air panas dan dryer masih boleh buat kecut. pernah kena? |
-| 17:00 | lipat seluar slack ikut garis tengah  bila gantung atau lipat ikut garis, seluar nampak kemas lebih lama. korang simpan … |
+| 12:30 | dakwat plastisol vs water-based  plastisol lebih terang dan tebal sikit. water-based lebih lembut, rasa macam sebahagian… |
+| 17:00 | brand yang jujur pasal kekurangan produk lagi dipercayai  'kain ni berkedut sikit, sebab linen.' ayat macam tu kurangkan… |
 
 ## Sabtu, 30 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | jeans tak pernah basuh 'sebab raw denim'  ada had juga. kawan sebelah dah mula bau 😅 setuju? |
-| 12:30 | lusuh tak semestinya buruk  ada baju yang lusuh cantik, ada yang lusuh tak terurus. bezanya jahitan masih kemas atau tak… |
+| 10:30 | tempah jersi team 2 minggu sebelum perlawanan  itu bukan tempah. itu doa 😂 setuju? |
+| 12:30 | kenapa cetakan merekah lepas basuh?  selalunya sebab dakwat tak dikeringkan dengan haba yang cukup, atau terlalu tebal. … |
 | 17:00 | kenapa sesetengah tee jadi senget lepas basuh?  jahitan tepi berpusing ke depan. selalunya sebab kain tak dipotong ikut … |
 
 ## Ahad, 31 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju kerja dah kemas, tapi tali kad pekerja dah hitam  benda kecik yang tergantung kat dada tu, semua orang nampak 😅 set… |
+| 10:30 | nak baju event 300 helai, saiz breakdown bagi last minute  kilang tak boleh potong kain tanpa tahu saiz 😅 setuju? |
 | 12:30 | apa yang buat korang berani beli dari brand yang tak pernah dengar? (+3 reply) |
-| 17:00 | gaji dah masuk 😂  sebelum beli baju baru, tanya satu soalan: baju ni boleh pakai dengan 3 seluar yang aku dah ada? koran… |
+| 17:00 | koleksi kapsul: sikit baju, semua boleh dipadankan  brand kecil sesuai buat kapsul. stok kecil, cerita jelas. pernah den… |
 
 ## Isnin, 1 Feb 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | tee putih, seluar putih, kasut putih  satu titik kopi je, habis satu hari 😂 berani? |
-| 12:30 | beli baju sebab trend bukan salah  tapi pastikan ada dua tiga cara korang boleh pakai lepas trend habis. setuju? |
-| 15:00 | kain baju sukan kebanyakannya polyester  cepat kering, tapi senang simpan bau. basuh cepat lepas pakai. korang pakai baj… |
+| 12:30 | jahitan 'overlock' kat tepi kain dalam baju  tu yang elak tepi kain berjurai. tengok dalam baju, kemas atau tak. korang … |
+| 15:00 | custom made bukan untuk syarikat besar je  family day, kelab, team futsal, reunion. semua boleh ada baju sendiri. korang… |
 
 ## Selasa, 2 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli seluar baru tanpa duduk dalam fitting room  berdiri muat. duduk lain cerita 😅 pernah? |
-| 12:30 | kemeja batik bukan untuk majlis je  batik corak kecil boleh pakai pergi kerja, nampak kemas tanpa tali leher. korang pak… |
-| 18:30 | kalau baju dah simple, satu aksesori pun cukup  jam, tali pinggang, atau beg. satu je yang menonjol. korang pakai akseso… |
+| 10:30 | brand jual tee RM39, tapi kos sebenar belum kira  laku banyak, untung tak ada. penat je 😅 setuju? |
+| 12:30 | jalur kain kecil kat belakang leher tee  itu 'neck tape'. kuatkan jahitan bahu dan nampak kemas. pernah perasan? |
+| 18:30 | baju reunion sekolah  yang orang ingat bukan design. tapi nama batch dan tahun kat belakang 😂 batch korang pernah buat? |
 
 ## Rabu, 3 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju elok tapi tergantung kat penyangkut dawai  bahu dah jadi bucu. penyangkut pun ada peranan. setuju? |
+| 10:30 | semua brand buat oversized  yang menang, yang potongan dia paling kena kat badan orang kita. setuju? |
 | 12:30 | baju raya: tempah tukang jahit atau beli siap? (+3 reply) |
-| 21:00 | basuh baju putih asing  satu stokin merah dalam mesin, satu bakul jadi pink 😅 pernah kena? |
+| 21:00 | uniform kerja yang selesa buat staf rasa dihargai  kain yang panas dan ketat, staf pakai sebab terpaksa. ofis korang ada… |
 
 ## Khamis, 4 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai sweater dalam ofis sejuk, lupa buka masa keluar makan  5 minit kat luar, terus berpeluh 😂 siapa macam ni? |
-| 12:30 | kasut putih bukan susah dijaga  lap terus bila kotor sikit. jangan tunggu seminggu. korang ada kasut putih? |
-| 17:00 | simpan baju dalam plastik dobi  plastik tu perangkap lembap. tukar ke beg kain supaya kain boleh bernafas. korang simpan… |
+| 10:30 | caption 'ready stock', rupanya belum jahit  sekali kantoi, susah nak percaya lagi. setuju? |
+| 12:30 | tee ada jahitan tepi vs tee tanpa jahitan tepi  tanpa jahitan tepi (tubular), kain bulat terus. ada jahitan tepi, dipoto… |
+| 17:00 | brand fashion malaysia ada satu kelebihan: faham cuaca sendiri  panas dan lembap. kain dan potongan boleh dibuat untuk t… |
 
 ## Jumaat, 5 Feb 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | beli baju merah last minute untuk tahun baru cina, pakai sekali je  pilih warna yang boleh pakai lagi lepas tu. jimat. s… |
-| 12:30 | baju anak tak perlu beli banyak sekali gus  budak membesar cepat. beli secukupnya, ikut musim. mak ayah setuju? |
+| 12:30 | 'enzyme wash' tu proses lembutkan kain  kain rasa lagi lembut, kurang berbulu. sebab tu ada tee rasa 'lama' walaupun bar… |
 | 17:00 | cuti panjang hujung minggu ni, balik kampung naik kereta  pakai baju kapas longgar, seluar yang ada stretch. 5 jam duduk… |
 
 ## Sabtu, 6 Feb 2027
@@ -658,7 +658,7 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | gong xi fa cai untuk yang menyambut 🧧  jalan rumah terbuka, pakai yang selesa. makan banyak hari ni 😂 |
-| 12:30 | yang buat nampak tinggi bukan seluar slim  panjang seluar yang betul tu yang buat nampak tinggi. setuju? |
+| 12:30 | pre-shrunk tu proses kecutkan kain sebelum dipotong  kalau dilangkau, baju boleh kecut lepas customer basuh. brand koran… |
 | 17:00 | makan besar dengan keluarga hari ni  pilih baju yang tak ketat kat perut. selesa tu raja hari ni 😂 hari ni korang buat a… |
 
 ## Ahad, 7 Feb 2027
@@ -674,22 +674,22 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | salam ramadan semua 🌙  baju terawih, pilih yang lembut dan tak panas. selesa tu lagi penting dari cantik. korang terawih… |
-| 12:30 | baju terawih tak semestinya putih  warna lembut lain pun sopan dan kemas. korang pakai warna apa? |
+| 12:30 | nak tempah baju raya bulk, bila patut mula?  sebelum puasa dah patut kunci design dan kain. bulan puasa semua kilang pen… |
 | 15:00 | hari pertama puasa  kalau ofis panas, pakai kain kapas nipis. kurang berpeluh, kurang rasa dahaga. hari pertama ok? |
 
 ## Selasa, 9 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | jubah putih pergi terawih, balik terus makan moreh  bukan salah. tapi kuah kari tu tak kenal kawan 😂 setuju? |
-| 12:30 | baju raya mahal bukan jaminan cantik dalam gambar  saiz yang betul dan kain tak berkedut lagi penting. setuju? |
-| 18:30 | baju terawih dan telekung yang dipakai setiap malam  sidai lepas terawih, basuh dua tiga hari sekali. bau peluh tak semp… |
+| 10:30 | brand baru buat 6 warna untuk satu design  stok pecah enam. yang laku dua warna je selalunya 😅 setuju? |
+| 12:30 | baju melayu cekak musang perlukan pola yang teliti  kolar tegak tu kena simetri. senget sikit, terus nampak. pernah pera… |
+| 18:30 | kenapa brand luar selalu nampak 'mahal'?  konsisten. gambar, kain, kedai, ayat. semua satu bahasa. setuju? |
 
 ## Rabu, 10 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai kemeja ketat pergi buka puasa buffet  bukan kemas. itu tak rancang masa depan 😂 setuju? |
+| 10:30 | sampel jahit kat satu tempat, bulk jahit kat tempat lain  lepas tu hairan kenapa tak sama 😅 setuju? |
 | 12:30 | kenapa harga dan masa tempahan baju raya naik bila dekat raya? (+3 reply) |
 | 22:30 | kain baju melayu: kapas, satin atau cotton linen?  kapas selesa, satin berkilat tapi panas, cotton linen di tengah2. kor… |
 
@@ -697,49 +697,49 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju raya bulan puasa, kedai sesak, cuba pun tak sempat  lepas raya baru tahu saiz salah 😅 pernah? |
-| 12:30 | tempah baju raya awal bukan nak menunjuk  tukang jahit pun manusia. bulan puasa semua kejar masa. korang tempah bila? |
-| 17:00 | cuba baju raya: angkat tangan, duduk bersila, salam  baju raya kena boleh buat semua tu dengan selesa. pernah beli yang … |
+| 10:30 | nak sulam logo kecil yang ada tulisan halus  sulam ada had. tulisan terlalu kecil jadi benang bergumpal. pernah kena? |
+| 12:30 | kain baju melayu dibeli ikut meter, bukan kilo  lain dengan kain tee. sebab tu kiraan kos dia lain. baru tahu? |
+| 17:00 | harga sebenar 'murah' ialah bila kena beli dua kali  baju yang cepat rosak, akhirnya lagi mahal. setuju? |
 
 ## Jumaat, 12 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | sejadah cantik, baju terawih dah lusuh  baju solat pun layak dapat yang elok. setuju? |
-| 12:30 | satin bukan pilihan terbaik untuk cuaca panas  berkilat cantik, tapi kurang serap peluh. korang pilih satin tak? |
-| 17:00 | warna baju raya yang selamat untuk gambar  warna lembut jarang 'lari' dalam gambar. neon selalunya paling susah. tahun n… |
+| 10:30 | cetak gambar penuh warna atas baju hitam, nak harga murah  warna atas kain gelap perlukan lapisan putih dulu. kos naik. … |
+| 12:30 | baju raya sedondon korporat  kumpul ukuran semua staf awal. satu saiz salah, satu orang tak selesa sepanjang raya. ofis … |
+| 17:00 | fashion mampan bukan semestinya kain organik  baju yang dipakai 5 tahun pun mampan. setuju? |
 
 ## Sabtu, 13 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | kopiah putih bersih dengan baju gelap yang dah pudar  dua benda yang paling nampak kat masjid 😅 setuju? |
-| 12:30 | baju melayu muat bukan bermaksud ketat  kena boleh angkat tangan, salam dan sujud dengan selesa. setuju? |
-| 17:00 | kain cotton linen senang berkedut  gosok masa kain lembap sikit, atau guna stim. kedut lagi cepat hilang. korang gosok k… |
+| 10:30 | brand tak simpan satu pun sampel setiap batch  bila customer komplen, tak ada benda nak banding. setuju? |
+| 12:30 | kenapa harga tempahan raya naik bila dekat raya?  kain popular cepat habis, pekerja buat OT. kos naik, harga ikut naik. … |
+| 17:00 | brand yang ada wajah owner lagi senang diingat  orang beli dari orang. setuju? |
 
 ## Ahad, 14 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju sedondon couple pergi bazar ramadan  comel. tapi kalau sorang tumpah air tebu, dua2 kena 😂 berani? |
+| 10:30 | buat hoodie tebal untuk pasaran malaysia  cantik dalam gambar. tapi bila orang nak pakai? 😅 setuju? |
 | 12:30 | baju raya sedondon satu family: tradisi atau tekanan? (+3 reply) |
-| 17:00 | baju raya beli online, sampai rumah warna lain dari gambar  cahaya studio memang buat warna nampak lain. tengok gambar s… |
+| 17:00 | design yang paling laku selalunya bukan yang owner paling suka  sebab tu data jualan lagi jujur dari perasaan. owner bra… |
 
 ## Isnin, 15 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | satu tee untuk tidur, untuk sahur, lepas tu pergi kerja  satu tee, tiga syif 😂 ada tak? |
-| 12:30 | warna baju raya sama setiap tahun bukan membosankan  itu identiti. orang kenal korang dalam gambar raya 😂 ada yang macam… |
-| 15:00 | jubah putih cepat kusam  rendam dengan sikit baking soda sebelum basuh. putih dia lagi lama. ada petua lain? |
+| 10:30 | nama brand yang susah nak sebut  customer nak cadangkan kat kawan pun tergagap 😂 setuju? |
+| 12:30 | tempah baju melayu banyak? pilih butang awal  stok butang pun boleh habis musim raya. baru tahu? |
+| 15:00 | kenapa ada brand yang tak pernah buat diskaun?  mereka jaga nilai. customer tahu harga hari ni sama dengan esok. korang … |
 
 ## Selasa, 16 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju melayu raya tahun lepas, dah tak masuk kat bahagian perut  puasa sepatutnya kurus, tapi moreh ada rancangan lain 😂 … |
-| 12:30 | telekung bukan satu saiz untuk semua  panjang dan lebar pun ada beza. cuba dulu kalau boleh. setuju? |
-| 18:30 | kasut raya beli awal, pakai kat rumah dulu  bagi kasut lembut sikit sebelum pagi raya. tumit lagi selamat 😅 korang buat … |
+| 10:30 | brand kejar follower, lupa customer yang dah beli  customer lama tu yang beli ulang. setuju? |
+| 12:30 | sulam nama atau logo kecil kat baju raya  sulam kecil kat dada atau lengan jadi tanda yang orang ingat. korang pernah su… |
+| 18:30 | fashion lokal sekarang lagi berani  motif tempatan, tulisan jawi, corak tradisional dalam streetwear. korang suka trend … |
 
 ## Rabu, 17 Feb 2027
 
@@ -753,49 +753,49 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | kasut kulit baru untuk raya, pakai kali pertama pagi raya  petang tu tumit dah melecet 😅 pernah? |
-| 12:30 | kain cotton bukan semuanya sama  ada yang tebal, nipis, lembut, kasar. pegang dulu, jangan ikut nama je. setuju? |
-| 17:00 | baju kurung kain nipis  pakai lapisan dalam warna kulit, bukan putih. lagi tak nampak bayang. ada petua lain? |
+| 10:30 | tak ada label saiz dan label jagaan dalam baju  benda kecik, tapi itu beza 'brand' dengan 'baju borong'. setuju? |
+| 12:30 | kain satin untuk tempahan raya  senang berkedut masa jahit dan senang tercalar. perlukan tangan yang berpengalaman. kora… |
+| 17:00 | sebelum buat brand, buat satu tee yang korang sendiri nak pakai setiap minggu  kalau owner sendiri tak pakai, susah nak … |
 
 ## Jumaat, 19 Feb 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | kain baju raya cantik, tapi jahitan tepi dah bergelombang  dari jauh cantik. dekat2, nampak. setuju? |
-| 12:30 | samping bukan aksesori kecil  samping yang elok boleh angkat baju melayu yang biasa. korang pakai samping tak? |
-| 17:00 | butang baju melayu tercabut masa nak pakai  simpan butang spare dalam satu bekas kecil. malam raya nanti terima kasih ka… |
+| 12:30 | jersi raya untuk team futsal kampung  sublimation full print sesuai. tapi bagi design sebulan awal. ada team buat jersi … |
+| 17:00 | customer setia bukan yang beli paling banyak  tapi yang cadangkan brand korang pada orang lain. setuju? |
 
 ## Sabtu, 20 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju raya satu keluarga dalam satu hari  bukan shopping. itu operasi ketenteraan 😂 family korang beli bila? |
-| 12:30 | baju raya anak tak semestinya sama dengan mak ayah  anak selesa lagi penting dari sedondon. mak ayah setuju? |
-| 17:00 | samping tenun jangan masuk mesin  basuh tangan air sejuk, jangan perah kuat, jemur teduh. korang hantar dobi ke basuh se… |
+| 10:30 | guna plastik nipis, baju sampai berkedut dan kotor  unboxing pertama tu first impression. setuju? |
+| 12:30 | tempah baju raya satu family  beli kain sekali gus untuk semua, supaya warna sama satu lot. pernah warna lain sikit anta… |
+| 17:00 | satu brand, satu rasa  bila orang pegang baju korang dengan mata tertutup, dia patut tahu brand siapa. berani? |
 
 ## Ahad, 21 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju raya tempah, siap malam raya  jantung berdebar lagi kuat dari takbir 😅 pernah? |
+| 10:30 | nak samakan warna kain dengan warna logo 100%  kain, benang dan dakwat ada had. dekat, boleh. sama sebijik, susah. perna… |
 | 12:30 | tukang jahit kampung vs butik kat bandar (+3 reply) |
-| 17:00 | baju raya anak cepat kotor  pakai baju lain masa makan, tukar baju raya masa nak bergambar dan beraya 😂 mak ayah buat ta… |
+| 17:00 | brand yang menang tahun ni bukan yang paling banyak post  tapi yang paling faham customer dia. setuju? |
 
 ## Isnin, 22 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju melayu licin, tapi samping berkedut  samping pun kena gosok sama. setuju? |
-| 12:30 | beli last minute tak selalu rugi  kadang sale hujung puasa memang berbaloi. cuma saiz dah tinggal sikit. pernah dapat re… |
-| 15:00 | seterika suhu tinggi pada kain satin  kain boleh jadi berkilat atau cair. alas dengan kain nipis bila gosok. pernah terb… |
+| 10:30 | brand ikut semua trend tiktok  setiap minggu identiti lain. customer pun keliru 😅 setuju? |
+| 12:30 | QC baju raya sebelum hantar  butang, sulam, jahitan ketiak, dan kotoran. raya tak ada peluang kedua. setuju? |
+| 15:00 | bulan puasa, brand fashion paling sibuk  tapi yang menang biasanya dah siap stok sebelum puasa. setuju? |
 
 ## Selasa, 23 Feb 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | beli 5 baju murah untuk raya, semua luntur basuhan pertama  satu yang elok lagi jimat dari lima yang luntur. setuju? |
-| 12:30 | kasut raya tak semestinya baru  kasut lama yang dibersihkan elok pun cantik. setuju? |
-| 18:30 | baju raya sedondon satu family  yang susah bukan pilih warna. yang susah nak dapat semua saiz dalam tona warna yang sama… |
+| 12:30 | kenapa tukang jahit tutup tempahan awal?  setiap helai ada had masa. bila slot penuh, terima lagi bermakna semua jadi la… |
+| 18:30 | raya ni masa brand lokal paling bersinar  baju melayu, baju kurung, samping. semua orang cari brand kita sendiri. brand … |
 
 ## Rabu, 24 Feb 2027
 
@@ -803,93 +803,93 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 |---|---|
 | 10:30 | baju kurung moden, tapi kain nipis nampak bayang  cuba depan cahaya dulu sebelum bayar. pernah kena? |
 | 12:30 | warna baju raya trend tahun ni.. ikut atau tak? (+3 reply) |
-| 22:30 | tee kapas nipis kat dalam baju melayu  serap peluh, baju melayu kekal kering dan tak melekat. korang pakai tee dalam tak… |
+| 22:30 | kenapa baju melayu moden makin popular?  potongan lebih kemas, kain lebih ringan, tapi masih ada rasa tradisi. korang te… |
 
 ## Khamis, 25 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju raya sama warna dengan langsir rumah  gambar raya nanti, nampak kepala je 😂 ada tak? |
-| 12:30 | kopiah bukan satu saiz  longgar sangat jatuh, ketat sangat pening kepala. korang ada kopiah favourite? |
-| 17:00 | balik kampung naik kereta lama  pakai baju selesa dalam kereta, gantung baju raya. tukar bila dah dekat sampai. korang b… |
+| 10:30 | pilih kilang ikut harga paling rendah je  harga rendah, reject tinggi. akhirnya kos sama, sakit kepala lebih. setuju? |
+| 12:30 | baju kurung moden perlukan banyak ukuran  dada, pinggang, pinggul, panjang lengan, labuh. salah satu, jatuh dia lain. se… |
+| 17:00 | baju raya korporat bukan sekadar baju  itu cara syarikat cakap 'kita satu keluarga'. ofis korang ada tradisi ni? |
 
 ## Jumaat, 26 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli kasut raya saiz pas2 sebab 'nanti longgar'  kasut tak longgar. tumit yang lebam 😅 setuju? |
-| 12:30 | pewangi bukan pengganti basuh  baju terawih yang disembur je, bau peluh lama tetap ada. setuju? |
-| 17:00 | kasut kulit berkedut kat bahagian jari  normal. itu tanda kasut ikut bentuk kaki. korang kisah tak kedut kasut? |
+| 10:30 | customer tanya 'kain apa ni?', owner jawab 'cotton'  cotton jenis apa? combed? cvc? berapa gsm? jawapan tu yang bina per… |
+| 12:30 | kain cotton linen untuk baju raya lelaki  selesa dan nampak 'mahal', tapi kena sedia dengan kedut. korang suka? |
+| 17:00 | brand raya yang bijak jual 'set'  baju, samping, songkok sekali. customer jimat masa, brand jual lebih. pernah beli set? |
 
 ## Sabtu, 27 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju raya anak beli besar satu saiz, ok besar tiga saiz, itu bukan baju. itu khemah 😂 setuju? |
-| 12:30 | baju raya tak wajib beli baru setiap tahun  baju tahun lepas yang dijaga elok pun layak beraya lagi. korang beli baru ti… |
-| 17:00 | songkok tak muat  ukur lilitan kepala dengan pita, ikut paras dahi. jangan teka saiz. korang tahu saiz songkok sendiri? |
+| 10:30 | brand tak pernah tanya customer kenapa dia beli  jawapan tu lagi mahal dari mana2 kursus marketing. setuju? |
+| 12:30 | hamper raya korporat sekarang ada baju sekali  tee atau polo dengan sulam logo syarikat. staf pakai, nama syarikat jalan… |
+| 17:00 | bazar ramadan, bazar raya, pop-up  brand online yang buka booth sekali sekala dapat jumpa customer depan2. korang suka b… |
 
 ## Ahad, 28 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | balik kampung naik kereta 6 jam, pakai baju raya terus dari rumah  sampai kampung dah berkedut seribu 😅 korang tukar kat… |
+| 10:30 | tee kosong RM120 brand luar, semua kata berbaloi tee kosong RM60 brand lokal, semua kata mahal  kenapa ye? 🤔 |
 | 12:30 | satu benda orang selalu lupa masa beli baju raya: (+3 reply) |
-| 17:00 | esok dah masuk mac. raya tinggal lebih kurang seminggu lebih  baju dah, kasut dah, songkok dah? mana yang belum? |
+| 17:00 | warna raya yang paling laku bukan selalu warna trend  warna yang sesuai satu family selalunya menang. setuju? |
 
 ## Isnin, 1 Mac 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | minggu terakhir sebelum raya, baru nak cari baju  saiz tinggal S dengan 3XL je 😂 siapa masih belum beli? |
-| 12:30 | kain baju raya yang lembut tak semestinya tahan lama  ada kain yang dilembutkan masa proses, lepas basuh jadi keras. per… |
-| 15:00 | gosok semua baju raya awal, gantung siap2  malam raya nanti tak berebut seterika 😂 korang gosok awal ke last minute? |
+| 12:30 | nak tempah 50 helai baju raya untuk jual  mula dengan saiz yang paling laku dulu. jangan bahagi sama rata semua saiz. se… |
+| 15:00 | fashion raya untuk kanak2  baju yang selesa untuk budak selalunya paling cepat habis. mak ayah setuju? |
 
 ## Selasa, 2 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju melayu gosok malam raya, gantung dalam kereta  sampai rumah mertua masih licin. itu skill. korang simpan macam mana… |
-| 12:30 | baju kurung labuh bukan bermaksud saiz besar  lebar badan dan panjang tu dua ukuran lain. pastikan dua2 betul. setuju? |
-| 18:30 | buat senarai baju raya satu keluarga  hari, nama, baju, samping, kasut. tak ada yang tertinggal pagi raya. ada yang buat… |
+| 10:30 | brand baru nak masuk shopee, tiktok, ig, website, kedai serentak  tenaga pecah lima. satu pun tak jalan elok. setuju? |
+| 12:30 | ambil gambar katalog baju raya dalam cahaya siang  warna sebenar, kurang komplen bila barang sampai. setuju? |
+| 18:30 | kenapa tee polos paling susah dibuat cantik?  tak ada cetakan nak sembunyikan apa2. kain, kolar dan potongan semua nampa… |
 
 ## Rabu, 3 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | warna sedondon satu family dah setuju, ayah pilih lain  setiap tahun ada sorang yang tak baca group whatsapp 😂 family ko… |
+| 10:30 | brand raya buka tempahan seminggu sebelum raya  semua slot jahit dah penuh dari bulan lepas 😅 setuju? |
 | 12:30 | baju raya anak: beli yang mahal atau yang selesa? (+3 reply) |
-| 22:30 | baju raya budak dengan manik dan labuci  cantik, tapi raba bahagian dalam. kalau kasar, anak tak selesa sepanjang beraya… |
+| 22:30 | brand yang bagus belajar dari barang yang dipulangkan  kenapa customer pulangkan? saiz? warna? kain? itu maklumat percum… |
 
 ## Khamis, 4 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai baju raya putih, rumah terbuka hidang rendang  berani tu bagus. tapi bawa tisu basah 😂 setuju? |
-| 12:30 | butang tak sama warna bukan hal kecil  baju melayu warna lembut dengan butang terlalu berkilat, mata terus ke butang. ko… |
-| 17:00 | sembur minyak wangi terus kat baju putih  boleh tinggal kesan kuning. sembur kat kulit, bukan kain. pernah perasan? |
+| 10:30 | jual baju raya, tapi gambar produk diambil bulan puasa jam 3 petang  model dah lapar, muka pun ikut lapar 😂 ada tak? |
+| 12:30 | minggu akhir sebelum raya  kebanyakan tukang jahit dah tutup tempahan. yang tinggal, siapkan, QC dan hantar. korang dah … |
+| 17:00 | fashion bukan untuk orang kurus atau tinggi je  saiz besar pun layak dapat potongan yang cantik. brand lokal dah cukup b… |
 
 ## Jumaat, 5 Mac 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | butang emas, sulaman emas, samping emas  satu benda berkilat dah cukup. jangan semua. setuju? |
-| 12:30 | kain mahal tak semestinya sesuai untuk kanak2  budak berpeluh, bergolek, makan. kain kapas yang lembut lagi sesuai. mak … |
-| 17:00 | kesan kuah rendang kat baju  tekan dengan tisu, jangan gosok. lepas tu sabun pencuci pinggan sikit. jangan tunggu esok. … |
+| 12:30 | pakej raya korporat siap untuk dihantar  semak senarai nama dan saiz sebelum bungkus. silap bungkus, satu ofis bertukar … |
+| 17:00 | brand yang pandai bercerita tak perlu jerit diskaun  orang beli sebab faham, bukan sebab terdesak. setuju? |
 
 ## Sabtu, 6 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | cuti sekolah mula, rumah penuh baju anak bersepah  semua nampak bersih, semua nampak kotor. tak tahu mana satu 😂 mak aya… |
-| 12:30 | raya bukan pertandingan fesyen  yang orang ingat, siapa datang dan siapa ziarah. bukan siapa paling mahal. setuju? |
+| 10:30 | buka pre-order raya tanpa tarikh tutup  kilang tak tahu nak jahit berapa. akhirnya semua lambat. setuju? |
+| 12:30 | tempah baju raya untuk derma rumah anak yatim  minta saiz sebenar budak. bukan semua saiz M. ada yang pernah buat? |
 | 17:00 | cuti sekolah dah mula  baju anak main kat kampung, bawa lebih. lumpur, sungai, kenduri, semua dalam satu hari 😂 mak ayah… |
 
 ## Ahad, 7 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju raya last minute kat pasar malam  kadang yang last minute tu lah paling selesa 😂 ada siapa macam ni? |
+| 10:30 | baju sedondon korporat untuk raya, saiz semua staf main teka  satu ofis tiba2 ada 20 orang saiz M 😂 pernah? |
 | 12:30 | raya dah dekat sangat. untuk yang bajet ketat tahun ni: (+3 reply) |
 | 17:00 | baju untuk solat sunat aidilfitri  kalau ramai, masjid panas. pilih kain yang bernafas. tahun ni solat raya kat mana? |
 
@@ -897,8 +897,8 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | malam raya, satu rumah gosok baju serentak  suis tertutup, baju separuh licin 😂 pernah? |
-| 12:30 | bersih tak sama dengan baru  baju lama yang bersih dan bergosok lagi kemas dari baju baru yang berkedut. setuju? |
+| 10:30 | brand buat koleksi raya warna sama dengan semua brand lain  satu bazar, sepuluh booth, satu warna 😂 setuju? |
+| 12:30 | cetakan last minute sebelum raya  DTF lagi cepat dari silkscreen untuk kuantiti kecil, sebab tak perlu buat screen. baru… |
 | 15:00 | malam raya  semoga semua sampai kampung dengan selamat. pandu elok2 🤍 korang dah sampai? |
 
 ## Selasa, 9 Mac 2027
@@ -906,7 +906,7 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | selamat hari raya aidilfitri, maaf zahir dan batin 🤍  hari ni jangan risau pasal baju. yang penting jumpa keluarga. kora… |
-| 12:30 | basuh baju raya tak sama macam basuh baju biasa  terbalikkan, kitaran lembut, air sejuk. manik dan labuci lagi selamat. … |
+| 12:30 | pada semua yang potong, jahit, sulam dan lipat baju raya kita tahun ni  terima kasih 🤍 bulan puasa korang kerja paling k… |
 | 18:30 | raya pertama  semoga baju cantik, kuah rendang tak tumpah 😂 menu wajib raya rumah korang apa? |
 
 ## Rabu, 10 Mac 2027
@@ -921,87 +921,87 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai baju raya sama tiga hari, tukar samping je  bijak. jimat. tiada siapa tahu.. kecuali gambar 😂 setuju? |
-| 12:30 | kesan kuning tak datang dari baju lama je  baju yang disimpan tanpa basuh betul pun boleh kuning. pernah kena? |
+| 10:30 | brand habiskan semua bajet untuk launch raya  lepas raya, tak ada duit untuk restock yang laku 😅 setuju? |
+| 12:30 | owner brand: semak jualan raya ikut saiz  saiz mana habis dulu, saiz mana tinggal. itu panduan batch depan. korang buat … |
 | 17:00 | baju raya dah habis pakai  basuh, kering betul2, baru simpan. lembap sikit pun boleh jadi kulat sampai raya depan. koran… |
 
 ## Jumaat, 12 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | lepas raya terus campak baju melayu dalam mesin basuh  samping, butang, semua sekali 😅 korang basuh asing tak? |
-| 12:30 | baju kerja hitam tak semestinya formal  potongan dan kain yang buat dia formal, bukan warna je. setuju? |
-| 17:00 | samping dan songkok  simpan dalam beg kain dengan kapur barus. tahun depan keluar elok. ada petua lain? |
+| 10:30 | lepas raya terus buat koleksi baru tanpa tengok data jualan raya  data tu percuma. guna. setuju? |
+| 12:30 | baju korporat untuk event separuh tahun kedua  family day, hari sukan, larian. tempah 6–8 minggu awal kalau boleh. ofis … |
+| 17:00 | brand yang ucap raya dengan ikhlas, tanpa jual apa2  kadang post itulah yang paling dekat dengan customer. setuju? |
 
 ## Sabtu, 13 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | simpan baju raya sampai raya tahun depan tanpa basuh  tahun depan keluar dah kuning kat ketiak 😅 pernah? |
-| 12:30 | lepas raya bukan masa beli baju lagi  masa ni elok kemas almari dulu. tengok apa yang betul2 korang pakai. setuju? |
-| 17:00 | baju raya yang dipakai sekali setahun  boleh je pakai pergi kenduri atau hari jumaat. bagi baju tu kerja lebih sikit 😂 k… |
+| 10:30 | photoshoot mahal, tapi baju belum siap QC  gambar cantik, barang sampai ada benang terjuntai 😅 setuju? |
+| 12:30 | kos sehelai tee ada banyak bahagian  kain, potong, jahit, cetak, label, plastik, QC, hantar. bila satu naik, semua naik.… |
+| 17:00 | baju raya tahun ni dah habis, brand besar dah mula fikir tahun depan  mereka rancang setahun awal. brand korang rancang … |
 
 ## Ahad, 14 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | rumah terbuka hari keempat, pilihan baju raya dah habis  masa ni tee hitam paling setia 😂 setuju? |
+| 10:30 | jual 'oversized', customer pakai jadi macam baju kurung 😂  oversized pun ada ukuran. setuju? |
 | 12:30 | lepas raya: almari penuh, tapi rasa tak ada baju nak pakai (+3 reply) |
-| 17:00 | balik dari kampung, bakul baju penuh melimpah  asingkan putih, gelap, dan baju raya. basuh satu2, baru tak luntur. berap… |
+| 17:00 | lepas raya, fashion kembali ke harian  tee, polo, seluar kerja. benda biasa yang paling selalu dipakai. korang rindu pak… |
 
 ## Isnin, 15 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | masuk kerja lepas raya pakai baju kurung lagi  bukan salah. raya kan sebulan 😂 ofis korang macam mana? |
-| 12:30 | seluar longgar tak semestinya selekeh  selagi panjang betul dan kain jatuh elok, nampak relaks dan kemas. korang team lo… |
-| 15:00 | masuk kerja lepas cuti raya  pilih baju kerja yang paling selesa. hari pertama dah cukup berat 😂 korang masuk kerja bila… |
+| 10:30 | cetak logo besar kat belakang, depan kosong  orang tengok depan dulu. 3 saat je. setuju? |
+| 12:30 | beza OEM dan private label  OEM: brand bagi design sendiri, kilang buat. private label: kilang dah ada design, brand let… |
+| 15:00 | brand yang bertahan tahu bulan mana jualan perlahan  dan dia simpan tenaga dan duit untuk bulan tu. setuju? |
 
 ## Selasa, 16 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju kerja lepas raya, butang perut dah tegang  rendang memang tak tipu 😂 siapa sama? |
-| 12:30 | baju gelap tak semestinya panas  kain dan potongan pun bagi kesan. kapas nipis warna gelap boleh je selesa. setuju? |
-| 18:30 | kenapa tee lama selesa sangat?  lepas banyak kali basuh, serat kapas jadi lembut. sebab tu tee lama selalu jadi favourit… |
+| 10:30 | minta kilang buat 'macam brand X', tanpa sampel atau ukuran  kilang bukan ahli nujum 😂 setuju? |
+| 12:30 | nak mula brand dengan modal kecil  pre-order dulu, kumpul tempahan, baru produce. stok tak tersangkut. setuju? |
+| 18:30 | musim tempahan baju tak pernah betul2 berhenti  lepas raya: majlis kahwin, family day, larian amal. korang ada event apa… |
 
 ## Rabu, 17 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | jeans yang tak berbasuh dari sebelum raya  raya dah habis. jeans pun nak mandi 😅 setuju? |
+| 10:30 | beli kain sendiri sebab nak jimat, bagi orang lain jahit  kain tak cukup, warna lot lain, kain lebih jadi stok 😅 pernah? |
 | 12:30 | raya tahun ni dah lepas. apa yang korang nak buat lain tahun depan? (+3 reply) |
-| 21:00 | tee putih yang dah ada kesan kuning  rendam air suam dengan baking soda semalaman, baru basuh. pernah cuba? |
+| 21:00 | baju sedondon pengapit majlis kahwin  satu warna, satu kain, tapi saiz semua lain. tempah awal. pernah jadi pengapit? |
 
 ## Khamis, 18 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju sale lepas raya sebab murah  murah tu bagus. tapi tanya dulu: aku pakai ke ni bulan depan? setuju? |
-| 12:30 | tee hitam bukan untuk semua majlis  kenduri siang, warna cerah sikit lagi mesra. setuju? |
-| 17:00 | beli baju untuk suami atau ayah  ukur baju dia yang paling muat: lebar dada dan panjang. dua nombor tu cukup. korang sel… |
+| 10:30 | brand senyap 3 bulan, tiba2 launch  orang dah lupa. bina hubungan dulu, baru jual. setuju? |
+| 12:30 | sampel kedua selalunya lebih elok dari yang pertama  jangan kecewa bila sampel pertama tak sempurna. itu fungsi sampel. … |
+| 17:00 | orang sekarang nak tahu dari mana baju dia datang  kain apa, siapa jahit, buat kat mana. ketelusan jadi nilai. korang am… |
 
 ## Jumaat, 19 Mac 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | tee lusuh dengan kasut baru raya  kasut baru tu sedih tengok pasangan dia 😂 setuju? |
-| 12:30 | jahitan terbuka bukan sebab baju dah tua je  kadang benang terlalu nipis dari awal. tengok jahitan masa beli. pernah per… |
-| 17:00 | musim hujan, baju kerja lambat kering  kain campuran kapas-poly lagi cepat kering dari kapas penuh. korang pilih yang ma… |
+| 12:30 | simpan satu helai setiap batch sebagai 'master'  bila ada komplen atau nak ulang buat, ada rujukan sebenar. brand korang… |
+| 17:00 | baju yang dibuat dengan teliti, orang rasa  walaupun dia tak tahu nak terangkan kenapa. setuju? |
 
 ## Sabtu, 20 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | seluar pendek pergi rumah terbuka minggu ketiga raya  raya dah habis kata korang. rumah terbuka kata belum 😂 setuju? |
-| 12:30 | kolar kembang bukan sebab mesin basuh je  sangkut baju basah kat penyangkut pun boleh regangkan kolar. korang sidai guna… |
-| 17:00 | label kain kat leher baju gatal  potong dekat jahitan, jangan cabut. cabut boleh buat lubang. korang potong ke biar? |
+| 10:30 | baju family day, design ada 8 warna, nak silkscreen  8 warna, 8 screen. kos setup naik berganda. baru tahu? |
+| 12:30 | kain jersi: microfiber vs eyelet  microfiber licin dan ringan. eyelet ada lubang kecil, udara lagi senang lalu. korang s… |
+| 17:00 | brand tak perlu jadi besar untuk jadi bagus  ada brand kecil yang customer dia setia bertahun. brand kecil mana korang s… |
 
 ## Ahad, 21 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai baju sukan pergi kerja sebab 'nanti terus gym'  jarang yang betul2 sampai gym 😅 ada tak? |
+| 10:30 | nak jersi full print, tapi pilih kain kapas  sublimation perlukan kain polyester. kapas tak ambil dakwat tu. baru tahu? |
 | 12:30 | baju kerja kita makin santai. okay ke? (+3 reply) |
 | 17:00 | seluar ada sikit spandex senang bergerak  tapi kalau banyak sangat, cepat longgar dan hilang bentuk. korang suka seluar … |
 
@@ -1009,40 +1009,40 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 
 | Masa | Post |
 |---|---|
-| 10:30 | beg sandang mahal, tapi bahu tee lusuh sebab tali beg  tali beg tu pembunuh senyap bahu baju 😅 pernah perasan? |
-| 12:30 | baju sukan bukan untuk sukan je  tapi kalau pakai pergi kerja, pastikan bersih dan tak bau 😅 setuju? |
-| 15:00 | tee berlubang kecil kat bahagian perut  selalunya sebab bergesel dengan kepala tali pinggang atau tepi meja. pernah pera… |
+| 10:30 | jual baju putih, gambar semua edit sampai putih melepak  barang sampai, rupa lain. komplen datang. setuju? |
+| 12:30 | nak tahu kualiti jahitan? tengok dalam baju  jahitan lurus, benang tak bersepah, tepi kain kemas. dalam baju tak tipu. s… |
+| 15:00 | fashion lelaki dan perempuan makin bertemu  tee, hoodie, seluar lurus. banyak benda boleh dipakai semua. korang suka baj… |
 
 ## Selasa, 23 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | outfit kerja dah siap, tapi lupa buang tag harga  sampai waktu lunch baru kawan bagitau 😂 pernah? |
-| 12:30 | tak semua baju perlu dibasuh lepas sekali pakai  jeans dan jaket boleh sidai dan pakai lagi. tee dan baju dalam, basuh. … |
-| 18:30 | susun almari ikut warna  pagi2 senang pilih, dan senang nampak baju yang jarang korang pakai. korang susun ikut apa? |
+| 10:30 | kos jahit naik sikit, terus nak tukar kilang  kadang yang naik tu kualiti. tanya dulu sebab apa. setuju? |
+| 12:30 | kenapa baju design sama boleh lain rasa antara batch?  kain lot lain, tangan lain, mesin lain. sebab tu spesifikasi bert… |
+| 18:30 | trend berpusing  seluar besar, kolar besar, warna pudar. semua pernah 'mati' dan hidup semula. trend lama mana korang na… |
 
 ## Rabu, 24 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | kemeja ofis berkedut sebab sejam duduk dalam kereta  duduk dalam jem, kemeja pun ikut penat 😅 korang gantung kemeja dala… |
+| 10:30 | owner brand pakai baju brand lain masa live jualan  customer perasan. percaya pun goyang 😅 setuju? |
 | 12:30 | kenapa saiz baju makin mengelirukan? (+3 reply) |
-| 21:00 | pelembut pakaian terlalu banyak  boleh buat kain rasa licin dan kurang serap peluh. sikit dah cukup. korang guna pelembu… |
+| 21:00 | brand yang konsisten muncul lebih diingat dari brand yang viral sekali  viral tu pintu. konsisten tu rumah. setuju? |
 
 ## Khamis, 25 Mac 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | tee 'free size' yang muat semua orang kecuali korang  free size selalunya satu saiz untuk badan purata je 😂 setuju? |
-| 12:30 | baju lama bukan sampah  boleh jadi kain lap, derma, atau baju tidur. korang buat apa? |
-| 17:00 | kolar kemeja putih yang dah kotor  sental kolar dengan syampu sebelum basuh. syampu memang untuk tanggalkan minyak. pern… |
+| 12:30 | brand kecil tak perlu kilang besar  yang penting kilang yang ikut spesifikasi dan berterus terang bila ada masalah. setu… |
+| 17:00 | sebelum tambah produk baru, tanya: produk lama dah cukup baik?  kadang baiki satu produk lagi untung dari tambah lima. s… |
 
 ## Jumaat, 26 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai baju gelap sebab 'tak nampak kotor'  tak nampak tak bermaksud tak ada 😅 setuju? |
-| 12:30 | linen bukan untuk orang yang malas gosok  linen memang berkedut. kalau tak suka kedut, pilih cotton linen. korang suka l… |
+| 10:30 | tulis 'stok terhad' kat setiap post  lama2 orang tak percaya lagi. setuju? |
+| 12:30 | uniform, jersi, baju korporat, baju event  semua ni 'custom made'. setiap satu perlukan kain dan jahitan yang lain. kora… |
 | 17:00 | kenapa warna baju luntur?  pewarna yang tak terikat elok pada kain keluar bila jumpa air dan sabun. basuh asing kali per… |
 
 ## Sabtu, 27 Mac 2027
@@ -1050,37 +1050,37 @@ Dis 2026: 4 post sehari. Jan–Mac 2027: 3 post sehari. Panduan: `STRATEGI.md`.
 | Masa | Post |
 |---|---|
 | 10:30 | 10 tee murah setahun, atau 3 tee yang elok?  aku pilih 3. kurang pening pagi2. korang? |
-| 12:30 | beli baju online bukan judi  selagi korang ukur baju sendiri dan banding dengan carta saiz. pernah menang besar online? |
-| 17:00 | butang baju sekolah tercabut  simpan jarum dan benang putih dalam laci. lima minit je jahit. mak ayah reti jahit butang? |
+| 12:30 | lead time tu masa dari setuju sampai barang siap  tanya lead time sebenar sebelum janji tarikh pada customer. pernah ter… |
+| 17:00 | pembuatan pakaian ni kerja ramai tangan  potong, jahit, cetak, lipat. setiap baju yang sampai rumah korang lalu banyak o… |
 
 ## Ahad, 28 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju lusuh tak buang sebab 'sayang'  sayang boleh. tapi tak perlu pakai keluar rumah 😂 setuju? |
+| 10:30 | brand baru takut buat saiz besar sebab 'tak laku'  sebenarnya ramai yang cari, tapi tak jumpa. setuju? |
 | 12:30 | brand lokal yang korang paling setia, kenapa? (+3 reply) |
-| 17:00 | tee untuk cuaca panas  warna cerah, kain kapas, potongan longgar sikit. udara boleh lalu. korang pakai warna apa masa pa… |
+| 17:00 | brand lokal dan kilang lokal patut membesar sama2  bila brand laku, kilang hidup. bila kilang kuat, brand selamat. setuj… |
 
 ## Isnin, 29 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai seluar tak ada poket ke tempat ramai orang  telefon, kunci, dompet semua dalam tangan 😅 korang pilih seluar ikut p… |
-| 12:30 | tee basic bukan untuk orang tak pandai bergaya  tee basic yang betul saiz tu asas semua gaya. setuju? |
-| 15:00 | jaket nipis untuk ofis yang sejuk  simpan satu terus kat ofis. tak perlu bawa balik hari2. ofis korang sejuk tak? |
+| 10:30 | brand tulis 'kain sejuk', customer pakai terus berpeluh  jangan janji yang kain tak boleh tunaikan 😅 setuju? |
+| 12:30 | logo reflective untuk baju event malam atau larian  nampak bila kena cahaya. kos lebih dari dakwat biasa. pernah tempah? |
+| 15:00 | owner brand, berapa banyak yang korang tahu pasal kain baju sendiri?  jenis, gsm, kecutan. customer tanya, owner patut t… |
 
 ## Selasa, 30 Mac 2027
 
 | Masa | Post |
 |---|---|
 | 10:30 | kemeja corak besar dengan seluar corak besar  satu je yang patut bercakap. yang lain dengar 😂 setuju? |
-| 12:30 | saiz kecil sikit tak buat nampak lagi kurus  baju tegang buat badan nampak tak selesa. saiz betul lagi kemas. setuju? |
-| 18:30 | baju yang dah setahun tak pakai  kalau tak pakai musim raya dan musim kerja, kemungkinan memang takkan pakai. berani lep… |
+| 12:30 | kain cotton spandex untuk tee fitting  sikit spandex buat tee ikut badan dan senang bergerak. korang suka tee fitting? |
+| 18:30 | fashion yang kita ingat selalu datang dengan kenangan  baju raya pertama kerja, tee konsert pertama, jersi sekolah. baju… |
 
 ## Rabu, 31 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | beli baju baru sebab nak 'mula bulan baru'  bulan depan pun ada bulan baru 😂 setuju? |
+| 10:30 | buat tee warna pastel tanpa uji kain dulu  warna lembut paling senang nampak kotoran dan beza lot. pernah kena? |
 | 12:30 | tiga bulan pertama 2027 dah lepas. apa yang korang belajar pasal baju? (+2 reply) |
-| 21:00 | tee kapas lama yang dah nipis  jadikan baju tidur atau kain lap. kapas lama paling bagus untuk lap cermin 😂 korang buat … |
+| 21:00 | suku pertama 2027 dah habis  brand lokal mana yang paling buat korang teruja setakat ni? kongsi 👇 |
