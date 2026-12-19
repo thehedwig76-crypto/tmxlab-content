@@ -144,7 +144,7 @@ Contoh siap ikut anatomi: 11 Dis Ralph Lauren, 12 Dis Uniqlo, 13 Dis Carhartt. A
 - Slot 08:30 dan 20:30 dimansuhkan.
 
 ## 4 post sehari (keputusan Hasnan 18 Dis, ganti '3 post sehari' di atas)
-- Slot: 08:30 (situasi Malaysia + tips + soalan, tag Fashion Threads — median 141 view, format pagi paling kuat), 10:30, 12:30, 17:00 (formula sama macam di atas).
+- Slot (DIGANTI 19 Dis, lihat "Data Threads Insights"): 08:30 (situasi Malaysia + tips + soalan, tag Fashion Threads — median 141 view, format pagi paling kuat), 10:30, 12:30, 17:00 (formula sama macam di atas).
 - Mula 19 Dis. Slot 20:30 kekal dimansuhkan.
 
 ## Format "Hook 100K" (research 18 Dis, ganti post 18 Dis 20:00)
@@ -167,3 +167,12 @@ Setiap audit harian:
 2. Tangga seterusnya = sasaran minggu ini. Bedah post yang paling hampir (hook, format, topik, masa, isu semasa) dan ulang unsur yang menang dengan topik baharu — jangan salin ayat.
 3. Setiap hari sekurang-kurangnya SATU post 'cubaan tangga' ikut format Hook 100K (isu panas 48–72 jam bila ada; kalau tiada, pendapat tak popular dengan nombor spesifik).
 4. Bila 3 cubaan berturut-turut tak naik tangga, tukar satu pemboleh ubah sahaja (hook, topik, masa, atau panjang) dan catat hipotesis.
+
+## Data Threads Insights (screenshot Hasnan 19 Dis, 30 hari)
+- View naik 44% berbanding bulan lepas, TAPI interaksi (like/reply/repost) jatuh.
+- Hampir semua penonton di Malaysia. Umur: 25–34 = 46%, 35–44 = 26%, 18–24 = 16%, 45–54 = 8%.
+- Jantina: wanita 43%, lelaki 37%, lain 21%. → Jangan tulis seolah-olah untuk lelaki sahaja ('semua lelaki patut…'). Guna 'orang', 'korang', sudut keluarga (beli baju untuk suami/ayah/anak), unisex.
+- Penonton = orang bekerja & ibu bapa muda: topik kerja, keluarga, bajet, raya, beli untuk orang lain.
+- Waktu paling aktif (MYT): Isnin 2–5 ptg (13K), Selasa 5–8 mlm (12.9K), Rabu 8–11 mlm (12.7K).
+- Slot mulai 20 Dis: 08:30 dipindah ke slot puncak → Isnin 15:00, Selasa 18:30, Rabu 21:00, hari lain 15:00. Slot 10:30, 12:30, 17:00 kekal. (4 post sehari.)
+- Interaksi: setiap post tutup dgn soalan yg senang jawab (A atau B / undi / 'setuju?'), bukan soalan terbuka panjang.

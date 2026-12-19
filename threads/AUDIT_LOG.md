@@ -449,3 +449,8 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 
 **Hipotesis**: dengan edaran tersekat, cubaan tangga 20–22 Dis menguji sama ada nombor spesifik dalam hook (bukan isu semasa) boleh tembus semula. Kalau 20–22 Dis semua bawah 100, tukar SATU pemboleh ubah: masa cubaan dari 10:30 ke 08:30 (slot kedua terkuat, purata 279).
 **Perlu dari Hasnan** (masih tertunggak): padam 2 salinan lebih post 'sarung tee oversized' 15 Dis + semak Settings > Account > Account status. Aktif reply post orang lain 15–20 minit sehari untuk bantu edaran pulih.
+
+## 19 Dis 2026 (22:40, data Insights dari Hasnan)
+- 30 hari: view +44%, interaksi turun. 72% penonton umur 25–44; wanita 43% > lelaki 37%. Waktu aktif: Isnin 2–5 ptg, Selasa 5–8 mlm, Rabu 8–11 mlm.
+- Diubah: semua post 08:30 (20–31 Dis) dipindah ke 15:00 (Isnin 15:00, Selasa 18:30, Rabu 21:00). 28 Dis 17:00 'semua lelaki patut ada' → 'semua orang' + undi; 28 Dis 12:30 soalan kosong → 'beli baju untuk suami/ayah, saiz salah' (sasar wanita 25–44).
+- Hipotesis: slot puncak + sudut keluarga/wanita naikkan reach & interaksi. Banding purata slot 15:00/18:30/21:00 vs 08:30 lama selepas 7 hari.
