@@ -248,3 +248,19 @@ Pattern branding TMX LAB (dunia baju):
 - BR8 Aforisme 2 baris ('design buat orang follow. kualiti buat orang tag kawan.').
 - BR9 Kritik brand sebenar — HANYA bila ada berita/perubahan sebenar yg disahkan web search; puji dulu, kritik satu detail, tutup 'aku je ke?'. Audit harian boleh guna bila ada isu semasa.
 Penempatan: 40 post branding (topic_tag 'Branding') ganti 16 post tips rumah/basuh 21–31 Dis + 24 post petang Q1 yang bukan branding.
+
+## Siri "brand 0→pakar" (20 Dis) — permintaan Hasnan: awareness pasal brand, dari orang tak tahu sampai pakar
+Konsep beza dari Aiz: Aiz pemerhatian rawak; kita KELAS BERPERINGKAT. 36 post, Isnin/Khamis/Sabtu 12:30, 4 Jan – 27 Mac 2027. Penanda hujung: 'brand 0→pakar · n/36'.
+Tahap 0 Kenal (1–7): brand vs logo, logo tak terangkan produk, Nike $35, Uniqlo salah eja, Lacoste buaya, brand = janji, ujian tutup logo.
+Tahap 1 Faham (8–15): positioning, target, Muji 'tanpa jenama', harga = mesej, cap dagangan MyIPO 10 thn, Adidas beli 3 jalur dari Karhu, Adidas/Puma adik-beradik, 3 ujian nama.
+Tahap 2 Bina (16–24): identiti visual, label leher, hang tag, tone of voice, packaging, brand story, ulangan, warna, crowdsource konsisten.
+Tahap 3 Kembang (25–30): Zara ~0.3% iklan, collab, drop terhad, brand extension, lesen (Lacoste–Izod), merch vs brand.
+Tahap 4 Pakar (31–36): Gap 2010 tarik balik logo dlm seminggu, Tropicana 2009 jualan -20%, brand equity, OEM, brand architecture, penutup.
+Semua fakta disahkan web search 20 Dis (Nike/Oregonian & about.nike.com; Lacoste.com; Wikipedia Karhu/Adidas; NPR/CNN Gap; Uniqlo Wikipedia/SCMP; Muji.eu; Zara RetailGazette; MyIPO gov.uk/Chambers; Tropicana AgEcon/AdAge).
+
+## Data sendiri (stats.json, 19 Dis) — penemuan
+- Reach jatuh mendadak sejak 15 Dis: median view/post 116 → 15; harian 1–3.7K → 24–141. Bukan sebab kandungan (format sama), padan dgn tarikh post 15 Dis keluar 3 kali. Perlu: Hasnan padam 2 salinan & semak Account status.
+- Follower 25 je. Aiz 2.8K. Pertumbuhan follower perlu tindakan manual (reply bernas di bawah post akaun besar bidang sama).
+- Sebelum 15 Dis, slot terbaik 17:00 (median 245) & 08:30 (163); paling lemah 20:30 (63) & 21:00 (34).
+- Post ilmu 'benda yg orang tak tahu' (combed cotton 855, cotton 30s bukan 30% 581, ketiak kuning 731) = antara top selepas roast 3.8K → sokong siri brand 0→pakar.
+- Post berakhir soalan/'setuju?' median view lebih rendah (46 vs 128) walaupun reply lebih. Peraturan baru: maksimum 1 dari 3 post sehari tutup dgn soalan; selebihnya tutup dgn ayat padu (gaya Aiz).

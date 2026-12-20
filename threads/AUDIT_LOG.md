@@ -464,3 +464,4 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - 60 post petang Q1 2027 yang abstrak diganti dgn post hybrid (lawak dalaman kilang/brand, stereotaip, 'dua jenis orang', soalan terbuka). 6 post konkrit (custom made, reunion, uniform, pengapit, tee polos, musim tempahan) dikekalkan.
 - 20 Dis (v2): Hasnan nak STRUKTUR ayat Aiz, bukan isi. 60 post v1 (terlalu ikut frasa Aiz) diganti dgn 60 post ikut 14 pattern sendiri (P1–P14, dlm STRATEGI.md). v1 disimpan dlm simpanan.json.
 - 20 Dis (v3): Hasnan nak fokus BRANDING. 52 post branding Aiz dibedah (crowdsource 'sebut SATU brand' = 2K like). 40 post branding baru (BR1–BR9) ganti 16 tips rumah/basuh Dis + 24 post petang Q1.
+- 20 Dis (v4): siri 'brand 0→pakar' 36 post (Isn/Kha/Sab 12:30, 4 Jan–27 Mac), fakta disahkan. Analisis stats.json: reach jatuh sejak 15 Dis (median 116→15), slot 17:00 terbaik, soalan di hujung kurangkan view.

@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion · 12:30 ilmu kilang & custom made · petang branding (BR1–BR9) + pattern P1–P14. Panduan: `STRATEGI.md`.
+Fokus: branding. Jan–Mac 2027: 10:30 roast brand/fashion · 12:30 ilmu kilang + siri 'brand 0→pakar' (Isn/Kha/Sab) + diskusi (Rab/Ahd) · petang branding & pattern. Panduan: `STRATEGI.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -394,7 +394,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | copy design brand luar, tukar logo sikit  itu bukan brand. itu pantulan cermin brand orang lain. setuju? |
-| 12:30 | sulam dikira ikut jumlah jahitan, bukan saiz logo semata  logo kecil tapi padat boleh lagi mahal dari logo besar yang ri… |
+| 12:30 | ramai ingat brand = logo.  sebenarnya logo tu macam muka. brand tu macam perangai.  muka orang, kita boleh lupa. peranga… |
 | 15:00 | nak tee 240gsm. nak cotton 100%. nak print penuh depan belakang. nak 30 helai je. nak RM18 sehelai.  ni bukan quotation.… |
 
 ## Selasa, 5 Jan 2027
@@ -418,7 +418,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | tulis 'premium cotton' kat caption, tapi tak tahu gsm berapa  customer sekarang tanya. owner kena tahu. setuju? |
-| 12:30 | MOQ tu kuantiti minimum tempahan  kilang ada MOQ sebab setup mesin, potong kain dan beli kain ada kos tetap. korang pern… |
+| 12:30 | satu benda pasal logo yang orang jarang perasan: logo tak perlu tunjuk apa yang korang jual.  nike tak jual sayap. lacos… |
 | 17:00 | kolar rib tu kain berjalur yang anjal kat leher tee  kalau rib nipis, kolar cepat kembang. tengok kolar dulu sebelum bel… |
 
 ## Jumaat, 8 Jan 2027
@@ -434,7 +434,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | jaket tebal tengah hari kat malaysia  bukan gaya. itu sauna bergerak 😂 setuju? |
-| 12:30 | sampel bukan formaliti  sampel tu tempat semua salah faham dibetulkan sebelum ratus helai dipotong. korang pernah skip s… |
+| 12:30 | logo nike direka oleh seorang pelajar design tahun 1971. bayaran dia? $35.  hari ni logo tu antara yang paling dikenali … |
 | 17:00 | ramai ingat kain tebal = kain bagus. sebenarnya tak semestinya.  ada kain tebal tapi panas dan cepat berbulu. ada kain n… |
 
 ## Ahad, 10 Jan 2027
@@ -450,7 +450,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | outfit semua hitam, tapi hitam dia 3 warna lain  hitam pudar, hitam baru, hitam kebiruan. orang perasan. setuju? |
-| 12:30 | sampel lulus satu saiz je tak cukup  minta 'size set': satu helai setiap saiz. saiz lain pun kena betul. pernah dengar s… |
+| 12:30 | nama uniqlo sebenarnya salah eja.  asal dia 'unique clothing warehouse'. masa nak daftar nama, huruf C dibaca jadi Q. bo… |
 | 15:00 | baju berbebola kecil kat bawah lengan  itu 'pilling'. serat pendek bergesel sampai bergulung. korang buang ke biar je? |
 
 ## Selasa, 12 Jan 2027
@@ -474,7 +474,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | seluar jeans ketat pergi makan kenduri  bukan fesyen. itu ujian kesabaran 😂 setuju? |
-| 12:30 | tech pack tu dokumen 'resepi' baju  ukuran, kain, warna, jahitan, label. kilang mana pun boleh faham. brand korang ada t… |
+| 12:30 | dulu baju tak ada logo kat luar.  rené lacoste, pemain tenis tahun 1920-an, dapat gelaran 'buaya' dari media. dia sulam … |
 | 17:00 | ada bundle tepi jalan, khemah biru, orang datang tiap minggu. ada butik dalam mall, lampu cantik, tapi kosong.  branding… |
 
 ## Jumaat, 15 Jan 2027
@@ -490,7 +490,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | diskaun 50% minggu kedua lepas launch  customer yang beli harga penuh minggu pertama rasa tertipu 😅 setuju? |
-| 12:30 | kain 'lot' berbeza boleh beza warna  beli kain cukup untuk satu batch sekali gus. tambah kemudian, warna boleh lari. per… |
+| 12:30 | brand tu sebenarnya janji.  'baju ni takkan kecut.' 'saiz ikut carta.' 'siap dalam 2 minggu.'  setiap kali janji ditepat… |
 | 17:00 | jahitan dua garis kat hujung lengan dan bawah tee  itu 'twin needle'. lagi kuat dari satu garis, tak senang terbuka. per… |
 
 ## Ahad, 17 Jan 2027
@@ -506,7 +506,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | collab dengan influencer, tapi stok tak cukup  viral sehari, komen 'sold out' seminggu 😂 pernah jumpa? |
-| 12:30 | kenapa ada kain lebih lepas potong?  pola disusun atas kain macam puzzle. ruang antara pola tu tak boleh guna semua. bar… |
+| 12:30 | ujian brand paling mudah:  tutup logo. tengok baju je. boleh teka brand apa?  kalau boleh, brand tu dah ada identiti. se… |
 | 15:00 | brand yang betul-betul yakin, logo dia kecil. brand yang belum yakin, logo dia penuh satu dada 😂  tak semua. tapi korang… |
 
 ## Selasa, 19 Jan 2027
@@ -530,7 +530,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | bayar deposit penuh sebelum tengok sampel  itu bukan percaya. itu berjudi. setuju? |
-| 12:30 | label kain kat leher tu ada jenis  label tenun (woven) tahan lama, label cetak lebih lembut kat kulit. korang suka yang … |
+| 12:30 | 'positioning' bunyi macam bahasa universiti. sebenarnya satu soalan je:  'kalau brand aku hilang esok, customer pergi be… |
 | 17:00 | kain 'single jersey' tu kain tee yang paling biasa  satu muka licin, satu muka berbulu halus. ringan, sesuai cuaca panas… |
 
 ## Jumaat, 22 Jan 2027
@@ -546,7 +546,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand baru terus sewa kedai fizikal  sewa datang setiap bulan. jualan belum tentu. setuju? |
-| 12:30 | baju korporat: cetak atau sulam logo?  sulam nampak eksklusif dan tahan lama. cetak sesuai untuk logo banyak warna atau … |
+| 12:30 | brand yang nak jual kat semua orang, akhirnya tak diingat sesiapa.  'semua umur, semua gaya, semua bajet' tu bukan targe… |
 | 17:00 | guideline brand baju kecil pun boleh buat.  2 font. 3 warna. satu gaya gambar. satu cara caption.  ikut tu 6 bulan. teng… |
 
 ## Ahad, 24 Jan 2027
@@ -562,7 +562,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | kemeja slim fit, butang kat perut dah tegang  bukan salah kemeja. masa untuk naik satu saiz 😅 setuju? |
-| 12:30 | kenapa tempahan custom ambil masa minggu, bukan hari?  beli kain, potong, cetak/sulam, jahit, QC, lipat. setiap langkah … |
+| 12:30 | ada brand yang nama dia maksudnya 'tak ada brand'.  muji datang dari mujirushi ryōhin. maksud dia lebih kurang 'barang b… |
 | 15:00 | kenapa brand pakaian lokal ramai yang start dengan tee?  modal kecil, saiz senang, semua orang pakai. tapi sebab tu juga… |
 
 ## Selasa, 26 Jan 2027
@@ -586,7 +586,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | pakai cap pergi kenduri kahwin  bukan streetwear. itu tak baca suasana 😅 setuju? |
-| 12:30 | cetak warna atas baju hitam perlukan 'underbase'  lapisan putih dulu, baru warna atas. kalau tak, warna nampak malap. ba… |
+| 12:30 | harga bukan nombor je. harga tu mesej.  tee RM19: 'aku murah, beli banyak.' tee RM89: 'aku tahan, beli sekali.' tee RM89… |
 | 17:00 | nak brand nampak mahal. nak orang kenal dari jauh. nak semua orang boleh pakai. nak lain dari semua brand. nak launch bu… |
 
 ## Jumaat, 29 Jan 2027
@@ -602,7 +602,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | tempah jersi team 2 minggu sebelum perlawanan  itu bukan tempah. itu doa 😂 setuju? |
-| 12:30 | kenapa cetakan merekah lepas basuh?  selalunya sebab dakwat tak dikeringkan dengan haba yang cukup, atau terlalu tebal. … |
+| 12:30 | ramai buka brand baju, buat logo, cetak 500 helai.. tapi tak daftar cap dagangan.  kat malaysia, daftar dengan MyIPO. bi… |
 | 17:00 | kenapa sesetengah tee jadi senget lepas basuh?  jahitan tepi berpusing ke depan. selalunya sebab kain tak dipotong ikut … |
 
 ## Ahad, 31 Jan 2027
@@ -618,7 +618,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | tee putih, seluar putih, kasut putih  satu titik kopi je, habis satu hari 😂 berani? |
-| 12:30 | jahitan 'overlock' kat tepi kain dalam baju  tu yang elak tepi kain berjurai. tengok dalam baju, kemas atau tak. korang … |
+| 12:30 | tiga jalur adidas tu asalnya bukan milik adidas.  tahun 1952, adidas beli tanda dagangan tu dari brand finland, karhu. h… |
 | 15:00 | custom made bukan untuk syarikat besar je  family day, kelab, team futsal, reunion. semua boleh ada baju sendiri. korang… |
 
 ## Selasa, 2 Feb 2027
@@ -642,7 +642,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | caption 'ready stock', rupanya belum jahit  sekali kantoi, susah nak percaya lagi. setuju? |
-| 12:30 | tee ada jahitan tepi vs tee tanpa jahitan tepi  tanpa jahitan tepi (tubular), kain bulat terus. ada jahitan tepi, dipoto… |
+| 12:30 | adidas dan puma dibuka oleh dua adik-beradik.  adi dan rudolf dassler kerja sekali, lepas tu bergaduh dan berpecah tahun… |
 | 17:00 | brand baju kecil, modal RM5k: A. buat 1 design, 200 helai. B. buat 4 design, 50 helai setiap satu.  kalau korang, pilih … |
 
 ## Jumaat, 5 Feb 2027
@@ -658,7 +658,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | gong xi fa cai untuk yang menyambut 🧧  jalan rumah terbuka, pakai yang selesa. makan banyak hari ni 😂 |
-| 12:30 | pre-shrunk tu proses kecutkan kain sebelum dipotong  kalau dilangkau, baju boleh kecut lepas customer basuh. brand koran… |
+| 12:30 | nama brand yang bagus biasanya lulus 3 ujian:  1. orang dengar sekali, boleh eja. 2. tak sama dengan brand lain dalam bi… |
 | 17:00 | makan besar dengan keluarga hari ni  pilih baju yang tak ketat kat perut. selesa tu raja hari ni 😂 hari ni korang buat a… |
 
 ## Ahad, 7 Feb 2027
@@ -674,7 +674,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | salam ramadan semua 🌙  baju terawih, pilih yang lembut dan tak panas. selesa tu lagi penting dari cantik. korang terawih… |
-| 12:30 | nak tempah baju raya bulk, bila patut mula?  sebelum puasa dah patut kunci design dan kain. bulan puasa semua kilang pen… |
+| 12:30 | identiti visual tu bukan logo je.  warna. font. gaya gambar. cara lipat baju dalam parcel. bunyi caption.  bila semua ni… |
 | 15:00 | hari pertama puasa  kalau ofis panas, pakai kain kapas nipis. kurang berpeluh, kurang rasa dahaga. hari pertama ok? |
 
 ## Selasa, 9 Feb 2027
@@ -698,7 +698,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | nak sulam logo kecil yang ada tulisan halus  sulam ada had. tulisan terlalu kecil jadi benang bergumpal. pernah kena? |
-| 12:30 | kain baju melayu dibeli ikut meter, bukan kilo  lain dengan kain tee. sebab tu kiraan kos dia lain. baru tahu? |
+| 12:30 | label dalam leher baju tu kecil, tapi dia kerja keras.  dia bagitau brand, saiz, kain, cara jaga. dan dia satu-satunya b… |
 | 17:00 | brand baju mana yang customer service dia buat korang terkejut, dalam cara yang baik?  balas DM laju, tukar saiz tanpa d… |
 
 ## Jumaat, 12 Feb 2027
@@ -714,7 +714,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand tak simpan satu pun sampel setiap batch  bila customer komplen, tak ada benda nak banding. setuju? |
-| 12:30 | kenapa harga tempahan raya naik bila dekat raya?  kain popular cepat habis, pekerja buat OT. kos naik, harga ikut naik. … |
+| 12:30 | tag kertas yang tergantung kat baju tu ada nama: hang tag.  kos dia beberapa sen. tapi dia benda pertama customer pegang… |
 | 17:00 | ayat paling kerap orang kilang dengar bulan puasa:  "sempat raya kan?" "sempat raya kan?" "sempat raya kan?"  kalau ada … |
 
 ## Ahad, 14 Feb 2027
@@ -730,7 +730,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | nama brand yang susah nak sebut  customer nak cadangkan kat kawan pun tergagap 😂 setuju? |
-| 12:30 | tempah baju melayu banyak? pilih butang awal  stok butang pun boleh habis musim raya. baru tahu? |
+| 12:30 | brand pun ada suara.  ada brand cakap macam kawan lepak. ada brand cakap macam pegawai bank.  bukan soal mana satu betul… |
 | 15:00 | baju korporat yang staff pakai ke kedai mamak lepas kerja.. itu iklan bergerak paling murah company tu ada.  tapi kalau … |
 
 ## Selasa, 16 Feb 2027
@@ -754,7 +754,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | tak ada label saiz dan label jagaan dalam baju  benda kecik, tapi itu beza 'brand' dengan 'baju borong'. setuju? |
-| 12:30 | kain satin untuk tempahan raya  senang berkedut masa jahit dan senang tercalar. perlukan tangan yang berpengalaman. kora… |
+| 12:30 | packaging tu bab pertama cerita brand.  plastik lutsinar: 'ni barang.' kotak, kertas tisu, nota kecil: 'ni hadiah.'  baj… |
 | 17:00 | design buat orang follow. kualiti buat orang tag kawan. |
 
 ## Jumaat, 19 Feb 2027
@@ -770,7 +770,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | guna plastik nipis, baju sampai berkedut dan kotor  unboxing pertama tu first impression. setuju? |
-| 12:30 | tempah baju raya satu family  beli kain sekali gus untuk semua, supaya warna sama satu lot. pernah warna lain sikit anta… |
+| 12:30 | orang tak beli cerita brand yang dikarang. orang beli cerita yang betul.  kenapa korang mula? apa yang korang tak sanggu… |
 | 17:00 | baju raya yang sampai rumah tu nampak biasa je kan?  tapi ada orang potong kain sambil puasa. ada orang jahit sampai lep… |
 
 ## Ahad, 21 Feb 2027
@@ -786,7 +786,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand ikut semua trend tiktok  setiap minggu identiti lain. customer pun keliru 😅 setuju? |
-| 12:30 | QC baju raya sebelum hantar  butang, sulam, jahitan ketiak, dan kotoran. raya tak ada peluang kedua. setuju? |
+| 12:30 | brand jarang dikenal lepas orang nampak sekali.  orang kena nampak berulang-ulang, dalam rupa yang sama, baru dia mula i… |
 | 15:00 | kalau brand baju kegemaran korang esok tukar logo, korang marah tak?  kenapa kita rasa 'memiliki' logo brand yang kita s… |
 
 ## Selasa, 23 Feb 2027
@@ -810,7 +810,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | pilih kilang ikut harga paling rendah je  harga rendah, reject tinggi. akhirnya kos sama, sakit kepala lebih. setuju? |
-| 12:30 | baju kurung moden perlukan banyak ukuran  dada, pinggang, pinggul, panjang lengan, labuh. salah satu, jatuh dia lain. se… |
+| 12:30 | warna brand bukan pasal warna kegemaran owner 😅  soalan sebenar: warna apa yang orang boleh kaitkan dengan korang, dan t… |
 | 17:00 | brand kecil yang tulis nota tangan dalam parcel.  kos dia 10 sen. masa dia 30 saat. tapi customer ambil gambar, upload, … |
 
 ## Jumaat, 26 Feb 2027
@@ -826,7 +826,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand tak pernah tanya customer kenapa dia beli  jawapan tu lagi mahal dari mana2 kursus marketing. setuju? |
-| 12:30 | hamper raya korporat sekarang ada baju sekali  tee atau polo dengan sulam logo syarikat. staf pakai, nama syarikat jalan… |
+| 12:30 | brand baju lokal mana yang korang rasa identiti dia paling konsisten?  feed, packaging, label, cara reply. semua satu bu… |
 | 17:00 | kenapa orang sanggup beratur beli tee brand tertentu masa drop, padahal tee lain ada je kat kedai sebelah?  kain? design… |
 
 ## Ahad, 28 Feb 2027
@@ -842,7 +842,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | minggu terakhir sebelum raya, baru nak cari baju  saiz tinggal S dengan 3XL je 😂 siapa masih belum beli? |
-| 12:30 | nak tempah 50 helai baju raya untuk jual  mula dengan saiz yang paling laku dulu. jangan bahagi sama rata semua saiz. se… |
+| 12:30 | zara antara brand fesyen terbesar dunia. tapi dia terkenal sebab belanja sangat sikit untuk iklan. angka yang selalu dis… |
 | 15:00 | minggu terakhir ramadan kat kedai baju:  isnin: tanya saiz. rabu: datang try. jumaat: 'nanti fikir'. malam raya: 'kak, s… |
 
 ## Selasa, 2 Mac 2027
@@ -866,7 +866,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | jual baju raya, tapi gambar produk diambil bulan puasa jam 3 petang  model dah lapar, muka pun ikut lapar 😂 ada tak? |
-| 12:30 | minggu akhir sebelum raya  kebanyakan tukang jahit dah tutup tempahan. yang tinggal, siapkan, QC dan hantar. korang dah … |
+| 12:30 | collab tu bukan dua logo duduk sebelah-sebelah.  collab yang jadi, setiap brand bawa benda yang satu lagi tak ada. satu … |
 | 17:00 | cantik buat orang beli. selesa buat orang pakai lagi. |
 
 ## Jumaat, 5 Mac 2027
@@ -882,7 +882,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | buka pre-order raya tanpa tarikh tutup  kilang tak tahu nak jahit berapa. akhirnya semua lambat. setuju? |
-| 12:30 | tempah baju raya untuk derma rumah anak yatim  minta saiz sebenar budak. bukan semua saiz M. ada yang pernah buat? |
+| 12:30 | kenapa brand streetwear suka buat 'drop' dengan stok terhad?  bila senang dapat, orang tangguh. bila mungkin habis, oran… |
 | 17:00 | cuti sekolah dah mula  baju anak main kat kampung, bawa lebih. lumpur, sungai, kenduri, semua dalam satu hari 😂 mak ayah… |
 
 ## Ahad, 7 Mac 2027
@@ -898,7 +898,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand buat koleksi raya warna sama dengan semua brand lain  satu bazar, sepuluh booth, satu warna 😂 setuju? |
-| 12:30 | cetakan last minute sebelum raya  DTF lagi cepat dari silkscreen untuk kuantiti kecil, sebab tak perlu buat screen. baru… |
+| 12:30 | brand baju yang laku, tiba-tiba keluar minyak wangi, beg, kopi..  kadang jadi. kadang orang keliru, brand ni sebenarnya … |
 | 15:00 | malam raya  semoga semua sampai kampung dengan selamat. pandu elok2 🤍 korang dah sampai? |
 
 ## Selasa, 9 Mac 2027
@@ -922,7 +922,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand habiskan semua bajet untuk launch raya  lepas raya, tak ada duit untuk restock yang laku 😅 setuju? |
-| 12:30 | owner brand: semak jualan raya ikut saiz  saiz mana habis dulu, saiz mana tinggal. itu panduan batch depan. korang buat … |
+| 12:30 | pernah nampak baju watak kartun atau kelab bola, tapi dijual brand lain?  itu lesen. brand A bayar pemilik nama atau wat… |
 | 17:00 | baju raya dah habis pakai  basuh, kering betul2, baru simpan. lembap sikit pun boleh jadi kulat sampai raya depan. koran… |
 
 ## Jumaat, 12 Mac 2027
@@ -938,7 +938,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | photoshoot mahal, tapi baju belum siap QC  gambar cantik, barang sampai ada benang terjuntai 😅 setuju? |
-| 12:30 | kos sehelai tee ada banyak bahagian  kain, potong, jahit, cetak, label, plastik, QC, hantar. bila satu naik, semua naik.… |
+| 12:30 | merch dengan brand baju tu lain.  merch: orang beli sebab sayang benda lain. band, kedai kopi, event. brand baju: orang … |
 | 17:00 | lepas raya, baju raya korang: A. basuh, gosok, simpan elok untuk tahun depan. B. duduk dalam beg balik kampung sampai sy… |
 
 ## Ahad, 14 Mac 2027
@@ -954,7 +954,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | cetak logo besar kat belakang, depan kosong  orang tengok depan dulu. 3 saat je. setuju? |
-| 12:30 | beza OEM dan private label  OEM: brand bagi design sendiri, kilang buat. private label: kilang dah ada design, brand let… |
+| 12:30 | tahun 2010, gap tukar logo kotak biru yang dah dipakai 20 tahun.  customer mengamuk kat internet. seminggu lepas tu, gap… |
 | 15:00 | kalau brand baju korang hilang esok, customer rindu tak?  kalau tak, kerja branding belum siap. soalan ni pedas, tapi ju… |
 
 ## Selasa, 16 Mac 2027
@@ -978,7 +978,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | brand senyap 3 bulan, tiba2 launch  orang dah lupa. bina hubungan dulu, baru jual. setuju? |
-| 12:30 | sampel kedua selalunya lebih elok dari yang pertama  jangan kecewa bila sampel pertama tak sempurna. itu fungsi sampel. … |
+| 12:30 | tahun 2009, tropicana tukar design kotak jus oren dia.  jualan jatuh sekitar 20% dalam beberapa minggu. tak sampai dua b… |
 | 17:00 | brand baju lokal mana yang packaging dia buat korang rasa dihargai?  buka kotak, terus rasa 'eh, dia serius'.  sebut sat… |
 
 ## Jumaat, 19 Mac 2027
@@ -994,7 +994,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | baju family day, design ada 8 warna, nak silkscreen  8 warna, 8 screen. kos setup naik berganda. baru tahu? |
-| 12:30 | kain jersi: microfiber vs eyelet  microfiber licin dan ringan. eyelet ada lubang kecil, udara lagi senang lalu. korang s… |
+| 12:30 | 'brand equity' bunyi macam istilah akaun. sebenarnya: berapa lebih orang sanggup bayar sebab nama korang.  tee sama. kai… |
 | 17:00 | ramai ingat semua cetakan baju sama je. sebenarnya tak.  ada yang retak lepas 3 kali basuh. ada yang lembut dan tahan be… |
 
 ## Ahad, 21 Mac 2027
@@ -1010,7 +1010,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | jual baju putih, gambar semua edit sampai putih melepak  barang sampai, rupa lain. komplen datang. setuju? |
-| 12:30 | nak tahu kualiti jahitan? tengok dalam baju  jahitan lurus, benang tak bersepah, tepi kain kemas. dalam baju tak tipu. s… |
+| 12:30 | ramai tak tahu, banyak brand baju tak ada kilang sendiri.  brand tu design, pilih kain, tetapkan standard. kilang lain y… |
 | 15:00 | dulu orang tanya "baju ni brand apa?" sekarang orang tanya "kain apa? gsm berapa?" 😂  customer zaman ni dah separuh QC. |
 
 ## Selasa, 23 Mac 2027
@@ -1034,7 +1034,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | tee 'free size' yang muat semua orang kecuali korang  free size selalunya satu saiz untuk badan purata je 😂 setuju? |
-| 12:30 | brand kecil tak perlu kilang besar  yang penting kilang yang ikut spesifikasi dan berterus terang bila ada masalah. setu… |
+| 12:30 | kenapa brand besar ada brand dalam brand?  ada yang guna satu nama untuk semua. satu payung. ada yang bagi setiap produk… |
 | 17:00 | buka brand baju ni macam buka kedai makan.  bulan pertama ramai sebab member datang. bulan ketiga baru tahu, orang datan… |
 
 ## Jumaat, 26 Mac 2027
@@ -1050,7 +1050,7 @@ Fokus: branding & dunia brand baju. Jan–Mac 2027: 10:30 roast brand/fashion ·
 | Masa | Post |
 |---|---|
 | 10:30 | 10 tee murah setahun, atau 3 tee yang elok?  aku pilih 3. kurang pening pagi2. korang? |
-| 12:30 | lead time tu masa dari setuju sampai barang siap  tanya lead time sebenar sebelum janji tarikh pada customer. pernah ter… |
+| 12:30 | 36 post pasal brand. kalau nak ringkaskan:  brand tu bukan benda yang siap. brand tu benda yang dijaga hari-hari.  nama,… |
 | 17:00 | brand baju yang bagus boleh terangkan diri dalam satu ayat.  cuba. brand korang, satu ayat. komen kat bawah 👇 |
 
 ## Ahad, 28 Mac 2027
