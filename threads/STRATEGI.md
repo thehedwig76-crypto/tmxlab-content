@@ -204,3 +204,25 @@ Formula hybrid:
 5. Sekali-sekala tips bisnes yg konkrit (bukan teori abstrak).
 6. Suara peribadi 'aku', emoji 😂🤣🤔, BM santai.
 Dipakai: 60 post slot petang Jan–Mac 2027 (abstrak 'brand bukan logo', dsb.) diganti dgn post hybrid dunia baju/brand/kilang + kehidupan Malaysia (simpanan: 'hybrid ala aiz.9m'). JANGAN tulis pengalaman peribadi Hasnan yg tak berlaku; guna 'kalau kerja kilang baju, mesti pernah kena..' / 'perasan tak..'.
+
+## Struktur ayat @aiz.9m → 14 pattern TMX LAB (20 Dis, v2)
+Pembetulan: post English pendek gaya aforisme dia boleh meletup juga ('You can be the smartest person in the room…' = 5.1K like). Dia menang dengan STRUKTUR, bukan topik.
+Mekanik asas dia: satu ayat satu baris • baris 1 = bingkai ('aku perasan', 'ramai ingat', 'aku nak tanya') • badan = benda konkrit (angka RM, nama benda, situasi) • penutup = aforisme 2 klausa ATAU soalan pilihan • emoji hujung baris, 1–2 je.
+JANGAN salin frasa dia ('ye mat', 'ujian kehidupan', 'kenapa agaknya eh', 'satu benda pasal rakyat malaysia yang aku tak faham'). Guna struktur, ayat kita sendiri.
+| # | Pattern | Rangka |
+|---|---|---|
+| P1 | Ulangan 3 baris | 'tukar X, tapi Y masih Z' ×3 → satu ayat kesimpulan |
+| P2 | Dulu / sekarang | dua baris kontras → twist atau kesimpulan |
+| P3 | Senarai hajat | 'nak..' ×4–5 + kekangan mustahil → punchline |
+| P4 | Dua harga / dua orang | 'ada A..' 'ada B..' → beza sebenar → soalan |
+| P5 | Analogi luar | baju = tayar / rumah / kedai makan → 2 baris → soalan |
+| P6 | Mitos dibetulkan | 'ramai ingat..' → 'sebenarnya tak.' → bukti 2 baris → aforisme |
+| P7 | Kamus / ayat seram | kutipan ayat customer → maksud sebenar |
+| P8 | Babak langkah demi langkah | minggu 1, 2, 3.. / hari 1, 3, 7.. → punchline |
+| P9 | Pilihan A/B | dua pilihan dengan angka konkrit → 'jujur' |
+| P10 | Experiment SATU | 'sebut SATU..' crowdsource |
+| P11 | Senarai watak | '- yang..' ×4 → 'korang watak mana?' |
+| P12 | Kira-kira | pecahan kos / kos sekali pakai → soalan |
+| P13 | Aforisme 2 baris | 'X buat orang A. Y buat orang B.' (berdiri sendiri) |
+| P14 | Kerja tersembunyi | 'nampak biasa je kan?' → senarai yang tak nampak → penutup lembut |
+Peraturan: jangan guna pattern sama dua post berturut-turut. Satu post = satu pattern. Topik kekal dunia baju / brand / kilang / custom made.

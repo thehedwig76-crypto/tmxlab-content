@@ -462,3 +462,4 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 ## 20 Dis 2026 (09:30) — audit @aiz.9m + hybrid
 - 44 post @aiz.9m dikaji. Viral datang dari pemerhatian hidup Malaysia + stereotaip + soalan 'kenapa agaknya eh?' (10.5K & 2K like). Post abstrak/English paling lemah.
 - 60 post petang Q1 2027 yang abstrak diganti dgn post hybrid (lawak dalaman kilang/brand, stereotaip, 'dua jenis orang', soalan terbuka). 6 post konkrit (custom made, reunion, uniform, pengapit, tee polos, musim tempahan) dikekalkan.
+- 20 Dis (v2): Hasnan nak STRUKTUR ayat Aiz, bukan isi. 60 post v1 (terlalu ikut frasa Aiz) diganti dgn 60 post ikut 14 pattern sendiri (P1–P14, dlm STRATEGI.md). v1 disimpan dlm simpanan.json.
