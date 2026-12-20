@@ -468,3 +468,24 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - 20 Dis 09:40: siri brand 0→pakar dibesarkan ke 60 post, mula 20 Dis 15:00 (13 fakta baru disahkan). 43 'setuju?' dibuang (maks 1 soalan/hari).
 - 20 Dis 09:50: kaji @faizrazakdesign & @tuanzury. 4 post baru ikut struktur mereka (thread 5 benda 28 Dis 15:00, perumpamaan 9 Jan, Padini 16 Jan, H&M–COS 30 Jan). Post 15 Dis 08:30 duplikat: simpan salinan 10:50 pagi (ada like), padam 2 lagi.
 - 20 Dis 09:45: bio @tmxlab ditukar (pilihan Hasnan, gaya terbalik ala @faizrazakdesign): 'Kilang baju 15 tahun. Sekarang buat brand sendiri. / Tiap hari borak pasal brand, dari 0 sampai pakar. / Jangan klik link bawah ni 👇' + tmxlabstore.com. Semak profil: post 15 Dis 08:30 tinggal SATU salinan (10:49 pagi), duplikat dah tiada.
+
+## 20 Dis 2026 (10:40) — audit harian
+- 30 hari: **27,142** view (semalam 29,488, -2,346). Follower **25** (sama).
+- Sehari: 17 Dis 55 · 18 Dis **109** (dikemas kini dari 47) · 19 Dis **24** (stats diambil 03:16 pagi 20 Dis).
+- **19 Dis ikut view** (umur 8–18 jam): 08:30 basuh jersi futsal campur tuala **23** · 12:30 salah faham kilang baju 18 · 17:00 baju hitam semua 18 · 10:30 jaket denim kat malaysia 10. 0 like, 0 reply.
+- Purata 7 hari (13–19 Dis, n=27) = 259 (median 23). Ambang meletup 518 → **tiada post meletup**. Post 18 Dis 20:00 (cubaan tangga #1) naik 5 → 9.
+- Slot 17–19 Dis: 10:30 = 20/5/10 · 12:30 = 26/12/18 · 17:00 = 21/19/18 · 08:30 (19 Dis) 23. Tag: Fashion Threads ~17, Streetwear 10–20, Behind The Scenes 18.
+- Siri brand 0→pakar: #1 keluar hari ni 15:00, belum ada data.
+- skipped_late: tiada baru (terakhir 3 post 15 Dis).
+- Isu panas 48–72 jam: carian web tak jumpa berita brand baju Malaysia baharu yang panas → guna 'pendapat tak popular + nombor'.
+- **Kalah 3 hari berturut**: roast outfit 'bukan X. itu Y' (Fashion Threads) 17–19 Dis = 5–21 view. Edaran akaun masih tersekat sejak 15 Dis, tapi format ni juga dah berulang terlalu kerap (23, 24, 25, 27, 28, 29 Dis).
+
+**Apa diubah** (5, lama dlm simpanan.json tanda 'audit 2026-12-20'):
+- 23 Dis 17:00: buang 'setuju?' (hari tu ada 2 soalan) → tutup aforisme 'logo buat orang pandang. fit buat orang tanya beli kat mana.'
+- 24 Dis 10:30: 'jam mahal dengan tee kolar kembang' (klon rekod, sama formula 23 Dis) → P4 kontras nombor '2 jam edit satu gambar / 2 hari baru balas DM' (Branding, cubaan tangga).
+- 25 Dis 17:00: 'tuck in tee labuh' → P2 dulu/sekarang 'brand apa ni? → brand ni siapa punya?' (Branding).
+- 28 Dis 10:30: 'tee putih nipis' (ulang topik 18 Dis) → P7 kamus brand baju ('limited edition', 'coming soon', 'restock', 'premium cotton') (Branding).
+- 28 Dis 17:00: 'satu baju semua orang patut ada.. undi apa?' (soalan ke-2 hari tu) → P14 kerja tersembunyi tempah 100 helai baju event (custom made).
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara. Siri brand 0→pakar tak disentuh.
+- **Tertunggak untuk esok**: 31 Dis ada 2 post bersoalan — buang satu (had 5 perubahan dah capai hari ni).
+- Hipotesis: kurangkan roast outfit, tambah roast dunia brand. Ikut peraturan 19 Dis: kalau cubaan tangga 20–22 Dis semua <100, tukar masa cubaan.

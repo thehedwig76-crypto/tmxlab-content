@@ -290,14 +290,14 @@ Fokus: branding. Siri 'brand 0→pakar' 60 post (20 Dis–31 Mac, 12:30 Isn/Sel/
 |---|---|
 | 10:30 | beg kulit mahal dengan tee yang dah pudar  bukan gaya. itu bajet habis kat satu tempat 😅 |
 | 12:30 | kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?  sebab simbol kosong tak bermakna apa-apa selagi orang belum kenal na… (+5 reply) |
-| 17:00 | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. setuju? |
+| 17:00 | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz. logo buat orang pandang. fit buat orang tanya beli kat mana. |
 | 21:00 | kenapa ada brand baju yang feed IG biasa je, gambar guna phone, model pun owner sendiri.. tapi tiap drop habis?  sedangk… |
 
 ## Khamis, 24 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 10:30 | jam mahal dengan tee kolar kembang  lagi teruk dari takde jam dengan tee yang kemas. setuju? |
+| 10:30 | 2 jam edit satu gambar untuk feed. 2 hari baru balas DM customer tanya saiz. … gambar buat orang singgah. layanan buat orang beli. |
 | 12:30 | nama H&M tu ada cerita.  tahun 1947, kedai pertama dia di sweden cuma jual baju perempuan. nama dia 'hennes', maksudnya … |
 | 15:00 | kitaran yang ramai brand baju kecil terperangkap:  sales slow → buat design baru. design baru tak laku → buat sale. sale… |
 | 17:00 | nak brand baju nampak premium?  kotak hitam. tulisan emas. reben. buka.. jahitan leher senget 😅  premium bukan kat bungk… |
@@ -309,7 +309,7 @@ Fokus: branding. Siri 'brand 0→pakar' 60 post (20 Dis–31 Mac, 12:30 Isn/Sel/
 | 10:30 | baju sedondon satu family  yang susah bukan cari warna. yang susah tu nak pujuk ayah pakai 😂 |
 | 12:30 | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 15:00 | soalan untuk owner brand baju:  kalau customer beli sebab 50% off, dia suka brand korang.. atau suka harga?  bila sale s… |
-| 17:00 | tuck in tee yang labuh dan nipis  bukan smart casual. itu baju tidur yang pergi kerja 😂 |
+| 17:00 | dulu orang tanya 'brand apa ni?' sekarang orang tanya 'brand ni siapa punya?' … logo boleh ditiru. muka owner tak boleh. |
 
 ## Sabtu, 26 Dis 2026
 
@@ -333,10 +333,10 @@ Fokus: branding. Siri 'brand 0→pakar' 60 post (20 Dis–31 Mac, 12:30 Isn/Sel/
 
 | Masa | Post |
 |---|---|
-| 10:30 | tee putih nipis sampai nampak singlet kat dalam  bukan minimalis. itu dua lapis yang tak dirancang 😅 |
+| 10:30 | kamus brand baju yang customer dah hafal: 'limited edition' = stok tak habis, so tak restock … |
 | 12:30 | ujian brand paling mudah:  tutup logo. tengok baju je. boleh teka brand apa?  kalau boleh, brand tu dah ada identiti. se… |
 | 15:00 | BRAND OWNER, 5 BENDA NAK SETTLE SEBELUM 2027  bukan design baru. benda asas yang ramai tangguh.  1. daftar cap dagangan … (+4 reply) |
-| 17:00 | satu baju yang semua orang patut ada dalam almari  aku undi tee hitam tebal. suami pakai, isteri pakai, adik pinjam pun … |
+| 17:00 | tempah 100 helai baju event. nampak senang je kan? … yang susah, nak 100 orang setuju benda sama 😂 |
 
 ## Selasa, 29 Dis 2026
 
