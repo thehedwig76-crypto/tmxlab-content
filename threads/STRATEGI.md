@@ -226,3 +226,25 @@ JANGAN salin frasa dia ('ye mat', 'ujian kehidupan', 'kenapa agaknya eh', 'satu 
 | P13 | Aforisme 2 baris | 'X buat orang A. Y buat orang B.' (berdiri sendiri) |
 | P14 | Kerja tersembunyi | 'nampak biasa je kan?' → senarai yang tak nampak → penutup lembut |
 Peraturan: jangan guna pattern sama dua post berturut-turut. Satu post = satu pattern. Topik kekal dunia baju / brand / kilang / custom made.
+
+## Bedah post BRANDING @aiz.9m (20 Dis, 52 post, Sep–Dis 2026) — keutamaan Hasnan
+Angka (like/reply/repost):
+- 'Sebut SATU Malaysian brand yang underrated. Produk bagus, service bagus, tapi tak ramai kenal.' = 2K / 519 / 438 ← paling kuat. Crowdsource: penonton jadi penyumbang, komen penuh nama brand.
+- Pujian + kritik halus logo baru brand sebenar (TYPO: 'overall suka, cuma huruf o terlalu bulat.. aku je ke terlebih tengok?') = 81 / 38.
+- Dialog 2 watak, harga sama ('Logo RM3,000. Mamat 1: gila mahal. Mamat 2: dapat apa?') + analogi kereta = 52 / 12.
+- Percanggahan customer → punchline ('gambar AI tak nak, photographer mahal, output nak premium. Expectation BMW, bajet Perodua') = 50 / 17.
+- 'Customer tak tengok brand melalui logo je. Dia tengok: – cara reply – proposal – staff..' = 36.
+- Soalan kontras ('kedai signboard buruk, menu A4 tapi beratur, kedai sebelah cantik tapi kosong. apa buat orang datang balik?') = 12 like / 20 reply.
+- PALING LEMAH (1–7 like): ceramah abstrak 'rebranding bukan tukar logo', 'brand ialah apa orang nampak berulang kali'.
+Kesimpulan: branding menang bila ada BENDA SEBENAR (nama brand dari penonton, harga RM, watak, situasi kedai) + ruang untuk penonton bercakap. Teori branding kosong = mati.
+Pattern branding TMX LAB (dunia baju):
+- BR1 Crowdsource 'sebut SATU brand baju lokal yang..' (underrated / setia bukan sebab sale / kain paling sedap / packaging / CS).
+- BR2 Dua watak harga sama ('orang A: gila mahal. orang B: kain apa?') → 'harga sama, nampak benda lain'.
+- BR3 Senarai hajat bercanggah → punchline 'harapan butik, bajet pasar malam'.
+- BR4 'customer kenal brand korang melalui: –..' senarai titik sentuh (DM, parcel, saiz, lepas basuh).
+- BR5 Soalan kontras (feed biasa tapi sold out vs photoshoot majalah tapi stok penuh).
+- BR6 Kitaran anak panah (sales slow → design baru → sale → ..).
+- BR7 Premium palsu vs premium sebenar (kotak emas, jahitan senget).
+- BR8 Aforisme 2 baris ('design buat orang follow. kualiti buat orang tag kawan.').
+- BR9 Kritik brand sebenar — HANYA bila ada berita/perubahan sebenar yg disahkan web search; puji dulu, kritik satu detail, tutup 'aku je ke?'. Audit harian boleh guna bila ada isu semasa.
+Penempatan: 40 post branding (topic_tag 'Branding') ganti 16 post tips rumah/basuh 21–31 Dis + 24 post petang Q1 yang bukan branding.
