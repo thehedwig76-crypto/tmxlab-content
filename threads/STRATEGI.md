@@ -187,3 +187,20 @@ Setiap audit harian:
   · 12:30 = ilmu kilang & custom made (silkscreen vs DTF, sulam ikut jumlah jahitan, sublimation, MOQ, size set, grading, tech pack, lab dip, lot kain, QC, lead time, baju korporat/jersi/event, tempahan raya).
   · petang = dunia brand & fashion (identiti brand, drop, produk teras, harga, unboxing, custom made untuk event, fashion lokal).
   · Rabu & Ahad 12:30 = thread perbincangan brand/fashion.
+
+## Audit @aiz.9m (20 Dis) — model 'hybrid' yg Hasnan suka
+Profil: Brand Strategist, ex-CEO GLC, 20+ tahun. 2,793 follower, 191K view terkini; capai 1.0J view dalam 30 hari (16 Okt–14 Nov 2026). Post pinned: perkenalan diri + pengalaman.
+Post paling kuat (like/reply):
+- 'ramai yg masa sekolah tak pandai, tapi bila kerja paling berjaya. kenapa agaknya eh? 🤔' — 10.5K like, 622 reply.
+- 'dulu aku kerja MAS.. "pilot eh?".. ye mat..' (stereotaip + dialog + punchline) — 2K like, 251 reply.
+- 'Millennials vs Gen Z bila stress kat kerja' — 578 like. Isu semasa + soalan moral (adik-beradik, masuk campur vs ambil berat) — 493 like, 93 reply.
+- Lawak dalaman industri: '"bro tolong buat logo sat.. untuk member pun nak charge?"' 96 like 43 reply; 'nak premium, nak siap esok, bajet RM150. ini bukan brief, ini ujian kehidupan 🤣' 43 like.
+- Tips bisnes serius (cash flow, harga, hire attitude) = 9–92 like (bina autoriti, bukan viral). Post English & fakta branding abstrak = paling lemah (3–15 like).
+Formula hybrid:
+1. Pemerhatian hidup orang Malaysia (universal) dilihat dari kanta kerja sendiri → viral.
+2. Lawak dalaman industri dlm format dialog pendek + punchline ('ye mat..', 'ini bukan X, ini Y 🤣').
+3. Soalan terbuka yg semua orang boleh jawab: 'kenapa agaknya eh? 🤔', 'korang jenis mana?'.
+4. Senarai 'dua jenis orang' / 'jenis 1, jenis 2'.
+5. Sekali-sekala tips bisnes yg konkrit (bukan teori abstrak).
+6. Suara peribadi 'aku', emoji 😂🤣🤔, BM santai.
+Dipakai: 60 post slot petang Jan–Mac 2027 (abstrak 'brand bukan logo', dsb.) diganti dgn post hybrid dunia baju/brand/kilang + kehidupan Malaysia (simpanan: 'hybrid ala aiz.9m'). JANGAN tulis pengalaman peribadi Hasnan yg tak berlaku; guna 'kalau kerja kilang baju, mesti pernah kena..' / 'perasan tak..'.

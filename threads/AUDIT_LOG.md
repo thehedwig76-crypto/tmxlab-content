@@ -458,3 +458,7 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 ## 19 Dis 2026 (23:30) — jadual Jan–Mac 2027 ditulis
 - 270 post (3 sehari, 1 Jan–31 Mac). 26 thread perbincangan Rabu & Ahad. Ikut data Insights (25–44, wanita 43%, waktu aktif) dan musim (sekolah, TBC, Ramadan, Raya).
 - Semakan: tiada baris pertama yang sama dengan post lama/simpanan; id unik; ≤500 aksara.
+
+## 20 Dis 2026 (09:30) — audit @aiz.9m + hybrid
+- 44 post @aiz.9m dikaji. Viral datang dari pemerhatian hidup Malaysia + stereotaip + soalan 'kenapa agaknya eh?' (10.5K & 2K like). Post abstrak/English paling lemah.
+- 60 post petang Q1 2027 yang abstrak diganti dgn post hybrid (lawak dalaman kilang/brand, stereotaip, 'dua jenis orang', soalan terbuka). 6 post konkrit (custom made, reunion, uniform, pengapit, tee polos, musim tempahan) dikekalkan.
