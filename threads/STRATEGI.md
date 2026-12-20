@@ -274,3 +274,18 @@ Tahap 3 Kembang (39–49): Zara ~0.3% iklan, collab, Supreme–Barbara Kruger, d
 Tahap 4 Pakar (50–60): Burberry trench WW1, Gap 2010, Tropicana 2009, 4 soalan sebelum rebrand, brand equity, first copy curi reputasi, OEM, architecture, balas kritikan, 5 langkah brand kecil, penutup.
 Dibuang sebab dah pernah post: Uniqlo salah eja (12 Dis), Lacoste logo dada (14 Dis/30 Nov), Muji (20 Dis 12:30), Ralph Lauren tali leher (11 Dis).
 Peraturan soalan di hujung diguna 20 Dis: 43 'setuju?' dibuang supaya maksimum 1 post bersoalan sehari (20 Dis–31 Mac).
+
+## Akaun rujukan struktur (20 Dis) — tiru CARA tulis pasal brand, bukan isi
+Senarai: @aiz.9m (brand strategist, 2.8K follower), @faizrazakdesign (brand designer, 1.8K follower, 118K view), @tuanzury (Virtual CFO / corporate, 1.2K follower, 334K view). Ketiga-tiga dalam satu rangkaian (ConnectdX). Audit harian boleh tambah akaun sejenis bila jumpa (akaun pendidikan brand/bisnes BM, BUKAN akaun jual servis design).
+Struktur baru dari @faizrazakdesign:
+- F1 Perumpamaan berbentuk thread: 'ada satu team lumba, dua driver, kereta sama..' → soalan 'masalah kereta atau driver?' → reply: pengajaran. (kita: 'bayangkan dua kedai baju sebelah-menyebelah..', 9 Jan 17:00)
+- F2 Reaksi pada kejadian brand sebenar (cara kedai balas customer) + satu baris English padu ('Don't fight your customer, but shape them.'). HANYA bila ada kejadian sebenar yg disahkan.
+- F3 Penutup dwibahasa: isi BM, satu ayat English di hujung.
+- F4 Bio terbalik: 'Orang selalu cari saya bila nak rebrand. Jangan klik link bawah ni 👇🏻'.
+Struktur baru dari @tuanzury:
+- Z1 Tajuk HURUF BESAR baris pertama ('KERJA GILA', 'STRATEGY CUKAI', 'BAPAK MAHAL!').
+- Z2 Thread berguna bernombor 1/5 ('BISNES OWNER, APA YG ADA 2027 NI?' = 153 like, 55 repost, 69 share — share/simpan paling tinggi). (kita: 'BRAND OWNER, 5 BENDA NAK SETTLE SEBELUM 2027', 28 Dis 15:00)
+- Z3 'ramai tahu X. ramai tahu Y. tapi ramai tak tahu..' — dedah hubungan tersembunyi. (kita: Padini–Vincci–Seed–Brands Outlet 16 Jan; H&M–COS 30 Jan)
+- Z4 Kes sebenar klien dgn 'bukan nama sebenar' + keputusan tegas — HANYA dgn kes sebenar dari Hasnan.
+- Z5 Kontras 'sebelum ni.. / kali ni..'; Z6 'saya beri contoh:' dgn kira-kira RM; Z7 tutup dgn kata-kata orang terkenal.
+Fakta: Padini (1975), Vincci (1981), Miki (1987), Seed (1990) oleh Yong Pang Chaun — thefinance.sg; Brands Outlet melalui anak syarikat Yee Fong Hung — fifthperson; COS = brand portfolio pertama H&M Group — hmgroup.com.

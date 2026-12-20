@@ -466,3 +466,4 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - 20 Dis (v3): Hasnan nak fokus BRANDING. 52 post branding Aiz dibedah (crowdsource 'sebut SATU brand' = 2K like). 40 post branding baru (BR1–BR9) ganti 16 tips rumah/basuh Dis + 24 post petang Q1.
 - 20 Dis (v4): siri 'brand 0→pakar' 36 post (Isn/Kha/Sab 12:30, 4 Jan–27 Mac), fakta disahkan. Analisis stats.json: reach jatuh sejak 15 Dis (median 116→15), slot 17:00 terbaik, soalan di hujung kurangkan view.
 - 20 Dis 09:40: siri brand 0→pakar dibesarkan ke 60 post, mula 20 Dis 15:00 (13 fakta baru disahkan). 43 'setuju?' dibuang (maks 1 soalan/hari).
+- 20 Dis 09:50: kaji @faizrazakdesign & @tuanzury. 4 post baru ikut struktur mereka (thread 5 benda 28 Dis 15:00, perumpamaan 9 Jan, Padini 16 Jan, H&M–COS 30 Jan). Post 15 Dis 08:30 duplikat: simpan salinan 10:50 pagi (ada like), padam 2 lagi.
