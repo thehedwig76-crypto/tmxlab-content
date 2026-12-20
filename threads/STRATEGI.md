@@ -264,3 +264,13 @@ Semua fakta disahkan web search 20 Dis (Nike/Oregonian & about.nike.com; Lacoste
 - Sebelum 15 Dis, slot terbaik 17:00 (median 245) & 08:30 (163); paling lemah 20:30 (63) & 21:00 (34).
 - Post ilmu 'benda yg orang tak tahu' (combed cotton 855, cotton 30s bukan 30% 581, ketiak kuning 731) = antara top selepas roast 3.8K → sokong siri brand 0→pakar.
 - Post berakhir soalan/'setuju?' median view lebih rendah (46 vs 128) walaupun reply lebih. Peraturan baru: maksimum 1 dari 3 post sehari tutup dgn soalan; selebihnya tutup dgn ayat padu (gaya Aiz).
+
+## KEMASKINI 20 Dis 09:40 — siri "brand 0→pakar" dibesarkan ke 60 post (gantikan versi 36)
+Mula HARI INI 20 Dis 15:00 (#1). Dis: 12:30 pada 21,22,23,24,26,28,29,30. Jan–Mac: 12:30 setiap Isnin/Selasa/Khamis/Sabtu (kecuali 9 Mac = post terima kasih raya). #60 penutup 31 Mac 12:30. Penanda 'brand 0→pakar · n/60'. JANGAN ubah susunan/nombor siri ini dalam audit harian.
+Tahap 0 Kenal (1–10): brand=perangai, logo tak terangkan produk, Nike $35, wordmark dulu baru simbol, H&M (Hennes='milik dia'), brand=janji, ujian tutup logo, Chuck Taylor jurujual, nama pengasas vs rekaan, persona brand.
+Tahap 1 Faham (11–22): positioning, target, harga=mesej, hero product (Dr. Martens 1460 >40% jualan), MyIPO 10 thn, Adidas–Karhu, Dassler, 3 ujian nama, nama inggeris vs melayu, Padini (1971 kilang → 1975 brand), tagline, awareness vs recall.
+Tahap 2 Bina (23–38): identiti visual, Levi's red tab 1936, jahitan kuning Dr. Martens, tapak merah Louboutin, kotak oren Hermès (WW2), Tiffany Blue cap dagangan 1998/'1837 Blue', detail signature, kuiz teka brand, label, hang tag, tone, packaging, warna, brand story, ulangan, crowdsource konsisten.
+Tahap 3 Kembang (39–49): Zara ~0.3% iklan, collab, Supreme–Barbara Kruger, drop, ambassador, extension, lesen Lacoste–Izod, merch vs brand, Patagonia 'Don't Buy This Jacket' 2011, 'est.', rivet Levi's 1873.
+Tahap 4 Pakar (50–60): Burberry trench WW1, Gap 2010, Tropicana 2009, 4 soalan sebelum rebrand, brand equity, first copy curi reputasi, OEM, architecture, balas kritikan, 5 langkah brand kecil, penutup.
+Dibuang sebab dah pernah post: Uniqlo salah eja (12 Dis), Lacoste logo dada (14 Dis/30 Nov), Muji (20 Dis 12:30), Ralph Lauren tali leher (11 Dis).
+Peraturan soalan di hujung diguna 20 Dis: 43 'setuju?' dibuang supaya maksimum 1 post bersoalan sehari (20 Dis–31 Mac).
