@@ -289,3 +289,8 @@ Struktur baru dari @tuanzury:
 - Z4 Kes sebenar klien dgn 'bukan nama sebenar' + keputusan tegas — HANYA dgn kes sebenar dari Hasnan.
 - Z5 Kontras 'sebelum ni.. / kali ni..'; Z6 'saya beri contoh:' dgn kira-kira RM; Z7 tutup dgn kata-kata orang terkenal.
 Fakta: Padini (1975), Vincci (1981), Miki (1987), Seed (1990) oleh Yong Pang Chaun — thefinance.sg; Brands Outlet melalui anak syarikat Yee Fong Hung — fifthperson; COS = brand portfolio pertama H&M Group — hmgroup.com.
+
+## 21 Dis — JANGAN nampak AI (arahan Hasnan)
+- Buang penanda siri 'brand 0→pakar · n/60' dari semua post. Siri dikenal pasti melalui field JSON "siri": "brand0pakar" sahaja, tiada dalam teks. Post penutup tak sebut '60 post'.
+- DILARANG dalam teks post: penanda siri/nombor bahagian, simbol anak panah (→), em dash (—), en dash (–) sebagai bullet atau sambung ayat. Guna titik, koma, '-' biasa, atau baris baru.
+- Jangan label post macam kursus ('tahap', 'bahagian', 'siri', 'kuliah'). Tulis macam orang biasa bersembang.

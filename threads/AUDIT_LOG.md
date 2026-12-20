@@ -489,3 +489,4 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara. Siri brand 0→pakar tak disentuh.
 - **Tertunggak untuk esok**: 31 Dis ada 2 post bersoalan — buang satu (had 5 perubahan dah capai hari ni).
 - Hipotesis: kurangkan roast outfit, tambah roast dunia brand. Ikut peraturan 19 Dis: kalau cubaan tangga 20–22 Dis semua <100, tukar masa cubaan.
+- 21 Dis 07:50: Hasnan tak nak nampak AI. Penanda 'brand 0→pakar · n/60' dibuang dari 59 post akan datang (#1 dah keluar 20 Dis). Anak panah & dash ditukar ke bahasa biasa. Post penutup 31 Mac ditulis semula.
