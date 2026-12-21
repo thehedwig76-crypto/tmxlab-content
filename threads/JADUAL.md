@@ -279,7 +279,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | tee RM29 dengan tee RM129.  hari pertama, orang tak nampak beza. basuhan ke-20, semua orang nampak.  setuju? atau korang… (+1 reply) |
+| 10:30 | RM50 juta dalam 28 jam.  bukan brand fashion. brand ni bermula dari bengkel motor kat perlis, tahun 2013. baju melayu ra… (+2 reply) |
 | 12:30 | logo nike direka oleh seorang pelajar design tahun 1971. bayaran dia? $35.  hari ni logo tu antara yang paling dikenali … |
 | 17:00 | nak baju event yang staff bangga pakai. nak logo sulam. nak kain tak panas. tapi bajet ikut hadiah cabutan bertuah 😅  ha… |
 | 18:30 | customer tak kenal brand baju korang melalui logo je.  dia kenal melalui: - berapa lama korang balas DM - rupa parcel bi… |
@@ -288,7 +288,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | beg kulit mahal dengan tee yang dah pudar  bukan gaya. itu bajet habis kat satu tempat 😅 |
+| 10:30 | hari pertama launch brand baju:  kawan sekolah komen 'support bro'. kawan ofis like. sepupu share kat story.  yang betul… |
 | 12:30 | kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?  sebab simbol kosong tak bermakna apa-apa selagi orang belum kenal na… (+5 reply) |
 | 17:00 | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz.  logo buat orang pandang. fit buat o… |
 | 21:00 | kenapa ada brand baju yang feed IG biasa je, gambar guna phone, model pun owner sendiri.. tapi tiap drop habis?  sedangk… |
@@ -324,7 +324,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | jeans koyak lutut pergi kenduri  bukan streetwear. itu tak baca suasana 😂 |
+| 10:30 | customer: kain apa ni? seller: kain sejuk kak.  customer: saiz M besar mana? seller: ikut badan kak.  customer: bila sam… |
 | 12:30 | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran aku pun prin… (+5 reply) |
 | 15:00 | brand baju yang tiap minggu tukar font, tukar warna, tukar gaya gambar..  macam kawan yang tiap kali jumpa tukar nama. n… |
 | 17:00 | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
@@ -342,7 +342,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | kemeja batik dengan seluar track  bukan santai. itu separuh siap nak pergi majlis 😂 setuju? |
+| 10:30 | ada satu brand baju, tulisan jepun besar kat dada. ramai ingat brand jepun.  sebenarnya british. asal dari cheltenham, e… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
 | 17:00 | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, kain rajut yang ada tekstur kecil2. sebab tu rasa… |
 | 18:30 | ada orang tempah baju, bayar untuk kain dan jahit. ada orang tempah baju, bayar untuk pastikan 300 helai sama saiz, sama… |
@@ -363,7 +363,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | 10:30 | azam 2027 nak nampak lebih kemas?  tak payah beli 20 baju baru. cukup 3 benda: seluar yang fit. satu kasut yang bersih. … |
 | 12:30 | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
 | 15:00 | baju event: logo sponsor 12 biji, nama event, tarikh, hashtag, tagline 😅  lepas event, siapa nak pakai?  baju yang orang… |
-| 17:00 | seluar baggy dengan tee fit  atau seluar slim dengan tee oversized? |
+| 17:00 | esok semua orang ada azam baru.  tapi almari tak pandai tipu. baju yang masih ada tag tu, azam tahun lepas 😂 |
 
 ## Jumaat, 1 Jan 2027
 

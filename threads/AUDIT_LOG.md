@@ -490,3 +490,34 @@ Seterusnya: 27 Dis 10:30 & 17:00 dan 28–31 Dis masih banyak soalan kosong; tam
 - **Tertunggak untuk esok**: 31 Dis ada 2 post bersoalan — buang satu (had 5 perubahan dah capai hari ni).
 - Hipotesis: kurangkan roast outfit, tambah roast dunia brand. Ikut peraturan 19 Dis: kalau cubaan tangga 20–22 Dis semua <100, tukar masa cubaan.
 - 21 Dis 07:50: Hasnan tak nak nampak AI. Penanda 'brand 0→pakar · n/60' dibuang dari 59 post akan datang (#1 dah keluar 20 Dis). Anak panah & dash ditukar ke bahasa biasa. Post penutup 31 Mac ditulis semula.
+
+## 21 Dis 2026 (10:40) — audit harian
+- 30 hari: **24,072** view (semalam 27,142, -3,070). Follower **25** (sama).
+- Sehari: 18 Dis 109 · 19 Dis **87** (dikemas kini dari 24) · 20 Dis **23** (belum penuh, stats diambil 03:34 pagi 21 Dis).
+- **20 Dis ikut view** (umur 10–17 jam): 12:30 thread Muji **36** · 10:30 beratur 3 jam sneakers (cubaan tangga) 9 · 17:00 drop shoulder 7 · 15:00 siri brand #1 3. 0 like, 0 reply orang luar (reply yang dikira = reply sendiri).
+- Purata 7 hari (14–20 Dis, n=26) = 189 (median 19), ditarik oleh 3,878. Ambang meletup 378 → **tiada post meletup**. Tanpa 14–15 Dis: purata 15 (n=20).
+- Slot 16–20 Dis (purata): 12:30 = 20 · 08:30 = 18 · 17:00 = 15 · 10:30 = **10** · 15:00 = 3 (n=1).
+- Tag 16–20 Dis: Behind The Scenes 19 (n=1) · Fashion Threads 16 · Streetwear 16 · Brand Lokal Malaysia 9 (n=1) · Branding 3 (n=1).
+- Thread bercerita dengan brand sebenar (Muji 36, New Era Kadazan 30) kalahkan post pendek (~13) sejak 16 Dis. Sampel kecil, view thread mungkin termasuk kesan reply.
+- Siri brand: baru 1 post ada data (3 view). Terlalu awal untuk dinilai.
+- skipped_late: tiada baru (terakhir 3 post 15 Dis). 21 Dis 10:30 keluar tepat masa.
+- **Kalah 3 hari berturut**: slot 10:30 roast outfit, 18–20 Dis = 5/11/9.
+- **Isu semasa (disahkan)**: ESR Motor, bengkel 2013 di Perlis, koleksi baju Melayu pertama dilaporkan RM50 juta dalam 28 jam; zakat RM10 juta 18 Dis (BuzzKini, BeautifulNara). Zakat tak disebut dalam post, sudut brand sahaja.
+
+**Apa diubah** (5, lama dlm simpanan.json tanda 'audit 2026-12-21'):
+- 22 Dis 10:30: tee RM29 vs RM129 → isu ESR, 'yang orang dah pegang lama, kepercayaan' + 2 reply (cubaan tangga #3, isu semasa).
+- 23 Dis 10:30: beg kulit + tee pudar → hari pertama launch, kawan 'support bro' tapi yang beli orang tak kenal (P8).
+- 27 Dis 10:30: jeans koyak kenduri → dialog customer/seller 'kain sejuk kak'.
+- 29 Dis 10:30: kemeja batik + seluar track → cerita Superdry, tulisan Jepun dari mesin terjemah + 2 reply (fakta: Wikipedia Superdry).
+- 31 Dis 17:00: baggy vs slim (soalan ke-2 hari tu) → 'almari tak pandai tipu'.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada simbol AI dalam post akan datang. Siri brand tak disentuh.
+
+**Masalah jumpa dalam siri brand (TAK diubah sebab dilarang, perlu izin Hasnan)**: reply lama dari post lain masih melekat.
+- 23 Dis 12:30 (Nike wordmark) ada 5 reply pasal collab Pestle & Mortar / F&B.
+- 30 Dis 12:30 (nama brand) ada 5 reply pasal produce baju raya.
+- 31 Mac 12:30 (penutup) reply pertama pasal 'beli kurang, saiz betul', macam tak kena.
+Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
+
+**Untuk esok**: 23 Dis & 30 Dis ada 2 post bersoalan (siri/thread reply + 21:00). Banyak hari Jan–Mac pun masih lebih 1 soalan, kemas sedikit demi sedikit ikut had 5 sehari.
+**Hipotesis**: cerita brand sebenar + isu semasa di 10:30 lawan roast outfit. Kalau 22 Dis pun <100, tukar masa cubaan (peraturan 19 Dis).
+**Tertunggak dari Hasnan**: semak Settings > Account > Account status. Edaran rendah sejak 15 Dis kena semua format, jadi sebab kemungkinan besar bukan kandungan.
