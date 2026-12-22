@@ -318,7 +318,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | 10:30 | jersi bola ratus-ratus ringgit, beli tiap musim tanpa fikir panjang.  tee kosong RM50, fikir 3 hari, last2 tak beli 😂  k… |
 | 12:30 | brand tu sebenarnya janji.  'baju ni takkan kecut.' 'saiz ikut carta.' 'siap dalam 2 minggu.'  setiap kali janji ditepat… |
 | 15:00 | sales baju slow, ramai terus nak tukar logo.  padahal mungkin: - saiz tak konsisten - kain lain dari batch lepas - balas… |
-| 17:00 | kain tebal tak semestinya panas  bergantung pada jenis kapas dan tenunan dia |
+| 17:00 | tee RM89 dari brand lokal.  orang A: mahal gila. pasar malam RM20 dapat tiga. orang B: kain berapa gsm? bahu ada tape ta… |
 
 ## Ahad, 27 Dis 2026
 
@@ -327,7 +327,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | 10:30 | customer: kain apa ni? seller: kain sejuk kak.  customer: saiz M besar mana? seller: ikut badan kak.  customer: bila sam… |
 | 12:30 | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran aku pun prin… (+5 reply) |
 | 15:00 | brand baju yang tiap minggu tukar font, tukar warna, tukar gaya gambar..  macam kawan yang tiap kali jumpa tukar nama. n… |
-| 17:00 | almari dah penuh  tapi rasa takde baju nak pakai. kenapa ye |
+| 17:00 | ramai membesar pakai kasut sekolah Bata. ramai juga ingat Bata ni brand malaysia.  sebenarnya Bata lahir tahun 1894 di Z… |
 
 ## Isnin, 28 Dis 2026
 
@@ -344,14 +344,14 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | ada satu brand baju, tulisan jepun besar kat dada. ramai ingat brand jepun.  sebenarnya british. asal dari cheltenham, e… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
-| 17:00 | polo tu bukan nama kain  itu nama gaya baju. kain dia selalunya pique, kain rajut yang ada tekstur kecil2. sebab tu rasa… |
+| 17:00 | cuba satu benda.  sebut SATU brand baju lokal yang korang beli ulang, bukan sebab sale.  beli sekali, pakai, basuh berka… |
 | 18:30 | ada orang tempah baju, bayar untuk kain dan jahit. ada orang tempah baju, bayar untuk pastikan 300 helai sama saiz, sama… |
 
 ## Rabu, 30 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 10:30 | outfit serba putih dengan kasut yang dah berlumpur  satu benda kotor, satu outfit jatuh. |
+| 10:30 | 12 orang beli kasut hari pertama kedai dibuka. kedai pulak tak cukup duit baki.  owner suruh semua bawa balik kasut dulu… (+2 reply) |
 | 12:30 | dua cara bagi nama brand:  nama orang: lacoste, adidas (adi dassler), ralph lauren. nama rekaan: zara, muji, H&M.  nama … (+5 reply) |
 | 17:00 | orang tak ingat caption korang. orang ingat baju korang lepas basuh kali ke-10. |
 | 21:00 | sekarang kedai kopi, band, podcast, influencer.. semua ada merch sendiri.  baju dah jadi papan iklan yang orang sanggup … |

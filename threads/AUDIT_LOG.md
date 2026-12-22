@@ -521,3 +521,25 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 **Untuk esok**: 23 Dis & 30 Dis ada 2 post bersoalan (siri/thread reply + 21:00). Banyak hari Jan–Mac pun masih lebih 1 soalan, kemas sedikit demi sedikit ikut had 5 sehari.
 **Hipotesis**: cerita brand sebenar + isu semasa di 10:30 lawan roast outfit. Kalau 22 Dis pun <100, tukar masa cubaan (peraturan 19 Dis).
 **Tertunggak dari Hasnan**: semak Settings > Account > Account status. Edaran rendah sejak 15 Dis kena semua format, jadi sebab kemungkinan besar bukan kandungan.
+
+## 22 Dis 2026 (10:40) — audit harian
+- 30 hari: **23,677** view (semalam 24,072, -395). Follower **25** (sama).
+- Sehari: 19 Dis 87 · 20 Dis **73** (dikemas kini dari 23) · 21 Dis **59** (stats diambil 06:43 pagi 22 Dis).
+- **21 Dis ikut view**: 15:00 crowdsource 'sebut SATU brand baju malaysia yang kualiti lebih tinggi dari nama dia' **36** · 12:30 siri brand (logo tak perlu tunjuk produk) 14 · 17:00 seluar terlalu panjang 11 · 10:30 telefon RM3,000 vs seluar RM150 10. 0 like, 0 reply orang luar.
+- Purata 7 hari (15–21 Dis, n=25) = 16.6 (median 12). Ambang meletup 33 → **crowdsource BR1 21 Dis 15:00 (36) meletup kecil**, dan thread Muji 20 Dis 12:30 kini 37. Dua-dua format paling kuat minggu ni: penonton sebut nama brand / cerita brand sebenar.
+- Slot 16–21 Dis (purata): 12:30 = 19 · 15:00 = 21 (n=2) · 17:00 = 15 · 10:30 = **10** (paling lemah 6 hari berturut).
+- Tag 16–21 Dis: Branding 19 (n=3) · Behind The Scenes 19 (n=1) · Fashion Threads 15 · Streetwear 16 · Brand Lokal Malaysia 10 (n=1).
+- Siri brand: 20 Dis 6, 21 Dis 14. Masih kecil, belum dinilai.
+- skipped_late: tiada baru (terakhir 3 post 15 Dis). 22 Dis 10:30 (ESR) keluar 10:37 tepat masa, belum ada data.
+- **Kalah 3 hari berturut**: roast outfit pendek (Fashion Threads) di 10:30 & 17:00 (19–21 Dis: 8–19 view); fakta kain pendek tanpa sudut brand juga lemah.
+
+**Apa diubah** (5, lama dlm simpanan.json tanda 'audit 2026-12-22'):
+- 26 Dis 17:00: 'kain tebal tak semestinya panas' (fakta kain hambar) → BR2 dua watak harga sama 'tee RM89, orang A vs orang B' (Branding).
+- 27 Dis 17:00: 'almari dah penuh.. kenapa ye' (ulang tema 31 Dis, bersoalan) → cerita brand sebenar: Bata lahir 1894 di Zlín, masuk Malaysia 1930 (fakta: Wikipedia Bata Corporation, Business Today 29 Sep 2025).
+- 29 Dis 17:00: 'polo bukan nama kain' → BR1 crowdsource 'sebut SATU brand baju lokal yang korang beli ulang, bukan sebab sale' (ulang format yang meletup 21 Dis, hari tanpa soalan).
+- 30 Dis 10:30: roast 'outfit serba putih, kasut berlumpur' → cubaan tangga cerita Vans hari pertama 1966 (12 pelanggan, tiada duit baki, semua datang balik bayar) + 2 reply (fakta: surfertoday 'The short story of Vans').
+- 30 Dis 21:00: buang soalan penutup (hari tu dah ada soalan siri 12:30) → tutup ayat padu.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dalam post akan datang. Siri brand tak disentuh.
+
+**Hipotesis**: format 'penonton sebut nama brand' + cerita brand sebenar (Muji, Bata, Vans) tarik view lebih dari roast outfit. Kalau cubaan 10:30 ESR 22 Dis pun <100, audit esok tukar SATU pemboleh ubah: pindah cubaan tangga ke slot 15:00/puncak.
+**Masih perlu izin Hasnan**: reply lama yang salah melekat pada post siri 23 Dis 12:30 (5 reply collab F&B) & 30 Dis 12:30 (5 reply baju raya). 23 Dis keluar esok.
