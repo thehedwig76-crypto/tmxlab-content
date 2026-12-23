@@ -543,3 +543,27 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: format 'penonton sebut nama brand' + cerita brand sebenar (Muji, Bata, Vans) tarik view lebih dari roast outfit. Kalau cubaan 10:30 ESR 22 Dis pun <100, audit esok tukar SATU pemboleh ubah: pindah cubaan tangga ke slot 15:00/puncak.
 **Masih perlu izin Hasnan**: reply lama yang salah melekat pada post siri 23 Dis 12:30 (5 reply collab F&B) & 30 Dis 12:30 (5 reply baju raya). 23 Dis keluar esok.
+
+## 23 Dis 2026 (10:40) — audit harian
+- 30 hari: **23,622** view (semalam 23,677, -55). Follower **25** (sama).
+- Sehari: 20 Dis 73 · 21 Dis **168** (dikemas kini dari 59) · 22 Dis **27** (belum penuh, stats diambil 05:00 pagi 23 Dis).
+- **22 Dis ikut view**: 12:30 siri brand 'logo nike direka oleh seorang pelajar design tahun 1971' **54** · 10:30 ESR 'RM50 juta dalam 28 jam' (cubaan tangga) **38** · 17:00 senarai hajat baju event 6 · 18:30 'customer tak kenal brand melalui logo je' 2 (baru 8 jam). 0 like, 0 reply orang luar.
+- Purata 7 hari (16–22 Dis, n=28) = 17.5 (median 12.5). Ambang meletup 35 → **meletup: siri Nike 54 (rekod minggu ni) & ESR 38**.
+- Slot 16–22 Dis (purata): 12:30 = 24 · 15:00 = 24 (n=2) · 10:30 = 14 · 17:00 = 14 · 18:30 = 2 (n=1).
+- Tag 16–22 Dis: Branding 21 (n=6) · Fashion Threads 17 · Streetwear 16 · Behind The Scenes 19 (n=1).
+- Siri brand: 20 Dis 6 · 21 Dis 15 · 22 Dis **54**. Siri naik bila ada nama brand + tahun + fakta mengejut.
+- skipped_late: tiada baru (terakhir 3 post 15 Dis). 23 Dis 10:30 keluar 10:37.
+- Corak menang minggu ni: cerita brand SEBENAR dengan tahun/angka (Nike 54, ESR 38, Muji 37) & crowdsource sebut nama brand (38). Kalah: roast outfit pendek & senarai branding abstrak tanpa nama brand (2–12).
+- **Kalah 3 hari berturut**: roast outfit pendek (Fashion Threads) 17:00 20–21 Dis (8, 12) + abstrak branding 22 Dis (6, 2).
+- Isu semasa: carian web tak jumpa berita brand baju lokal baru yang panas dalam 48 jam.
+
+**Apa diubah** (5, lama dlm simpanan.json tanda 'audit 2026-12-23'):
+- 23 Dis 17:00: roast 'tee takde logo tapi fit ngam' → cerita nama ASICS (anima sana in corpore sano, Onitsuka 1949, gabung 1977). Fakta: asics.com/my 'founder story and history'.
+- 24 Dis 15:00: 'kitaran brand kecil' (abstrak) → BR1 crowdsource 'sebut SATU brand lokal yang korang berani beli online tanpa cuba' (format meletup 21 Dis 15:00, hari tanpa soalan).
+- 25 Dis 10:30: 'baju sedondon satu family' (topik keluarga, dilarang) → cerita nama The North Face (sisi gunung paling sejuk, 1966 San Francisco). Fakta: thenorthface.com company background.
+- 31 Dis 10:30: 'azam 2027.. setuju?' → Fred Perry, juara Wimbledon 3 kali, polo laurel 1952 (cubaan tangga). Fakta: Yahoo Style 'Look to your laurels: 70 years of the Fred Perry polo'.
+- 2 Jan 17:00: buang soalan 'tee tebal atau nipis?' (hari tu 2 soalan) → tutup 'angka gsm cuma bagi tahu berat. tangan yang bagi tahu sedap atau tak.'
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dalam post akan datang. Siri brand tak disentuh.
+
+**Hipotesis**: 10:30 & 17:00 jadi cerita brand sebenar (nama + tahun di baris pertama). Kalau ASICS/North Face/Fred Perry naik >35, tukar lagi roast pendek Jan ke format ni.
+**Tertunggak**: masih ~36 hari Jan–Mac ada 2+ post bersoalan, kemas 1–2 sehari. Reply salah (5 reply collab F&B) masih melekat pada post siri 23 Dis 12:30 Nike, keluar hari ni; 30 Dis 12:30 (5 reply baju raya) perlu izin Hasnan.

@@ -290,7 +290,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | hari pertama launch brand baju:  kawan sekolah komen 'support bro'. kawan ofis like. sepupu share kat story.  yang betul… |
 | 12:30 | kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?  sebab simbol kosong tak bermakna apa-apa selagi orang belum kenal na… (+5 reply) |
-| 17:00 | tee takde logo tapi fit ngam kat badan  menang atas tee logo besar yang salah saiz.  logo buat orang pandang. fit buat o… |
+| 17:00 | asics tu bukan nama orang. bukan nama bandar.  dia singkatan ayat latin: anima sana in corpore sano. maksudnya 'minda si… |
 | 21:00 | kenapa ada brand baju yang feed IG biasa je, gambar guna phone, model pun owner sendiri.. tapi tiap drop habis?  sedangk… |
 
 ## Khamis, 24 Dis 2026
@@ -299,14 +299,14 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | 2 jam edit satu gambar untuk feed. 2 hari baru balas DM customer tanya saiz.  brand baju zaman sekarang rajin cantikkan … |
 | 12:30 | nama H&M tu ada cerita.  tahun 1947, kedai pertama dia di sweden cuma jual baju perempuan. nama dia 'hennes', maksudnya … |
-| 15:00 | kitaran yang ramai brand baju kecil terperangkap:  sales slow, buat design baru. design baru tak laku, buat sale. sale h… |
+| 15:00 | jom bagi kredit sikit.  sebut SATU brand baju lokal yang korang berani beli online tanpa cuba dulu.  saiz tepat. kain sa… |
 | 17:00 | nak brand baju nampak premium?  kotak hitam. tulisan emas. reben. buka.. jahitan leher senget 😅  premium bukan kat bungk… |
 
 ## Jumaat, 25 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju sedondon satu family  yang susah bukan cari warna. yang susah tu nak pujuk ayah pakai 😂 |
+| 10:30 | the north face. nama yang ramai kenal pada jaket.  tapi nama tu sebenarnya merujuk pada sisi gunung yang paling sejuk, p… |
 | 12:30 | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
 | 15:00 | soalan untuk owner brand baju:  kalau customer beli sebab 50% off, dia suka brand korang.. atau suka harga?  bila sale s… |
 | 17:00 | dulu orang tanya 'brand apa ni?' sekarang orang tanya 'brand ni siapa punya?'  customer hari ni bukan beli baju je. dia … |
@@ -360,7 +360,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | azam 2027 nak nampak lebih kemas?  tak payah beli 20 baju baru. cukup 3 benda: seluar yang fit. satu kasut yang bersih. … |
+| 10:30 | juara wimbledon tiga kali. lepas tu dia buat baju polo.  nama dia fred perry. tahun 1952, polo dengan logo daun laurel m… |
 | 12:30 | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
 | 15:00 | baju event: logo sponsor 12 biji, nama event, tarikh, hashtag, tagline 😅  lepas event, siapa nak pakai?  baju yang orang… |
 | 17:00 | esok semua orang ada azam baru.  tapi almari tak pandai tipu. baju yang masih ada tag tu, azam tahun lepas 😂 |
