@@ -593,3 +593,4 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 - 25 Dis 23:25: Hasnan semak Profile status: 'Your profile meets all of our guidelines' — tiada post dibuang, TIADA 'content lowered in feed', tiada fungsi disekat. Kejatuhan view sejak 15 Dis BUKAN hukuman; punca = momentum post viral 12–14 Dis habis + kandungan terlalu mengajar. Tak perlu minta Hasnan semak status lagi.
 - 25 Dis 23:35: jadual disusun semula ikut data slot. 96 post 10:30→08:30; petang Jan–Mac → 17:00 (Selasa 18:30); Ramadan petang → 22:00. Slot 21:00 & 10:30 dibuang (paling lemah).
 - 25 Dis 23:35: 27 Dis 15:00 diganti dgn ayat Hasnan sendiri (bulan 12 sekolah, bulan 2 puasa, bulan 3 raya, ekonomi slow). Gaya ayat Hasnan = rujukan 'nampak manusia'.
+- 25 Dis 23:45: tema ekonomi slow/survive bisnes ditambah (11, 18, 25 Jan 17:00). Kalendar trend Jan–Mac & threads/TREND.md dibuat. Radar trend mingguan (Ahad malam) dicipta.

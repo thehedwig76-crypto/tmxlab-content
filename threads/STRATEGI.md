@@ -316,3 +316,15 @@ Data slot sebelum 15 Dis (median view): 17:00 = 245 · 08:30 = 163 · 12:30 = 13
 - Ramadan (8 Feb–8 Mac): petang → 22:00 (lepas terawih; 17:00 orang sibuk siap berbuka).
 - Susunan jenis: 08:30 = ringan/lawak/borak semasa · 12:30 = cerita asal brand / ilmu (orang baca masa rehat) · petang = perangai baju / soalan (satu soalan sehari je).
 Backup posting: :36 pada 8,12,18,22 · :06 pada 15,17,21 · :52 pada 9,12,17,19.
+
+## 25 Dis — BACA TREND & FOKUS (arahan Hasnan)
+Prinsip: setiap bulan ada satu tema besar yang semua orang tengah rasa. Kenal pasti, fokus konten ke situ, dan alert Hasnan bila ada trend besar.
+Isyarat dari Hasnan (JANGAN tulis dalam post): sales bisnes pakaian perlahan 3 bulan (Okt–Dis 2026). Maksudnya owner bisnes kecil tengah rasa tekanan sama, jadi tema 'ekonomi slow / survive bisnes' ialah topik yang dekat dengan penonton 25–44 thn.
+KALENDAR TREND Jan–Mac 2027 (tarikh disemak):
+- Disember: sale hujung tahun, cuti sekolah, beli barang sekolah, ekonomi slow, azam tahun baru.
+- Januari: sekolah buka 4 Jan, belanja sekolah, gaji januari panjang, bisnes perlahan awal tahun, owner bisnes survive.
+- Februari: Tahun Baru Cina 6–7 Feb, Ramadan mula ~8 Feb, bazar ramadan, tempahan baju raya, duit raya, bajet raya ketat.
+- Mac: Raya ~9–10 Mac, balik kampung, baju raya sedondon, raya sakan vs raya jimat, 'barai' lepas raya (duit habis, sales slump).
+- Sepanjang masa: harga barang naik, sales slow, cara survive bisnes & family.
+Cara: ayat borak biasa, kongsi rasa yang sama, tanya cara orang handle. JANGAN beri nasihat kewangan spesifik, JANGAN sebut TMX Factory, JANGAN mengeluh berlebihan.
+Radar trend mingguan: tugas setiap Ahad malam imbas trend Malaysia & dunia, kemas kini threads/TREND.md, laras post 7 hari depan (maks 10), dan alert Hasnan.
