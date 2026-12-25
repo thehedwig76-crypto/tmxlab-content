@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slot 15:00 tambahan. Panduan: `STRATEGI.md`.
+Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Panduan: `STRATEGI.md`, trend: `TREND.md`.
 
 
 ## Isnin, 23 Nov 2026
@@ -326,7 +326,7 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 |---|---|
 | 08:30 | cuti sekolah tinggal seminggu je lagi.  mak ayah: lega. budak2: tak sedia. kedai buku: tengah kira untung 😂 |
 | 12:30 | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran aku pun prin… (+5 reply) |
-| 15:00 | harga barang sekolah sekarang..  beg, kasut, baju, seluar, buku. sorang anak pun dah ratus-ratus.  yang anak 4, 5 orang … |
+| 15:00 | dah beberapa bulan ekonomi rasa slow.  bulan 1 anak masuk sekolah. bulan 2 puasa. bulan 3 raya.  korang terasa tak beban… (+2 reply) |
 | 17:00 | ramai membesar pakai kasut sekolah Bata. ramai juga ingat Bata ni brand malaysia.  sebenarnya Bata lahir tahun 1894 di Z… |
 
 ## Isnin, 28 Dis 2026
@@ -401,7 +401,7 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 
 | Masa | Post |
 |---|---|
-| 08:30 | isnin dah lepas. selasa ni baru rasa 'eh betul ke cuti dah habis' 😂 |
+| 08:30 | minggu pertama sekolah.  beg budak sekarang semua ada brand. kasut pun ada brand. zaman kita dulu beg je, takde siapa ta… |
 | 12:30 | nak tanya mak ayah.  baju sekolah beli saiz tepat, atau besar sikit 'boleh pakai 2 tahun'? |
 | 18:30 | baju sekolah sekarang ada yang tulis anti-bau, anti-kedut, cepat kering.  zaman dulu? baju putih, peluntur, dan doa 😂 |
 
@@ -411,13 +411,13 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 |---|---|
 | 08:30 | januari ni bulan paling panjang dalam setahun.  gaji desember dah lama habis. hujung bulan rasa jauh gila 😭 |
 | 12:30 | cikgu-cikgu minggu ni pun tengah penat.  kelas baru, buku rekod, 40 nama budak nak hafal.  kalau anak balik cerita cikgu… |
-| 17:00 | carian google paling top malaysia 2026 ada 'rembayung'.  siapa dah pergi? berbaloi ke beratur? |
+| 17:00 | carian google paling top malaysia 2026 ada 'rembayung'.  kedai makan yang orang sanggup beratur, sanggup tunggu lama. bi… |
 
 ## Khamis, 7 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 08:30 | mamak lewat malam pun masuk senarai carian paling banyak 2026.  memang orang malaysia. teh tarik pukul 2 pagi tu dah mac… |
+| 08:30 | mamak lewat malam pun masuk carian paling banyak 2026.  perasan tak, orang jarang sebut nama kedai. 'jom mamak' je. samp… |
 | 12:30 | hujan petang sekarang dah macam ada jadual.  pukul 4 mesti turun. baju kat ampaian, motor kat luar, kasut putih.. semua … |
 | 17:00 | kawan2 ofis pakai apa minggu pertama kerja tahun ni?  baju baru, atau baju 'janji selesa' yang sama macam tahun lepas? |
 
@@ -451,7 +451,7 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 |---|---|
 | 08:30 | outfit semua hitam, tapi hitam dia 3 warna lain  hitam pudar, hitam baru, hitam kebiruan. orang perasan. |
 | 12:30 | ramai buka brand baju, buat logo, cetak 500 helai.. tapi tak daftar cap dagangan.  kat malaysia, daftar dengan MyIPO. bi… |
-| 17:00 | baju berbebola kecil kat bawah lengan  itu 'pilling'. serat pendek bergesel sampai bergulung. korang buang ke biar je? |
+| 17:00 | awal tahun ni ramai owner bisnes kecil senyap je.  bukan malas post. sales memang perlahan. orang tengah tahan duit untu… |
 
 ## Selasa, 12 Jan 2027
 
@@ -507,7 +507,7 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 |---|---|
 | 08:30 | collab dengan influencer, tapi stok tak cukup  viral sehari, komen 'sold out' seminggu 😂 pernah jumpa? |
 | 12:30 | kenapa ramai brand baju lokal letak nama inggeris eh?  rasa lebih mahal ke? nak senang jual luar negara?  korang lebih p… |
-| 17:00 | brand yang betul-betul yakin, logo dia kecil. brand yang belum yakin, logo dia penuh satu dada 😂  tak semua. tapi korang… |
+| 17:00 | bisnes slow ni, cara orang handle lain-lain.  ada yang potong kos. ada yang tambah promosi. ada yang diam, tunggu musim … |
 
 ## Selasa, 19 Jan 2027
 
@@ -563,7 +563,7 @@ Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ramadan 22:00). Dis 26–31 ada slo
 |---|---|
 | 08:30 | kemeja slim fit, butang kat perut dah tegang  bukan salah kemeja. masa untuk naik satu saiz 😅 |
 | 12:30 | identiti visual tu bukan logo je.  warna. font. gaya gambar. cara lipat baju dalam parcel. bunyi caption.  bila semua ni… |
-| 17:00 | kenapa brand pakaian lokal ramai yang start dengan tee?  modal kecil, saiz senang, semua orang pakai. tapi sebab tu juga… |
+| 17:00 | gaji januari dah masuk ke belum? 😂  lepas ni dua minggu je, dah mula fikir duit raya dengan baju raya pulak. |
 
 ## Selasa, 26 Jan 2027
 

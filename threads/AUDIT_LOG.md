@@ -594,3 +594,4 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 - 25 Dis 23:35: jadual disusun semula ikut data slot. 96 post 10:30→08:30; petang Jan–Mac → 17:00 (Selasa 18:30); Ramadan petang → 22:00. Slot 21:00 & 10:30 dibuang (paling lemah).
 - 25 Dis 23:35: 27 Dis 15:00 diganti dgn ayat Hasnan sendiri (bulan 12 sekolah, bulan 2 puasa, bulan 3 raya, ekonomi slow). Gaya ayat Hasnan = rujukan 'nampak manusia'.
 - 25 Dis 23:45: tema ekonomi slow/survive bisnes ditambah (11, 18, 25 Jan 17:00). Kalendar trend Jan–Mac & threads/TREND.md dibuat. Radar trend mingguan (Ahad malam) dicipta.
+- 25 Dis 23:45: peraturan teras 'trend = pintu, branding = rumah'. 5, 6, 7 Jan diikat balik ke branding (beg sekolah ada brand, rembayung, 'jom mamak').

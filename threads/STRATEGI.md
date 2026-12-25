@@ -328,3 +328,9 @@ KALENDAR TREND Jan–Mac 2027 (tarikh disemak):
 - Sepanjang masa: harga barang naik, sales slow, cara survive bisnes & family.
 Cara: ayat borak biasa, kongsi rasa yang sama, tanya cara orang handle. JANGAN beri nasihat kewangan spesifik, JANGAN sebut TMX Factory, JANGAN mengeluh berlebihan.
 Radar trend mingguan: tugas setiap Ahad malam imbas trend Malaysia & dunia, kemas kini threads/TREND.md, laras post 7 hari depan (maks 10), dan alert Hasnan.
+
+## 25 Dis 23:45 — PERATURAN TERAS (Hasnan): TREND = PINTU, BRANDING = RUMAH
+- Sentiasa tengok data trend (stats.json + web search), tapi JANGAN lari dari branding.
+- Topik trending dipakai sebagai cangkuk; isi/penutup mesti sentuh brand, baju, fesyen atau bisnes bila boleh (cth: Rembayung → nama yang orang sanggup tunggu; 'jom mamak' → kategori jadi brand; beg sekolah semua ada brand).
+- Campuran sehari (3 post): sekurang-kurangnya 2 post sentuh branding/brand/baju. Post trend tulen (tiada kaitan brand langsung) maks 1 sehari.
+- Cerita asal nama brand sebenar kekal format teras (12:30).
