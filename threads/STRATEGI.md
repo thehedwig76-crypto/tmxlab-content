@@ -307,3 +307,12 @@ SEMAK "NAMPAK AI" sebelum simpan setiap post (WAJIB):
 - BOLEH & GALAK: singkatan biasa (yg, x, mmg, je, la, kot, tu, ni), '..', reaksi (haih, aduh, serius), ayat tak sempurna, panjang pendek tak sama, emoji 0–1.
 - Uji: kalau ayat tu boleh keluar dari mulut kawan kat mamak, OK. Kalau bunyi macam slaid seminar, tulis semula.
 Dibuat 25 Dis: 43 post 26 Dis–10 Jan ditulis semula (topik borak), 8 cerita brand dikekalkan tapi penutup hikmat dibuang, 26 tajuk Jan–Mac yang ada ≥2 tanda AI ditulis semula, 17 'setuju?' dibuang. Baki: 10:30 roast Jan–Mac masih ada penutup hikmat (cth 'itu bukan percaya. itu berjudi.') — audit harian kemaskan sikit-sikit.
+
+## 25 Dis 23:30 — JADUAL BARU (susun ikut data, atas permintaan Hasnan)
+Data slot sebelum 15 Dis (median view): 17:00 = 245 · 08:30 = 163 · 12:30 = 131 · 10:30 = 79 · 20:30 = 63 · 21:00 = 34. Slot 10:30 & 21:00 paling lemah, jadi dibuang.
+- Mulai 26 Dis: semua 10:30 → 08:30 (orang scroll pagi sebelum/awal kerja).
+- Dis (26–31): 08:30 · 12:30 · 15:00/17:00 (4 sehari kekal).
+- Jan–Mac: 08:30 · 12:30 · 17:00 setiap hari, KECUALI Selasa petang 18:30 (Insights: Selasa aktif 5–8pm).
+- Ramadan (8 Feb–8 Mac): petang → 22:00 (lepas terawih; 17:00 orang sibuk siap berbuka).
+- Susunan jenis: 08:30 = ringan/lawak/borak semasa · 12:30 = cerita asal brand / ilmu (orang baca masa rehat) · petang = perangai baju / soalan (satu soalan sehari je).
+Backup posting: :36 pada 8,12,18,22 · :06 pada 15,17,21 · :52 pada 9,12,17,19.
