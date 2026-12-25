@@ -1,6 +1,6 @@
 # Jadual Threads @tmxlab
 
-Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 12:30 Isn/Sel/Kha/Sab sampai 31 Mac. 10:30 roast · petang branding & pattern · Rab/Ahd 12:30 diskusi. Panduan: `STRATEGI.md`.
+Topik borak semasa + perangai orang dgn baju + cerita asal nama brand. Tulisan MESTI nampak manusia (lihat STRATEGI.md, 25 Dis).
 
 
 ## Isnin, 23 Nov 2026
@@ -315,28 +315,28 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | jersi bola ratus-ratus ringgit, beli tiap musim tanpa fikir panjang.  tee kosong RM50, fikir 3 hari, last2 tak beli 😂  k… |
-| 12:30 | brand tu sebenarnya janji.  'baju ni takkan kecut.' 'saiz ikut carta.' 'siap dalam 2 minggu.'  setiap kali janji ditepat… |
+| 10:30 | semalam krismas, bulan depan tahun baru cina, bulan 3 raya.  malaysia je boleh makan kek, limau mandarin dengan rendang … |
+| 12:30 | kalau ada 'wrapped' untuk baju macam spotify..  aku rasa ramai punya top 1 sama. tee hitam yang sama, pakai 200 kali tah… |
 | 15:00 | hush puppies. nama kasut yang ramai kenal dengan logo anjing tu.  tahun 1958, sales manager dia makan malam kat rumah cu… |
-| 17:00 | tee RM89 dari brand lokal.  orang A: mahal gila. pasar malam RM20 dapat tiga. orang B: kain berapa gsm? bahu ada tape ta… |
+| 17:00 | sale hujung tahun. masuk troli 7 barang. checkout 1.  selebihnya 'simpan dulu, nanti fikir'. sampai tahun depan pun tak … |
 
 ## Ahad, 27 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 10:30 | customer: kain apa ni? seller: kain sejuk kak.  customer: saiz M besar mana? seller: ikut badan kak.  customer: bila sam… |
+| 10:30 | cuti sekolah tinggal seminggu je lagi.  mak ayah: lega. budak2: tak sedia. kedai buku: tengah kira untung 😂 |
 | 12:30 | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran aku pun prin… (+5 reply) |
-| 15:00 | brand baju yang tiap minggu tukar font, tukar warna, tukar gaya gambar..  macam kawan yang tiap kali jumpa tukar nama. n… |
+| 15:00 | harga barang sekolah sekarang..  beg, kasut, baju, seluar, buku. sorang anak pun dah ratus-ratus.  yang anak 4, 5 orang … |
 | 17:00 | ramai membesar pakai kasut sekolah Bata. ramai juga ingat Bata ni brand malaysia.  sebenarnya Bata lahir tahun 1894 di Z… |
 
 ## Isnin, 28 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 10:30 | kamus brand baju yang customer dah hafal:  'limited edition' = stok tak habis, so tak restock 'coming soon' = sampel bel… |
-| 12:30 | ujian brand paling mudah:  tutup logo. tengok baju je. boleh teka brand apa?  kalau boleh, brand tu dah ada identiti. se… |
+| 10:30 | budak2 sekarang ingat semua baju datang dari shopee 😂  tak terfikir pun ada orang potong kain, jahit, lipat satu-satu se… |
+| 12:30 | beli kasut sekolah anak saiz besar sikit sebab 'nanti dia membesar'.  bulan 6 kasut masih longgar. hujung tahun dah koya… |
 | 15:00 | BRAND OWNER, 5 BENDA NAK SETTLE SEBELUM 2027  bukan design baru. benda asas yang ramai tangguh.  1. daftar cap dagangan … (+4 reply) |
-| 17:00 | tempah 100 helai baju event. nampak senang je kan?  pilih warna. hantar logo. siap.  yang tak nampak: - kumpul saiz 100 … |
+| 17:00 | ada orang tiap hujung tahun mesti cakap 'tahun depan aku nak berubah'.  ada orang terus buat je, tak umum apa-apa.  kora… |
 
 ## Selasa, 29 Dis 2026
 
@@ -344,106 +344,106 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | ada satu brand baju, tulisan jepun besar kat dada. ramai ingat brand jepun.  sebenarnya british. asal dari cheltenham, e… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
-| 17:00 | cuba satu benda.  sebut SATU brand baju lokal yang korang beli ulang, bukan sebab sale.  beli sekali, pakai, basuh berka… |
-| 18:30 | ada orang tempah baju, bayar untuk kain dan jahit. ada orang tempah baju, bayar untuk pastikan 300 helai sama saiz, sama… |
+| 17:00 | elaun praktikal RM800 sebulan, kerja kat KL.  sewa bilik, minyak, tol, makan.. kira sendiri la.  viral minggu ni. korang… |
+| 18:30 | gaduh rebut single seat dalam bas pun boleh viral.  tapi jujur, single seat tu memang kerusi paling mahal dalam bas. tak… |
 
 ## Rabu, 30 Dis 2026
 
 | Masa | Post |
 |---|---|
 | 10:30 | 12 orang beli kasut hari pertama kedai dibuka. kedai pulak tak cukup duit baki.  owner suruh semua bawa balik kasut dulu… (+2 reply) |
-| 12:30 | dua cara bagi nama brand:  nama orang: lacoste, adidas (adi dassler), ralph lauren. nama rekaan: zara, muji, H&M.  nama … (+5 reply) |
-| 17:00 | orang tak ingat caption korang. orang ingat baju korang lepas basuh kali ke-10. |
-| 21:00 | sekarang kedai kopi, band, podcast, influencer.. semua ada merch sendiri.  baju dah jadi papan iklan yang orang sanggup … |
+| 12:30 | musim cuti ni orang share gambar jalan-jalan.  langkawi. jepun. korea.  ada jugak geng yang 'jalan-jalan' ke mall yang s… |
+| 17:00 | pakcik kat kampung yang pakai seluar trek tiga jalur sejak zaman sekolah.  kain dah nipis, jalur dah pudar, tapi tetap p… |
+| 21:00 | kes artis terbeli kasut kulit babi minggu ni buat ramai terus belek label kasut sendiri.  label selalunya tulis 'genuine… |
 
 ## Khamis, 31 Dis 2026
 
 | Masa | Post |
 |---|---|
 | 10:30 | juara wimbledon tiga kali. lepas tu dia buat baju polo.  nama dia fred perry. tahun 1952, polo dengan logo daun laurel m… |
-| 12:30 | terima kasih yang baca, reply dan share sepanjang bulan ni.  jumpa tahun depan |
-| 15:00 | baju event: logo sponsor 12 biji, nama event, tarikh, hashtag, tagline 😅  lepas event, siapa nak pakai?  baju yang orang… |
-| 17:00 | esok semua orang ada azam baru.  tapi almari tak pandai tipu. baju yang masih ada tag tu, azam tahun lepas 😂 |
+| 12:30 | dah hujung tahun.  terima kasih yang selalu singgah baca, reply, share. walaupun sikit, semua aku nampak.  jumpa tahun d… |
+| 15:00 | malam ni ada yang nak ke KLCC tengok bunga api.  ada yang dah plan tidur pukul 10 sebab esok kerja.  dua-dua betul. janj… |
+| 17:00 | azam 2027 yang paling banyak orang sebut: nak kurus. nak simpan duit. nak kurangkan beli baju.  biasanya tiga-tiga gugur… |
 
 ## Jumaat, 1 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand baru launch 20 design sekali  bukan berani. itu belum tahu design mana yang orang nak 😅 |
-| 12:30 | silkscreen vs DTF, mana lagi bagus?  silkscreen jimat untuk kuantiti banyak, warna sikit. DTF sesuai kuantiti kecil, war… |
-| 17:00 | tukar logo baru, tapi kain masih nipis. tukar packaging, tapi jahitan masih senget. tukar model photoshoot, tapi saiz ma… |
+| 10:30 | selamat tahun baru 2027.  hari pertama, dan ramai yang masih pakai baju tidur sampai tengah hari. tak apa. cuti. |
+| 12:30 | 2016 tu dah 11 tahun lepas.  ingat fesyen masa tu? seluar koyak lutut, snapback, kasut putih tapak tebal..  ada yang dah… |
+| 17:00 | orang malaysia bila nampak 'sale 70%' terus lupa azam yang baru buat semalam 😂 |
 
 ## Sabtu, 2 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | logo siap, nama siap, akaun IG siap  kain belum pegang lagi 😂 brand korang mula dengan apa dulu? |
-| 12:30 | cuba buat latihan ni.  kalau brand korang manusia, dia siapa? umur berapa. pakai apa. cakap macam mana. lepak kat mana. … |
-| 17:00 | 'gsm' tu berat kain dalam gram untuk setiap meter persegi  makin tinggi, kain makin padat. tapi tebal tak semestinya pan… |
+| 10:30 | makcik-makcik kalau beli kain pasang, raba dulu, tarik, terawang ke lampu, kadang siap bau.  QC paling ketat kat malaysi… |
+| 12:30 | tag nama kat baju sekolah.  dulu tulis guna pen marker kat kolar, dua kali basuh dah hilang. sekarang ada orang upah sul… |
+| 17:00 | tahun 2026 korang paling bangga dengan apa?  satu benda je. kecil pun tak apa. |
 
 ## Ahad, 3 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | buat 500 helai untuk launch pertama sebab 'harga seunit murah'  murah seunit, tapi 400 helai duduk dalam stor setahun 😅 |
-| 12:30 | kenapa baju yang paling kita sayang selalunya bukan yang paling mahal? (+3 reply) |
+| 10:30 | hari ni last cuti sekolah.  malam nanti mesti ada mak ayah gosok baju sekolah sambil bebel sebab tag nama belum jahit 😅 |
+| 12:30 | kasut sekolah putih, kapur tiap ahad malam.  siapa ingat? tangan putih, lantai putih, kasut tetap kelabu 😂 |
 | 17:00 | new balance tak mula dengan kasut.  tahun 1906 di boston, dia mula sebagai company buat arch support. alas tapak yang di… |
 
 ## Isnin, 4 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | copy design brand luar, tukar logo sikit  itu bukan brand. itu pantulan cermin brand orang lain. |
-| 12:30 | 'positioning' bunyi macam bahasa universiti. sebenarnya satu soalan je:  'kalau brand aku hilang esok, customer pergi be… |
-| 15:00 | nak tee 240gsm. nak cotton 100%. nak print penuh depan belakang. nak 30 helai je. nak RM18 sehelai.  ni bukan quotation.… |
+| 10:30 | hari pertama sekolah.  budak darjah 1 nangis dalam kelas. mak dia nangis kat luar pagar. cikgu je yang tenang.  semangat… |
+| 12:30 | baju sekolah putih minggu pertama: putih berseri. minggu ketiga: putih kekuningan. bulan tiga: kita redha je la 😂 |
+| 15:00 | jam pukul 7 pagi dah kembali.  selamat datang semula rutin. tak rindu pun 😩 |
 
 ## Selasa, 5 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | seluar slack dengan selipar jepun pergi ofis  bukan casual friday. itu lupa hari apa 😂 |
-| 12:30 | brand yang nak jual kat semua orang, akhirnya tak diingat sesiapa.  'semua umur, semua gaya, semua bajet' tu bukan targe… |
-| 18:30 | 'combed cotton' maksudnya kapas yang dah disikat  serat pendek dibuang, tinggal serat panjang. kain lagi lembut, kurang … |
+| 10:30 | isnin dah lepas. selasa ni baru rasa 'eh betul ke cuti dah habis' 😂 |
+| 12:30 | nak tanya mak ayah.  baju sekolah beli saiz tepat, atau besar sikit 'boleh pakai 2 tahun'? |
+| 18:30 | baju sekolah sekarang ada yang tulis anti-bau, anti-kedut, cepat kering.  zaman dulu? baju putih, peluntur, dan doa 😂 |
 
 ## Rabu, 6 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | kemeja putih dengan singlet berwarna kat dalam  semua orang nampak. semua orang diam je 😅 pernah jumpa? |
-| 12:30 | brand lokal patut jual murah untuk menang, atau jual kualiti dengan harga yang berpadanan? (+3 reply) |
-| 21:00 | custom 50 helai baju event, RM35 sehelai.  boss 1: "mahalnya, online ada RM15." boss 2: "RM35 siap logo sulam, kain teba… |
+| 10:30 | januari ni bulan paling panjang dalam setahun.  gaji desember dah lama habis. hujung bulan rasa jauh gila 😭 |
+| 12:30 | cikgu-cikgu minggu ni pun tengah penat.  kelas baru, buku rekod, 40 nama budak nak hafal.  kalau anak balik cerita cikgu… |
+| 21:00 | carian google paling top malaysia 2026 ada 'rembayung'.  siapa dah pergi? berbaloi ke beratur? |
 
 ## Khamis, 7 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | tulis 'premium cotton' kat caption, tapi tak tahu gsm berapa  customer sekarang tanya. owner kena tahu. |
-| 12:30 | harga bukan nombor je. harga tu mesej.  tee RM19: 'aku murah, beli banyak.' tee RM89: 'aku tahan, beli sekali.' tee RM89… |
-| 17:00 | kolar rib tu kain berjalur yang anjal kat leher tee  kalau rib nipis, kolar cepat kembang. tengok kolar dulu sebelum bel… |
+| 10:30 | mamak lewat malam pun masuk senarai carian paling banyak 2026.  memang orang malaysia. teh tarik pukul 2 pagi tu dah mac… |
+| 12:30 | hujan petang sekarang dah macam ada jadual.  pukul 4 mesti turun. baju kat ampaian, motor kat luar, kasut putih.. semua … |
+| 17:00 | kawan2 ofis pakai apa minggu pertama kerja tahun ni?  baju baru, atau baju 'janji selesa' yang sama macam tahun lepas? |
 
 ## Jumaat, 8 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | harga baju RM89, tapi gambar produk ambil guna lampu bilik  harga premium, gambar bajet 😅 |
-| 12:30 | kain tee biasanya dibeli ikut kilogram, bukan meter  sebab tu gsm penting. kain tebal, kurang helai sekilo. baru tahu? |
-| 17:00 | nak support produk lokal. nak made in malaysia. nak kualiti eksport. tapi nak harga macam borong import 😂  kita sayang l… |
+| 10:30 | jumaat pertama 2027.  baju melayu yang dah lama tergantung tu, keluarkan la. dia pun nak jumpa orang 😂 |
+| 12:30 | kalau boleh beli satu baju je tahun ni, korang beli apa? |
+| 17:00 | fesyen 2027 apa agaknya?  makin ramai pakai baju longgar, warna kosong, logo kecil. selesa dulu la. gaya ikut belakang. |
 
 ## Sabtu, 9 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | jaket tebal tengah hari kat malaysia  bukan gaya. itu sauna bergerak 😂 setuju? |
-| 12:30 | brand baju baru tak perlu 20 design.  cari satu 'hero product'. yang orang terus teringat bila sebut nama korang.  dr. m… |
+| 10:30 | hujung minggu pertama lepas sekolah buka.  mak ayah: nak rehat. budak: 'mak, cikgu suruh beli buku latihan baru' 😂 |
+| 12:30 | dr. martens boot 1460, keluar tahun 1960.  lebih 60 tahun lepas, boot yang sama tu masih lebih 40% jualan dia.  brand ba… |
 | 17:00 | bayangkan dua kedai baju sebelah-menyebelah.  kain dari pembekal sama. kilang jahit sama. harga pun lebih kurang.  kedai… (+2 reply) |
 
 ## Ahad, 10 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | sneakers putih bersih, tapi tali dah kelabu  tukar tali je, kasut nampak baru balik. |
-| 12:30 | orang selalu tanya, kenapa sehelai baju boleh mahal? (+3 reply) |
-| 17:00 | 'cvc' tu campuran kapas dengan polyester  kapas lebih banyak, poly sikit. kurang kedut, cepat kering, tapi kurang 'berna… |
+| 10:30 | seluar tahun lepas dah tak muat.  bukan kita gemuk. seluar tu yang mengecil dalam almari. kan? 😂 |
+| 12:30 | tukang jahit kat kampung dah mula terima tempahan baju raya.  tahun ni raya awal, bulan 3.  yang nak tempah, jangan tung… |
+| 17:00 | ada tak baju yang korang beli, tak pernah pakai, tapi tak sanggup buang?  label harga pun masih tergantung 😂 |
 
 ## Isnin, 11 Jan 2027
 
@@ -467,13 +467,13 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | carta saiz ambil dari brand lain, kilang jahit ikut carta sendiri  lepas tu komplen 'saiz lari' 😅 pernah? |
 | 12:30 | kenapa kita suka beli baju baru setiap awal tahun? (+3 reply) |
-| 21:00 | brand baju korang sebenarnya tengah 'bercakap' kat tempat yang korang tak sangka: - label dalam leher - tag harga - plas… |
+| 21:00 | orang selalu fikir customer tengok design je.  sekali label leher gatal, plastik bungkus koyak, reply DM sepatah.. dah, … |
 
 ## Khamis, 14 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | seluar jeans ketat pergi makan kenduri  bukan fesyen. itu ujian kesabaran 😂 setuju? |
+| 10:30 | seluar jeans ketat pergi kenduri.  makan nasi minyak dua pinggan, lepas tu kena duduk bersila.. doa je la 😂 |
 | 12:30 | adidas dan puma dibuka oleh dua adik-beradik.  adi dan rudolf dassler kerja sekali, lepas tu bergaduh dan berpecah tahun… |
 | 17:00 | ada bundle tepi jalan, khemah biru, orang datang tiap minggu. ada butik dalam mall, lampu cantik, tapi kosong.  branding… |
 
@@ -491,13 +491,13 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | diskaun 50% minggu kedua lepas launch  customer yang beli harga penuh minggu pertama rasa tertipu 😅 |
 | 12:30 | nama brand yang bagus biasanya lulus 3 ujian:  1. orang dengar sekali, boleh eja. 2. tak sama dengan brand lain dalam bi… |
-| 17:00 | ramai tahu vincci. ramai tahu seed. ramai tahu brands outlet.  tapi ramai tak tahu, semua tu bawah satu kumpulan yang sa… |
+| 17:00 | vincci, seed, brands outlet.. semua tu bawah padini.  selama ni ingat brand lain-lain kan? rupanya satu keluarga je 😂 |
 
 ## Ahad, 17 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | baju kurung baru dengan kasut sukan buruk  baju dah siap ke majlis, kaki pulak nak pergi gym 😅 setuju? |
+| 10:30 | baju kurung baru dengan kasut sukan buruk  baju dah siap ke majlis, kaki pulak nak pergi gym 😅 |
 | 12:30 | baju sekolah dulu dengan baju sekolah sekarang (+3 reply) |
 | 17:00 | brand baju baru, laku sikit je terus tambah 10 design.  design banyak, stok bersepah. stok bersepah, duit tersangkut.  y… |
 
@@ -506,14 +506,14 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | Masa | Post |
 |---|---|
 | 10:30 | collab dengan influencer, tapi stok tak cukup  viral sehari, komen 'sold out' seminggu 😂 pernah jumpa? |
-| 12:30 | kenapa ramai brand baju lokal guna nama inggeris?  sebab rasa lebih 'premium'? lebih senang jual ke luar?  tapi nama mel… |
+| 12:30 | kenapa ramai brand baju lokal letak nama inggeris eh?  rasa lebih mahal ke? nak senang jual luar negara?  korang lebih p… |
 | 15:00 | brand yang betul-betul yakin, logo dia kecil. brand yang belum yakin, logo dia penuh satu dada 😂  tak semua. tapi korang… |
 
 ## Selasa, 19 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | tukar kilang setiap batch sebab nak harga paling murah  setiap batch rasa lain. customer perasan. setuju? |
+| 10:30 | tukar kilang setiap batch sebab nak harga paling murah  setiap batch rasa lain. customer perasan. |
 | 12:30 | padini tak mula sebagai brand.  tahun 1971, ia mula sebagai syarikat kecil yang jahit baju perempuan dan jual borong ke … |
 | 18:30 | logo buat orang pandang. kain buat orang datang balik. |
 
@@ -523,7 +523,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | brand kata 'limited edition', restock 4 kali  limited tu janji. jangan main2 😅 |
 | 12:30 | logo besar atau tiada logo langsung? (+3 reply) |
-| 21:00 | brand yang asyik sale, lama-lama customer belajar satu benda:  jangan beli harga penuh. tunggu je.  sale tu ubat. kalau … |
+| 21:00 | brand yang tiap minggu buat sale, lama-lama customer dah pandai.  tak payah beli harga penuh. tunggu je minggu depan 😂 |
 
 ## Khamis, 21 Jan 2027
 
@@ -545,8 +545,8 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand baru terus sewa kedai fizikal  sewa datang setiap bulan. jualan belum tentu. setuju? |
-| 12:30 | dua tahap orang 'kenal' brand:  1. nampak logo, baru teringat. 2. tak nampak apa-apa, tapi terus sebut nama korang bila … |
+| 10:30 | brand baru terus sewa kedai fizikal  sewa datang setiap bulan. jualan belum tentu. |
+| 12:30 | kalau kawan tanya 'tee kosong yang sedap beli kat mana?', nama brand apa yang korang terus sebut?  brand tu la yang dah … |
 | 17:00 | guideline brand baju kecil pun boleh buat.  2 font. 3 warna. satu gaya gambar. satu cara caption.  ikut tu 6 bulan. teng… |
 
 ## Ahad, 24 Jan 2027
@@ -569,7 +569,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | launch baju baru tanpa satu pun gambar orang pakai  orang nak tengok jatuh dia kat badan, bukan kat penyangkut. setuju? |
+| 10:30 | launch baju baru tanpa satu pun gambar orang pakai  orang nak tengok jatuh dia kat badan, bukan kat penyangkut. |
 | 12:30 | tab merah kecil kat poket belakang levi's tu ada sebab.  tahun 1936, pesaing dah mula tiru jeans levi's. dari jauh susah… |
 | 18:30 | logo brand baju mana yang korang boleh lukis dengan mata tutup? 😂  logo yang sampai tahap tu, memang dah menang. |
 
@@ -585,7 +585,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | pakai cap pergi kenduri kahwin  bukan streetwear. itu tak baca suasana 😅 setuju? |
+| 10:30 | pakai cap pergi kenduri kahwin.  mak sebelah mesti dah jeling dari jauh 😅 |
 | 12:30 | jahitan kuning kat kasut dr. martens tu bukan hiasan kosong.  bila syarikat griggs di england dapat lesen buat kasut tu,… |
 | 17:00 | nak brand nampak mahal. nak orang kenal dari jauh. nak semua orang boleh pakai. nak lain dari semua brand. nak launch bu… |
 
@@ -595,7 +595,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | beli baju online ikut gambar model  model tinggi 180cm. kita tak 😂 pernah kena? |
 | 12:30 | dakwat plastisol vs water-based  plastisol lebih terang dan tebal sikit. water-based lebih lembut, rasa macam sebahagian… |
-| 17:00 | ada brand viral sebab design. ada brand viral sebab influencer. ada brand viral sebab harga.  tapi brand yang hidup 10 t… |
+| 17:00 | brand boleh viral sebab design, sebab influencer, sebab harga murah.  tapi yang tahan 10 tahun tu biasanya simple je.. o… |
 
 ## Sabtu, 30 Jan 2027
 
@@ -603,7 +603,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | tempah jersi team 2 minggu sebelum perlawanan  itu bukan tempah. itu doa 😂 |
 | 12:30 | tapak merah kasut louboutin bermula dengan cat kuku.  awal 1990-an, christian louboutin rasa prototaip kasut dia nampak … |
-| 17:00 | ramai tahu H&M. ramai tahu COS.  tapi ramai tak tahu, COS tu brand dari kumpulan yang sama dengan H&M. kedai lain, gaya … |
+| 17:00 | COS tu satu kumpulan dengan H&M.  kedai lain, gaya lain, harga lain. ramai ingat brand lain terus 😂 |
 
 ## Ahad, 31 Jan 2027
 
@@ -611,7 +611,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | nak baju event 300 helai, saiz breakdown bagi last minute  kilang tak boleh potong kain tanpa tahu saiz 😅 |
 | 12:30 | apa yang buat korang berani beli dari brand yang tak pernah dengar? (+3 reply) |
-| 17:00 | ramai nak tee nampak 'mahal'.  rahsia dia jarang kat design. bahu yang jatuh tepat. leher yang tak kembang. kain yang ja… |
+| 17:00 | tee yang nampak 'mahal' tu kadang bukan sebab design.  bahu dia jatuh elok. leher tak kembang. kain jatuh cantik bila pa… |
 
 ## Isnin, 1 Feb 2027
 
@@ -626,7 +626,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | Masa | Post |
 |---|---|
 | 10:30 | brand jual tee RM39, tapi kos sebenar belum kira  laku banyak, untung tak ada. penat je 😅 |
-| 12:30 | warna pun boleh jadi milik brand.  tiffany & co. daftar 'tiffany blue' sebagai cap dagangan warna tahun 1998. pantone bu… |
+| 12:30 | tiffany siap daftar warna biru dia sebagai cap dagangan tahun 1998.  pantone buat warna khas untuk dia, nama 1837 blue, … |
 | 18:30 | baju reunion sekolah  yang orang ingat bukan design. tapi nama batch dan tahun kat belakang 😂 batch korang pernah buat? |
 
 ## Rabu, 3 Feb 2027
@@ -641,7 +641,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | caption 'ready stock', rupanya belum jahit  sekali kantoi, susah nak percaya lagi. setuju? |
+| 10:30 | caption tulis 'ready stock', rupanya belum jahit lagi.  sekali kantoi, customer tu memang takkan percaya dah. |
 | 12:30 | perasan tak, brand besar selalu ada satu detail kecil yang orang kenal dari jauh:  - tab merah kat poket - jahitan kunin… |
 | 17:00 | brand baju kecil, modal RM5k: A. buat 1 design, 200 helai. B. buat 4 design, 50 helai setiap satu.  kalau korang, pilih … |
 
@@ -681,7 +681,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand baru buat 6 warna untuk satu design  stok pecah enam. yang laku dua warna je selalunya 😅 setuju? |
+| 10:30 | brand baru buat 6 warna untuk satu design  stok pecah enam. yang laku dua warna je selalunya 😅 |
 | 12:30 | tag kertas yang tergantung kat baju tu ada nama: hang tag.  kos dia beberapa sen. tapi dia benda pertama customer pegang… |
 | 18:30 | dulu ramai mak jahit baju raya sendiri, siap seminggu sebelum raya. sekarang kita tempah online, refresh tracking tiap j… |
 
@@ -713,7 +713,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand tak simpan satu pun sampel setiap batch  bila customer komplen, tak ada benda nak banding. setuju? |
+| 10:30 | brand tak simpan satu pun sampel setiap batch  bila customer komplen, tak ada benda nak banding. |
 | 12:30 | packaging tu bab pertama cerita brand.  plastik lutsinar: 'ni barang.' kotak, kertas tisu, nota kecil: 'ni hadiah.'  baj… |
 | 17:00 | ayat paling kerap orang kilang dengar bulan puasa:  "sempat raya kan?" "sempat raya kan?" "sempat raya kan?"  kalau ada … |
 
@@ -753,7 +753,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | tak ada label saiz dan label jagaan dalam baju  benda kecik, tapi itu beza 'brand' dengan 'baju borong'. setuju? |
+| 10:30 | baju takde label saiz, takde label cara jaga.  kecik je benda tu, tapi terus rasa macam baju borong. |
 | 12:30 | brand jarang dikenal lepas orang nampak sekali.  orang kena nampak berulang-ulang, dalam rupa yang sama, baru dia mula i… |
 | 17:00 | design buat orang follow. kualiti buat orang tag kawan. |
 
@@ -769,7 +769,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | guna plastik nipis, baju sampai berkedut dan kotor  unboxing pertama tu first impression. setuju? |
+| 10:30 | guna plastik nipis, baju sampai berkedut dan kotor  unboxing pertama tu first impression. |
 | 12:30 | brand baju lokal mana yang korang rasa identiti dia paling konsisten?  feed, packaging, label, cara reply. semua satu bu… |
 | 17:00 | baju raya yang sampai rumah tu nampak biasa je kan?  tapi ada orang potong kain sambil puasa. ada orang jahit sampai lep… |
 
@@ -779,13 +779,13 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | nak samakan warna kain dengan warna logo 100%  kain, benang dan dakwat ada had. dekat, boleh. sama sebijik, susah. perna… |
 | 12:30 | tukang jahit kampung vs butik kat bandar (+3 reply) |
-| 17:00 | ramai ingat baju lokal mahal sebab nak untung besar. sebenarnya tak semestinya.  brand kecil beli kain sikit, jahit siki… |
+| 17:00 | kenapa baju brand lokal kecil lagi mahal dari brand besar?  brand kecil beli kain sikit, jahit sikit. kos sehelai memang… |
 
 ## Isnin, 22 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand ikut semua trend tiktok  setiap minggu identiti lain. customer pun keliru 😅 setuju? |
+| 10:30 | brand ikut semua trend tiktok.  minggu ni y2k, minggu depan old money, lepas tu korean.. customer pun dah tak kenal bran… |
 | 12:30 | zara antara brand fesyen terbesar dunia. tapi dia terkenal sebab belanja sangat sikit untuk iklan. angka yang selalu dis… |
 | 15:00 | kalau brand baju kegemaran korang esok tukar logo, korang marah tak?  kenapa kita rasa 'memiliki' logo brand yang kita s… |
 
@@ -809,7 +809,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | pilih kilang ikut harga paling rendah je  harga rendah, reject tinggi. akhirnya kos sama, sakit kepala lebih. setuju? |
+| 10:30 | pilih kilang ikut harga paling rendah je  harga rendah, reject tinggi. akhirnya kos sama, sakit kepala lebih. |
 | 12:30 | logo kotak merah supreme tu bukan idea asal sepenuhnya.  ia sangat dipengaruhi karya artis barbara kruger, yang guna tul… |
 | 17:00 | brand kecil yang tulis nota tangan dalam parcel.  kos dia 10 sen. masa dia 30 saat. tapi customer ambil gambar, upload, … |
 
@@ -825,8 +825,8 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand tak pernah tanya customer kenapa dia beli  jawapan tu lagi mahal dari mana2 kursus marketing. setuju? |
-| 12:30 | kenapa brand streetwear suka buat 'drop' dengan stok terhad?  bila senang dapat, orang tangguh. bila mungkin habis, oran… |
+| 10:30 | brand tak pernah tanya customer kenapa dia beli  jawapan tu lagi mahal dari mana2 kursus marketing. |
+| 12:30 | kenapa brand streetwear suka buat drop, stok sikit?  kalau senang dapat, orang tangguh. kalau takut habis, orang beli te… |
 | 17:00 | kenapa orang sanggup beratur beli tee brand tertentu masa drop, padahal tee lain ada je kat kedai sebelah?  kain? design… |
 
 ## Ahad, 28 Feb 2027
@@ -835,7 +835,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | tee kosong RM120 brand luar, semua kata berbaloi tee kosong RM60 brand lokal, semua kata mahal  kenapa ye? 🤔 |
 | 12:30 | satu benda orang selalu lupa masa beli baju raya: (+3 reply) |
-| 17:00 | ramai ingat branding tu kerja designer. kat brand baju, branding tu kerja semua:  orang yang potong kain. orang yang QC.… |
+| 17:00 | customer tak kisah salah siapa.  kain senget, jahitan terbuka, parcel lambat.. dia nampak satu nama je. nama brand. |
 
 ## Isnin, 1 Mac 2027
 
@@ -937,7 +937,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | photoshoot mahal, tapi baju belum siap QC  gambar cantik, barang sampai ada benang terjuntai 😅 setuju? |
+| 10:30 | photoshoot mahal, tapi baju belum siap QC  gambar cantik, barang sampai ada benang terjuntai 😅 |
 | 12:30 | jeans asalnya seluar kerja.  tahun 1873, tukang jahit jacob davis dan peniaga levi strauss dapat paten untuk seluar yang… |
 | 17:00 | lepas raya, baju raya korang: A. basuh, gosok, simpan elok untuk tahun depan. B. duduk dalam beg balik kampung sampai sy… |
 
@@ -945,7 +945,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | jual 'oversized', customer pakai jadi macam baju kurung 😂  oversized pun ada ukuran. setuju? |
+| 10:30 | jual 'oversized', sampai kat customer jadi macam baju kurung 😂  oversized pun ada ukuran dia la. |
 | 12:30 | lepas raya: almari penuh, tapi rasa tak ada baju nak pakai (+3 reply) |
 | 17:00 | sebut SATU warna baju raya yang korang rasa paling banyak jumpa tahun ni.  nak tengok tekaan aku betul ke tak 😂 |
 
@@ -953,7 +953,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | cetak logo besar kat belakang, depan kosong  orang tengok depan dulu. 3 saat je. setuju? |
+| 10:30 | cetak logo besar kat belakang, depan kosong  orang tengok depan dulu. 3 saat je. |
 | 12:30 | kenapa 'trench coat' dipanggil trench?  kot tu dipakai pegawai tentera british dalam parit (trench) masa perang dunia pe… |
 | 15:00 | kalau brand baju korang hilang esok, customer rindu tak?  kalau tak, kerja branding belum siap. soalan ni pedas, tapi ju… |
 
@@ -977,7 +977,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand senyap 3 bulan, tiba2 launch  orang dah lupa. bina hubungan dulu, baru jual. setuju? |
+| 10:30 | brand senyap 3 bulan, tiba2 launch  orang dah lupa. bina hubungan dulu, baru jual. |
 | 12:30 | tahun 2009, tropicana tukar design kotak jus oren dia.  jualan jatuh sekitar 20% dalam beberapa minggu. tak sampai dua b… |
 | 17:00 | brand baju lokal mana yang packaging dia buat korang rasa dihargai?  buka kotak, terus rasa 'eh, dia serius'.  sebut sat… |
 
@@ -994,8 +994,8 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | Masa | Post |
 |---|---|
 | 10:30 | baju family day, design ada 8 warna, nak silkscreen  8 warna, 8 screen. kos setup naik berganda. baru tahu? |
-| 12:30 | sebelum tukar logo, tanya 4 soalan ni dulu:  1. customer kenal kita sebab apa? 2. masalah sebenar kat rupa, atau kat pro… |
-| 17:00 | ramai ingat semua cetakan baju sama je. sebenarnya tak.  ada yang retak lepas 3 kali basuh. ada yang lembut dan tahan be… |
+| 12:30 | sebelum tukar logo, cuba tanya dulu.. customer kenal kita sebab apa?  gap tukar logo tahun 2010, customer mengamuk, semi… |
+| 17:00 | cetakan baju yang retak lepas 3 kali basuh tu..  biasanya bukan salah design. ink, suhu masa cetak, tangan yang buat. se… |
 
 ## Ahad, 21 Mac 2027
 
@@ -1009,16 +1009,16 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | jual baju putih, gambar semua edit sampai putih melepak  barang sampai, rupa lain. komplen datang. setuju? |
-| 12:30 | 'brand equity' bunyi macam istilah akaun. sebenarnya: berapa lebih orang sanggup bayar sebab nama korang.  tee sama. kai… |
+| 10:30 | jual baju putih, gambar semua edit sampai putih melepak  barang sampai, rupa lain. komplen datang. |
+| 12:30 | tee sama, kain sama, kilang sama.  satu ada nama yang orang percaya, harga boleh dua kali ganda. satu lagi takde nama, o… |
 | 15:00 | dulu orang tanya "baju ni brand apa?" sekarang orang tanya "kain apa? gsm berapa?" 😂  customer zaman ni dah separuh QC. |
 
 ## Selasa, 23 Mac 2027
 
 | Masa | Post |
 |---|---|
-| 10:30 | kos jahit naik sikit, terus nak tukar kilang  kadang yang naik tu kualiti. tanya dulu sebab apa. setuju? |
-| 12:30 | kenapa brand besar marah sangat dengan 'first copy'?  bukan sebab rugi jualan sehelai dua. bila versi tiruan cepat rosak… |
+| 10:30 | kos jahit naik sikit, terus nak tukar kilang  kadang yang naik tu kualiti. tanya dulu sebab apa. |
+| 12:30 | kenapa brand besar marah sangat dengan 'first copy'?  sebab bila barang tiruan tu cepat rosak, orang tak salahkan tiruan… |
 | 18:30 | nak buka brand baju, pilih satu: A. jual kat ramai orang, harga murah. B. jual kat sikit orang, harga premium.  yang man… |
 
 ## Rabu, 24 Mac 2027
@@ -1057,7 +1057,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand baru takut buat saiz besar sebab 'tak laku'  sebenarnya ramai yang cari, tapi tak jumpa. |
+| 10:30 | brand baru takut buat saiz besar sebab takut tak laku.  padahal ramai je yang cari XXL, 3XL.. tapi tak jumpa. |
 | 12:30 | brand lokal yang korang paling setia, kenapa? (+3 reply) |
 | 17:00 | harga, orang lupa. kualiti, orang ingat. |
 
@@ -1065,7 +1065,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | brand tulis 'kain sejuk', customer pakai terus berpeluh  jangan janji yang kain tak boleh tunaikan 😅 setuju? |
+| 10:30 | brand tulis 'kain sejuk', customer pakai 10 minit dah berpeluh 😅  jangan janji benda yang kain tu tak mampu. |
 | 12:30 | cara brand balas komen negatif, itu branding yang paling ramai tengok.  balas marah: semua orang nampak. balas tenang, a… |
 | 15:00 | launch brand baju:  hari 1: 'coming soon'. hari 3: 'restock soon' padahal belum habis. hari 7: 'last 5 pieces'. hari 30:… |
 
@@ -1073,8 +1073,8 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 
 | Masa | Post |
 |---|---|
-| 10:30 | kemeja corak besar dengan seluar corak besar  satu je yang patut bercakap. yang lain dengar 😂 setuju? |
-| 12:30 | apa yang brand besar ada, brand kecil boleh mula hari ni tanpa bajet besar:  1. satu detail tetap (macam tab merah levi'… |
+| 10:30 | kemeja corak besar dengan seluar corak besar  satu je yang patut bercakap. yang lain dengar 😂 |
+| 12:30 | brand kecil nak mula branding tak payah bajet besar pun.  mula dengan satu je. warna yang sama tiap kali. atau label leh… |
 | 18:30 | baju boleh lari warna. logo boleh retak. jahitan boleh terbuka.  tapi customer yang kecewa jarang datang bagitau. dia te… |
 
 ## Rabu, 31 Mac 2027
@@ -1082,5 +1082,5 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 | Masa | Post |
 |---|---|
 | 10:30 | buat tee warna pastel tanpa uji kain dulu  warna lembut paling senang nampak kotoran dan beza lot. pernah kena? |
-| 12:30 | kalau nak ringkaskan semua pasal brand dalam satu post:  brand tu bukan benda yang siap. brand tu benda yang dijaga hari… (+2 reply) |
+| 12:30 | dah lama kita borak pasal brand kat sini.  kalau nak simpulkan.. brand ni bukan benda siap sekali. kena jaga hari-hari. … |
 | 21:00 | suku pertama 2027 dah habis.  azam 'kurang beli baju' tu.. masih hidup, atau dah selamat masa raya? 😂 |

@@ -589,3 +589,4 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: asal-usul nama brand dunia (nama + tahun di 2 baris pertama) ialah format paling stabil sekarang. Kalau Reebok/Hush Puppies ≥35, audit seterusnya tukar lagi post abstrak Jan ke format ni (1 sehari, bukan semua, supaya tak bosan).
 **Tertunggak dari Hasnan**: (1) semak kenapa penjadual lambat 24 Dis (2 post terlepas). (2) izin buang 5 reply salah (baju raya) pada siri 30 Dis 12:30. (3) Account status sejak 15 Dis.
+- 25 Dis 23:30: ROMBAKAN atas arahan Hasnan (view rendah). 43 post 26 Dis–10 Jan → topik borak semasa (sekolah buka 4 Jan, elaun praktikal RM800 viral, single seat bas, label kasut kulit, azam 2027, Google Year in Search: rembayung & mamak). 26 tajuk Jan–Mac nampak AI ditulis semula. 17 'setuju?' dibuang. Reply basi dibuang (30 Dis 12:30 kini post baru tanpa reply; 31 Mac). Peraturan 'nampak manusia' dlm STRATEGI.

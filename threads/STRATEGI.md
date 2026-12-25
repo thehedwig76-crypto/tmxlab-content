@@ -294,3 +294,16 @@ Fakta: Padini (1975), Vincci (1981), Miki (1987), Seed (1990) oleh Yong Pang Cha
 - Buang penanda siri 'brand 0→pakar · n/60' dari semua post. Siri dikenal pasti melalui field JSON "siri": "brand0pakar" sahaja, tiada dalam teks. Post penutup tak sebut '60 post'.
 - DILARANG dalam teks post: penanda siri/nombor bahagian, simbol anak panah (→), em dash (—), en dash (–) sebagai bullet atau sambung ayat. Guna titik, koma, '-' biasa, atau baris baru.
 - Jangan label post macam kursus ('tahap', 'bahagian', 'siri', 'kuliah'). Tulis macam orang biasa bersembang.
+
+## 25 Dis — ROMBAKAN: topik borak harian + tulisan MESTI nampak manusia (arahan Hasnan)
+Data: sejak 15 Dis view sehari 42–168 (dulu 1–3.6K). Post branding abstrak 2–17 view. Paling tinggi minggu ni: cerita asal nama brand sebenar (H&M 62, Nike 55).
+Topik baru: campur (1) isu/benda yang orang Malaysia TENGAH borak minggu tu (sekolah buka, gaji januari, sale, cuti, viral harian yg selamat), (2) perangai orang Malaysia dgn baju/kasut, (3) cerita asal nama brand sebenar (fakta disemak). Elak politik, jenayah, gangguan seksual, isu agama yg tajam, nama orang biasa.
+SEMAK "NAMPAK AI" sebelum simpan setiap post (WAJIB):
+- JANGAN tutup dgn kata hikmat 2 baris simetri ('X buat orang A. Y buat orang B.', 'itu bukan X. itu Y.', 'nama boleh buka pintu..'). Tutup dgn reaksi biasa, lawak, atau berhenti je.
+- JANGAN pembuka templat: 'ramai ingat..', 'ramai tak tahu..', 'satu benda pasal..', 'fakta..', 'rahsia..', 'sebenarnya tak.'
+- JANGAN istilah korporat: identiti, konsisten, persepsi, strategi, nilai, aset, positioning (kecuali dlm lawak).
+- JANGAN senarai bernombor/titik bertindih kecuali memang lawak format (pagi raya 7:00/7:30..).
+- JANGAN 'setuju?' berulang. Maks 1 post bersoalan sehari.
+- BOLEH & GALAK: singkatan biasa (yg, x, mmg, je, la, kot, tu, ni), '..', reaksi (haih, aduh, serius), ayat tak sempurna, panjang pendek tak sama, emoji 0–1.
+- Uji: kalau ayat tu boleh keluar dari mulut kawan kat mamak, OK. Kalau bunyi macam slaid seminar, tulis semula.
+Dibuat 25 Dis: 43 post 26 Dis–10 Jan ditulis semula (topik borak), 8 cerita brand dikekalkan tapi penutup hikmat dibuang, 26 tajuk Jan–Mac yang ada ≥2 tanda AI ditulis semula, 17 'setuju?' dibuang. Baki: 10:30 roast Jan–Mac masih ada penutup hikmat (cth 'itu bukan percaya. itu berjudi.') — audit harian kemaskan sikit-sikit.
