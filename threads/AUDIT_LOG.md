@@ -567,3 +567,25 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: 10:30 & 17:00 jadi cerita brand sebenar (nama + tahun di baris pertama). Kalau ASICS/North Face/Fred Perry naik >35, tukar lagi roast pendek Jan ke format ni.
 **Tertunggak**: masih ~36 hari Jan–Mac ada 2+ post bersoalan, kemas 1–2 sehari. Reply salah (5 reply collab F&B) masih melekat pada post siri 23 Dis 12:30 Nike, keluar hari ni; 30 Dis 12:30 (5 reply baju raya) perlu izin Hasnan.
+
+## 25 Dis 2026 (10:40) — audit harian
+- Nota: tiada audit 24 Dis dalam log (run semalam tak tercatat). Analisis ni tutup 23 & 24 Dis.
+- 30 hari: **23,428** view (23 Dis 23,622, -194). Follower **25** (sama).
+- Sehari: 21 Dis 168 · 22 Dis **42** · 23 Dis **94** · 24 Dis **55** (belum penuh, stats diambil 04:50 pagi 25 Dis).
+- **24 Dis ikut view**: 12:30 siri brand 'nama H&M tu ada cerita.. 1947' **62** (rekod minggu ni, walaupun keluar lambat 15:23) · 17:00 'nak brand baju nampak premium? kotak hitam..' 15.
+- **23 Dis ikut view**: 17:00 ASICS 'bukan nama orang, singkatan ayat latin' 23 · 21:00 BR5 feed biasa vs photoshoot 17 · 12:30 siri Nike wordmark 5 (5 reply salah F&B melekat) · 10:30 'hari pertama launch, kawan support bro' 3. 0 like, 0 reply orang luar.
+- Purata 7 hari (18–24 Dis, n=26) = 18.7 (median 14). Ambang meletup 37 → **meletup: siri H&M 62**. Siri brand: 37 · 15 · 55 · 5 · 62 = cerita nama brand + tahun naik, konsep abstrak jatuh.
+- Slot 18–24 Dis (purata): 12:30 = 29 · 15:00 = 24 (n=2) · 17:00 = 15 · 10:30 = 13.
+- **skipped_late (MASALAH BARU)**: 24 Dis 10:30 & 15:00 skipped_late. 24 Dis 12:30 keluar 15:23 (lambat ~3 jam), 17:00 keluar 18:37 (lambat ~1.5 jam). Penjadual lambat jalan pada 24 Dis. 25 Dis 10:30 keluar 10:37 (normal semula). Jumlah skipped_late kini 5.
+- **Kalah 3 hari berturut**: post branding abstrak/hipotetikal tanpa nama brand sebenar (22 Dis 6, 2 · 23 Dis 3, 17 · 24 Dis 15). Menang: nama brand + tahun + asal-usul (H&M 62, Nike 55, ESR 38, Muji 37, ASICS 23).
+- Isu semasa: tiada berita brand baju lokal panas baru dicari hari ni; cerita asal nama brand dunia dipakai.
+
+**Apa diubah** (4, lama dlm simpanan.json tanda 'audit 2026-12-25'):
+- 25 Dis 15:00: soalan abstrak '50% off, suka brand atau harga?' → crowdsource BR1 'sebut SATU brand lokal yang korang berani beli online tanpa cuba' (post 24 Dis 15:00 yang terlepas skipped_late, format meletup 21 Dis).
+- 25 Dis 17:00: dulu/sekarang 'brand ni siapa punya' (abstrak) → asal nama Reebok: 1958 Bolton, Joe Foster jumpa nama dalam kamus yang dia menang lumba lari masa kecik (fakta: Wikipedia Reebok; tak sebut 'rhebok/antelop' sebab ditanda disputed).
+- 26 Dis 15:00: senarai 'sales slow tukar logo' (abstrak) → asal nama Hush Puppies 1958, sales manager Wolverine, cucur jagung diamkan anjing, slang 'barking dogs' kaki sakit (fakta: Deseret News 15 Sep 1993; Wikipedia Hush Puppies).
+- 3 Jan 17:00: crowdsource 'beli bukan sebab sale' (ulang 29 Dis 17:00) → New Balance 1906 Boston, arch support, ayam tiga jari, kasut lari pertama 1960 (fakta: Wikipedia New Balance).
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dalam post akan datang. Siri brand tak disentuh.
+
+**Hipotesis**: asal-usul nama brand dunia (nama + tahun di 2 baris pertama) ialah format paling stabil sekarang. Kalau Reebok/Hush Puppies ≥35, audit seterusnya tukar lagi post abstrak Jan ke format ni (1 sehari, bukan semua, supaya tak bosan).
+**Tertunggak dari Hasnan**: (1) semak kenapa penjadual lambat 24 Dis (2 post terlepas). (2) izin buang 5 reply salah (baju raya) pada siri 30 Dis 12:30. (3) Account status sejak 15 Dis.

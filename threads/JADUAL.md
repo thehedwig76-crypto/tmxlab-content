@@ -308,8 +308,8 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | the north face. nama yang ramai kenal pada jaket.  tapi nama tu sebenarnya merujuk pada sisi gunung yang paling sejuk, p… |
 | 12:30 | selamat hari krismas untuk yang menyambut  rehat elok2 hari ni |
-| 15:00 | soalan untuk owner brand baju:  kalau customer beli sebab 50% off, dia suka brand korang.. atau suka harga?  bila sale s… |
-| 17:00 | dulu orang tanya 'brand apa ni?' sekarang orang tanya 'brand ni siapa punya?'  customer hari ni bukan beli baju je. dia … |
+| 15:00 | jom bagi kredit sikit.  sebut SATU brand baju lokal yang korang berani beli online tanpa cuba dulu.  saiz tepat. kain sa… |
+| 17:00 | reebok tu asalnya bukan nama reebok.  tahun 1958 di bolton, england, dua beradik foster buka company kasut sendiri. syar… |
 
 ## Sabtu, 26 Dis 2026
 
@@ -317,7 +317,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | jersi bola ratus-ratus ringgit, beli tiap musim tanpa fikir panjang.  tee kosong RM50, fikir 3 hari, last2 tak beli 😂  k… |
 | 12:30 | brand tu sebenarnya janji.  'baju ni takkan kecut.' 'saiz ikut carta.' 'siap dalam 2 minggu.'  setiap kali janji ditepat… |
-| 15:00 | sales baju slow, ramai terus nak tukar logo.  padahal mungkin: - saiz tak konsisten - kain lain dari batch lepas - balas… |
+| 15:00 | hush puppies. nama kasut yang ramai kenal dengan logo anjing tu.  tahun 1958, sales manager dia makan malam kat rumah cu… |
 | 17:00 | tee RM89 dari brand lokal.  orang A: mahal gila. pasar malam RM20 dapat tiga. orang B: kain berapa gsm? bahu ada tape ta… |
 
 ## Ahad, 27 Dis 2026
@@ -387,7 +387,7 @@ Fokus: branding. Siri brand (field siri=brand0pakar, TANPA penanda dalam teks) 1
 |---|---|
 | 10:30 | buat 500 helai untuk launch pertama sebab 'harga seunit murah'  murah seunit, tapi 400 helai duduk dalam stor setahun 😅 |
 | 12:30 | kenapa baju yang paling kita sayang selalunya bukan yang paling mahal? (+3 reply) |
-| 17:00 | sebut SATU brand lokal yang korang beli bukan sebab sale.  tapi sebab memang suka.  kalau ramai sebut nama yang sama, ta… |
+| 17:00 | new balance tak mula dengan kasut.  tahun 1906 di boston, dia mula sebagai company buat arch support. alas tapak yang di… |
 
 ## Isnin, 4 Jan 2027
 
