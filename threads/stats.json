@@ -3,24 +3,13 @@
   {
    "likes": 0,
    "quotes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Behind The Scenes",
-   "text": "leher tee korang cepat longgar?\n\nteka sebab dia dulu sebelum tengok reply",
-   "time": "2026-12-04T05:39:26+0000",
-   "views": 8
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
    "replies": 0,
    "reposts": 0,
    "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "baju mahal tapi berkedut\n\nkalah dengan baju murah yang bergosok. setuju?",
-   "time": "2026-12-16T04:37:20+0000",
-   "views": 7
+   "tag": "Malaysia Threads",
+   "text": "selamat hari krismas untuk yang menyambut\n\nrehat elok2 hari ni",
+   "time": "2026-12-25T04:37:26+0000",
+   "views": 6
   },
   {
    "likes": 0,
@@ -54,6 +43,17 @@
    "text": "tee putih lagi susah nak pakai dari tee hitam.\n\nnipis sikit dah nampak dalam. kotor sikit semua orang nampak. setuju?",
    "time": "2026-12-18T02:37:31+0000",
    "views": 5
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "jom bagi kredit sikit.\n\nsebut SATU brand baju lokal yang korang berani beli online tanpa cuba dulu.\n\nsaiz tepat. kain sa",
+   "time": "2026-12-25T07:07:26+0000",
+   "views": 3
   },
   {
    "likes": 0,
@@ -126,7 +126,7 @@
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak cakap sikit, dari kaca mata orang yg da",
    "time": "2026-12-06T14:02:19+0000",
-   "views": 876
+   "views": 877
   },
   {
    "likes": 4,
@@ -236,7 +236,7 @@
    "tag": "Fashion Threads",
    "text": "masuk mall dari parking, panas ke sejuk dalam 10 saat\n\nbaju basah peluh terus kena aircond, tu yang menggigil. lap peluh",
    "time": "2026-12-14T01:05:00+0000",
-   "views": 352
+   "views": 353
   },
   {
    "likes": 2,
@@ -327,17 +327,6 @@
    "views": 227
   },
   {
-   "likes": 4,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Streetwear",
-   "text": "outfit paling selamat dalam dunia: tee hitam, jeans, kasut putih.\n\nkalau tak setuju, bagi versi korang",
-   "time": "2026-12-03T03:24:06+0000",
-   "views": 215
-  },
-  {
    "likes": 0,
    "quotes": 0,
    "replies": 0,
@@ -347,17 +336,6 @@
    "text": "tee berbau walaupun dah basuh?\n\nselalunya sebab dibiar dalam mesin lama lepas siap. sidai terus, jangan tunggu esok",
    "time": "2026-12-07T05:05:37+0000",
    "views": 210
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "baju yang muat elok kat bahu\n\nseparuh kerja dah siap",
-   "time": "2026-12-03T10:48:29+0000",
-   "views": 183
   },
   {
    "likes": 1,
@@ -380,11 +358,32 @@
    "text": "tee oversized yang labuh sampai paha\n\nbukan oversized. tu saiz salah 😅 setuju?",
    "time": "2026-12-12T03:00:27+0000",
    "views": 181
+  },
+  {
+   "likes": 2,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "main futsal malam, terus pergi makan\n\njersi cepat kering, tapi bau dia melekat. bawa satu tee kapas dalam beg.. siapa te",
+   "time": "2026-12-12T01:18:22+0000",
+   "views": 181
+  },
+  {
+   "likes": 2,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "makan nasi kandar pakai baju putih.. berani ke?\n\nkalau kena kuah, jangan gosok. tekan dengan tisu, bilas air sejuk dari ",
+   "time": "2026-12-05T00:39:26+0000",
+   "views": 164
   }
  ],
- "account_views_30d": 23428,
+ "account_views_30d": 22712,
  "account_views_daily": {
-  "2026-11-24": 838,
   "2026-11-25": 913,
   "2026-11-26": 390,
   "2026-11-27": 256,
@@ -414,7 +413,8 @@
   "2026-12-21": 168,
   "2026-12-22": 42,
   "2026-12-23": 94,
-  "2026-12-24": 55
+  "2026-12-24": 145,
+  "2026-12-25": 32
  },
  "followers": 25,
  "posts": {
@@ -1054,7 +1054,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "nampak ramai sembang pasal SVG minggu ni..\nada yg puji, ada yg bitter 😂\n\naku nak",
-   "views": 876
+   "views": 877
   },
   "2026-12-07_0830": {
    "likes": 0,
@@ -1450,7 +1450,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "masuk mall dari parking, panas ke sejuk dalam 10 saat\n\nbaju basah peluh terus ke",
-   "views": 352
+   "views": 353
   },
   "2026-12-14_1030": {
    "likes": 8,
@@ -1868,7 +1868,7 @@
    "shares": 0,
    "tag": "Branding",
    "text": "nama H&M tu ada cerita.\n\ntahun 1947, kedai pertama dia di sweden cuma jual baju ",
-   "views": 62
+   "views": 64
   },
   "2026-12-24_1700": {
    "likes": 0,
@@ -1880,7 +1880,51 @@
    "tag": "Branding",
    "text": "nak brand baju nampak premium?\n\nkotak hitam. tulisan emas. reben.\nbuka.. jahitan",
    "views": 15
+  },
+  "2026-12-25_1030": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "the north face. nama yang ramai kenal pada jaket.\n\ntapi nama tu sebenarnya meruj",
+   "views": 90
+  },
+  "2026-12-25_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Malaysia Threads",
+   "text": "selamat hari krismas untuk yang menyambut\n\nrehat elok2 hari ni",
+   "views": 6
+  },
+  "2026-12-25_1500": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "jom bagi kredit sikit.\n\nsebut SATU brand baju lokal yang korang berani beli onli",
+   "views": 3
+  },
+  "2026-12-25_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "reebok tu asalnya bukan nama reebok.\n\ntahun 1958 di bolton, england, dua beradik",
+   "views": 19
   }
  },
- "updated": "2026-12-24T20:50:03.542520+00:00"
+ "updated": "2026-12-25T20:49:59.917900+00:00"
 }
