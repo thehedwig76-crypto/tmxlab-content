@@ -1,9 +1,10 @@
 # Radar trend @tmxlab
 
-## Minggu 21–27 Dis 2026 (dikemas 25 Dis)
-- Sekolah buka 4 Jan 2027 (KPM). Belanja barang sekolah, kasut, baju.
+## Minggu 21–27 Dis 2026 (dikemas 26 Dis)
+- Sekolah buka 4 Jan 2027 (KPM). Belanja barang sekolah, kasut, baju sekolah.
+- Sale hujung tahun (Premium Outlets year end sale sampai 80%, The Star 14 Dis). Tahun baru 2027.
 - Ekonomi slow / sales perlahan dirasa owner bisnes kecil (isyarat Hasnan).
-- Viral: elaun praktikal RM800 (mStar 25 Dis), rebut 'single seat' dalam bas, artis terbeli kasut kulit babi.
+- Basi (jangan guna lepas 27 Dis): elaun praktikal RM800, rebut 'single seat' bas, artis terbeli kasut kulit babi.
 - Google Year in Search 2026 Malaysia: Rembayung, mamak lewat malam (SAYS 10 Dis).
-- Krismas & sale hujung tahun. Raya 2027 awal (~9–10 Mac), Ramadan ~8 Feb.
+- Raya 2027 awal (~9–10 Mac), Ramadan ~8 Feb, CNY 6–7 Feb.
 - Elak: politik (BN keluar kerajaan 21 Dis), kes jenayah & gangguan seksual.

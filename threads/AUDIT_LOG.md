@@ -595,3 +595,27 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 - 25 Dis 23:35: 27 Dis 15:00 diganti dgn ayat Hasnan sendiri (bulan 12 sekolah, bulan 2 puasa, bulan 3 raya, ekonomi slow). Gaya ayat Hasnan = rujukan 'nampak manusia'.
 - 25 Dis 23:45: tema ekonomi slow/survive bisnes ditambah (11, 18, 25 Jan 17:00). Kalendar trend Jan–Mac & threads/TREND.md dibuat. Radar trend mingguan (Ahad malam) dicipta.
 - 25 Dis 23:45: peraturan teras 'trend = pintu, branding = rumah'. 5, 6, 7 Jan diikat balik ke branding (beg sekolah ada brand, rembayung, 'jom mamak').
+
+## 26 Dis 2026 (10:40) — audit harian
+- 30 hari: **22,712** view (25 Dis 23,428, -716). Follower **25** (sama).
+- Sehari: 22 Dis 42 · 23 Dis 94 · 24 Dis **145** (dikemas dari 55) · 25 Dis **32** (stats diambil 04:49 pagi 26 Dis, belum penuh).
+- **25 Dis ikut view**: 10:30 The North Face 'nama yang ramai kenal pada jaket..' **90** (tertinggi sejak 14 Dis) · 17:00 Reebok 1958 19 · 12:30 ucapan krismas 6 · 15:00 crowdsource 'sebut SATU brand lokal..' 3. 0 like, 0 reply orang luar.
+- Purata 7 hari (19–25 Dis, n=26) = 21.5 (median 15). Ambang meletup 43 → **meletup: North Face 90, H&M 64 (24 Dis), Nike 55 (22 Dis)**. Semua cerita asal nama brand sebenar.
+- Purata slot 19–25 Dis: 12:30 = 28.7 · 10:30 = 27 · 08:30 = 23 (n=1) · 15:00 = 16.7 · 17:00 = 14.7 · 18:30 = 2.
+- Purata jenis: cerita asal brand (North Face, H&M, Nike, ASICS, Reebok) ≈ 50 · perangai baju/branding hipotetikal ≈ 10 · crowdsource BR1 kali kedua 3 (21 Dis 38) · trend tulen (krismas) 6.
+- skipped_late: tiada baru sejak 24 Dis (jumlah kekal 5). 25 Dis semua 4 post keluar ikut masa (+7 min). 26 Dis 08:30 keluar 08:37.
+- Trend hari ni (web search): sale hujung tahun, sekolah buka 4 Jan, tahun baru. Tiada berita brand baju lokal panas. Elaun RM800 & single seat bas dah basi (viral ~25 Dis).
+
+**Apa diubah** (8, lama dlm simpanan.json tanda 'audit 2026-12-26'):
+- 26 Dis 17:00: sale troli (trend tulen, hari tu dah ada 08:30 trend tulen) → troli 7 checkout 1, yg 1 tu brand dah pernah beli (trend + brand).
+- 27 Dis 12:30: reply terakhir soalan 'panggil apa?' dibuang (hari tu 15:00 ayat Hasnan dah bersoalan) → tutup 'cuba tengok jahitan dia'.
+- 28 Dis 17:00: 'tahun depan aku nak berubah.. korang jenis mana?' (ada/ada simetri, tiada brand) → kawan yg tiap tahun cakap nak buka brand baju sendiri.
+- 29 Dis 17:00: elaun praktikal RM800 (basi, tiada brand) → baju sekolah takde logo tapi mak2 tetap ke kedai sama (sekolah buka + brand = percaya).
+- 21 Jan 08:30: 'itu bukan percaya. itu berjudi.' (hikmat simetri) → deposit penuh, tiap malam check wasap.
+- 18 Feb 22:00: aforisme 'design buat orang follow..' → asal logo Kappa: photoshoot baju renang 1969, siluet dua model; syarikat stokin Turin 1916. Fakta: theiconic.com.au 'Behind the logo: Kappa', footballshirtculture.com 'Kappa Omini logo'.
+- 4 Mac 22:00: aforisme 'cantik buat orang beli..' → Timberland: Abington Shoe Company, but Timberland 1973, syarikat tukar nama 1978. Fakta: Wikipedia Timberland (company).
+- 28 Mac 17:00: aforisme 'harga, orang lupa..' → baju kecut lepas basuh pertama, 3 tahun ingat kedai.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dalam post akan datang. Siri brand0pakar tak disentuh. JADUAL.md dijana semula.
+
+**Hipotesis**: cerita asal nama/logo brand = satu-satunya format yg konsisten >40 view. Crowdsource BR1 dah mati di 15:00 (3). Audit seterusnya terus tukar aforisme/hikmat Jan–Mac jadi cerita brand (Fila, Crocs, Kappa dah guna) 1–2 sehari. Tangga semasa: 4K (rekod 3,876).
+**Baki**: 29 Dis 18:30 single seat bas (basi) dikekalkan sebab dah capai had 8 perubahan; audit esok boleh tukar.

@@ -318,7 +318,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | 08:30 | semalam krismas, bulan depan tahun baru cina, bulan 3 raya.  malaysia je boleh makan kek, limau mandarin dengan rendang … |
 | 12:30 | kalau ada 'wrapped' untuk baju macam spotify..  aku rasa ramai punya top 1 sama. tee hitam yang sama, pakai 200 kali tah… |
 | 15:00 | hush puppies. nama kasut yang ramai kenal dengan logo anjing tu.  tahun 1958, sales manager dia makan malam kat rumah cu… |
-| 17:00 | sale hujung tahun. masuk troli 7 barang. checkout 1.  selebihnya 'simpan dulu, nanti fikir'. sampai tahun depan pun tak … |
+| 17:00 | sale hujung tahun. masuk troli 7 barang. checkout 1.  yg 1 tu biasanya brand yg dah pernah beli.. yg 6 lagi brand baru k… |
 
 ## Ahad, 27 Dis 2026
 
@@ -336,7 +336,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | 08:30 | budak2 sekarang ingat semua baju datang dari shopee 😂  tak terfikir pun ada orang potong kain, jahit, lipat satu-satu se… |
 | 12:30 | beli kasut sekolah anak saiz besar sikit sebab 'nanti dia membesar'.  bulan 6 kasut masih longgar. hujung tahun dah koya… |
 | 15:00 | BRAND OWNER, 5 BENDA NAK SETTLE SEBELUM 2027  bukan design baru. benda asas yang ramai tangguh.  1. daftar cap dagangan … (+4 reply) |
-| 17:00 | ada orang tiap hujung tahun mesti cakap 'tahun depan aku nak berubah'.  ada orang terus buat je, tak umum apa-apa.  kora… |
+| 17:00 | hujung tahun mesti ada kawan cakap 'tahun depan aku nak buka brand baju sendiri'.  ayat sama dia cakap tahun lepas.. dan… |
 
 ## Selasa, 29 Dis 2026
 
@@ -344,7 +344,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | ada satu brand baju, tulisan jepun besar kat dada. ramai ingat brand jepun.  sebenarnya british. asal dari cheltenham, e… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
-| 17:00 | elaun praktikal RM800 sebulan, kerja kat KL.  sewa bilik, minyak, tol, makan.. kira sendiri la.  viral minggu ni. korang… |
+| 17:00 | beli baju sekolah anak, logo brand pun tak ada.  tapi mak2 tetap pergi kedai yg sama tiap tahun. sebab tahun lepas punya… |
 | 18:30 | gaduh rebut single seat dalam bas pun boleh viral.  tapi jujur, single seat tu memang kerusi paling mahal dalam bas. tak… |
 
 ## Rabu, 30 Dis 2026
@@ -529,7 +529,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | bayar deposit penuh sebelum tengok sampel  itu bukan percaya. itu berjudi. |
+| 08:30 | bayar deposit penuh sebelum tengok sampel  lepas tu tiap malam check wasap, tunggu gambar baju siap.. doa je la kain dia… |
 | 12:30 | tagline yang melekat biasanya pendek, senang sebut, dan ada janji.  bukan senarai kelebihan. bukan ayat panjang macam vi… |
 | 17:00 | kain 'single jersey' tu kain tee yang paling biasa  satu muka licin, satu muka berbulu halus. ringan, sesuai cuaca panas… |
 
@@ -755,7 +755,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | baju takde label saiz, takde label cara jaga.  kecik je benda tu, tapi terus rasa macam baju borong. |
 | 12:30 | brand jarang dikenal lepas orang nampak sekali.  orang kena nampak berulang-ulang, dalam rupa yang sama, baru dia mula i… |
-| 22:00 | design buat orang follow. kualiti buat orang tag kawan. |
+| 22:00 | logo kappa tu, dua orang duduk belakang-belakang.. bukan dilukis designer.  tahun 1969 ada photoshoot iklan baju renang.… |
 
 ## Jumaat, 19 Feb 2027
 
@@ -867,7 +867,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | jual baju raya, tapi gambar produk diambil bulan puasa jam 3 petang  model dah lapar, muka pun ikut lapar 😂 ada tak? |
 | 12:30 | pernah nampak baju watak kartun atau kelab bola, tapi dijual brand lain?  itu lesen. brand A bayar pemilik nama atau wat… |
-| 22:00 | cantik buat orang beli. selesa buat orang pakai lagi. |
+| 22:00 | timberland tu asalnya bukan nama syarikat.  syarikat dia nama Abington Shoe Company. tahun 1973 keluar satu but kuning k… |
 
 ## Jumaat, 5 Mac 2027
 
@@ -1059,7 +1059,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | brand baru takut buat saiz besar sebab takut tak laku.  padahal ramai je yang cari XXL, 3XL.. tapi tak jumpa. |
 | 12:30 | brand lokal yang korang paling setia, kenapa? (+3 reply) |
-| 17:00 | harga, orang lupa. kualiti, orang ingat. |
+| 17:00 | beli baju murah, seminggu lepas tu dah lupa berapa harga dia.  tapi kalau baju tu kecut lepas basuh pertama.. 3 tahun pu… |
 
 ## Isnin, 29 Mac 2027
 
