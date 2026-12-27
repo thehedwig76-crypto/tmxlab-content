@@ -327,7 +327,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | 08:30 | cuti sekolah tinggal seminggu je lagi.  mak ayah: lega. budak2: tak sedia. kedai buku: tengah kira untung 😂 |
 | 12:30 | orang selalu panggil bidang aku ni 'printing'. aku x salahkan. aku pun mula dari printing.. sijil kemahiran aku pun prin… (+5 reply) |
 | 15:00 | dah beberapa bulan ekonomi rasa slow.  bulan 1 anak masuk sekolah. bulan 2 puasa. bulan 3 raya.  korang terasa tak beban… (+2 reply) |
-| 17:00 | ramai membesar pakai kasut sekolah Bata. ramai juga ingat Bata ni brand malaysia.  sebenarnya Bata lahir tahun 1894 di Z… |
+| 17:00 | kasut sekolah Bata. ramai yg membesar dengan kasut ni, sampai ada yg sangka dia brand malaysia.  padahal Bata lahir tahu… |
 
 ## Isnin, 28 Dis 2026
 
@@ -335,17 +335,17 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | budak2 sekarang ingat semua baju datang dari shopee 😂  tak terfikir pun ada orang potong kain, jahit, lipat satu-satu se… |
 | 12:30 | beli kasut sekolah anak saiz besar sikit sebab 'nanti dia membesar'.  bulan 6 kasut masih longgar. hujung tahun dah koya… |
-| 15:00 | BRAND OWNER, 5 BENDA NAK SETTLE SEBELUM 2027  bukan design baru. benda asas yang ramai tangguh.  1. daftar cap dagangan … (+4 reply) |
+| 15:00 | brand owner, sebelum masuk 2027 ni ada benda kecik yg selalu kita tangguh..  nama brand dah daftar MyIPO ke belum? sah 1… (+4 reply) |
 | 17:00 | hujung tahun mesti ada kawan cakap 'tahun depan aku nak buka brand baju sendiri'.  ayat sama dia cakap tahun lepas.. dan… |
 
 ## Selasa, 29 Dis 2026
 
 | Masa | Post |
 |---|---|
-| 08:30 | ada satu brand baju, tulisan jepun besar kat dada. ramai ingat brand jepun.  sebenarnya british. asal dari cheltenham, e… (+2 reply) |
+| 08:30 | ada satu brand baju, tulisan jepun besar kat dada. mesti orang sangka brand jepun kan.  rupanya british. asal dari cheltenham… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
 | 17:00 | beli baju sekolah anak, logo brand pun tak ada.  tapi mak2 tetap pergi kedai yg sama tiap tahun. sebab tahun lepas punya… |
-| 18:30 | gaduh rebut single seat dalam bas pun boleh viral.  tapi jujur, single seat tu memang kerusi paling mahal dalam bas. tak… |
+| 18:30 | hari ni speed buat live kat malaysia lagi.  bila youtuber besar datang, semua orang nak masuk frame. baju paling cantik … |
 
 ## Rabu, 30 Dis 2026
 
@@ -353,8 +353,8 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | 12 orang beli kasut hari pertama kedai dibuka. kedai pulak tak cukup duit baki.  owner suruh semua bawa balik kasut dulu… (+2 reply) |
 | 12:30 | musim cuti ni orang share gambar jalan-jalan.  langkawi. jepun. korea.  ada jugak geng yang 'jalan-jalan' ke mall yang s… |
+| 15:00 | esok hari terakhir 2026.  kalau baju dalam almari boleh cakap, tee yg paling lusuh tu mesti kata 'aku la yg kerja paling… |
 | 17:00 | pakcik kat kampung yang pakai seluar trek tiga jalur sejak zaman sekolah.  kain dah nipis, jalur dah pudar, tapi tetap p… |
-| 21:00 | kes artis terbeli kasut kulit babi minggu ni buat ramai terus belek label kasut sendiri.  label selalunya tulis 'genuine… |
 
 ## Khamis, 31 Dis 2026
 
@@ -481,7 +481,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | nak buat brand streetwear, tapi semua design cuma tulisan font sama  font bukan identiti. cerita tu identiti. |
+| 08:30 | brand streetwear baru.  design pertama: tulisan nama brand. design kedua: tulisan nama brand, warna lain. design ketiga.… |
 | 12:30 | kenapa warna kain lain sikit dari kod pantone?  kain diwarna ikut kelompok. setiap kelompok boleh beza sikit. sebab tu a… |
 | 17:00 | nak buat experiment kecil.  sebut SATU brand baju lokal yang korang beli sekali, lepas tu terus repeat.  nak tengok bran… |
 
@@ -603,7 +603,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | tempah jersi team 2 minggu sebelum perlawanan  itu bukan tempah. itu doa 😂 |
 | 12:30 | tapak merah kasut louboutin bermula dengan cat kuku.  awal 1990-an, christian louboutin rasa prototaip kasut dia nampak … |
-| 17:00 | COS tu satu kumpulan dengan H&M.  kedai lain, gaya lain, harga lain. ramai ingat brand lain terus 😂 |
+| 17:00 | COS tu satu kumpulan dengan H&M.  kedai lain, gaya lain, harga lain. boleh je orang shopping kat COS sambil kutuk H&M.. … |
 
 ## Ahad, 31 Jan 2027
 
@@ -763,7 +763,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | kain baju raya cantik, tapi jahitan tepi dah bergelombang  dari jauh cantik. dekat2, nampak. |
 | 12:30 | jersi raya untuk team futsal kampung  sublimation full print sesuai. tapi bagi design sebulan awal. ada team buat jersi … |
-| 22:00 | dulu nak buat brand baju: kena ada kedai. sekarang nak buat brand baju: kena ada phone, sabar, dan konsisten.  modal mak… |
+| 22:00 | dulu nak buat brand baju kena ada kedai dulu. sekarang? phone, ring light, dan sabar yg tebal 😅  modal makin kecik, tapi… |
 
 ## Sabtu, 20 Feb 2027
 

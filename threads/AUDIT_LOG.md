@@ -619,3 +619,26 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: cerita asal nama/logo brand = satu-satunya format yg konsisten >40 view. Crowdsource BR1 dah mati di 15:00 (3). Audit seterusnya terus tukar aforisme/hikmat Jan–Mac jadi cerita brand (Fila, Crocs, Kappa dah guna) 1–2 sehari. Tangga semasa: 4K (rekod 3,876).
 **Baki**: 29 Dis 18:30 single seat bas (basi) dikekalkan sebab dah capai had 8 perubahan; audit esok boleh tukar.
+
+## 27 Dis 2026 (10:40) — audit harian
+- 30 hari: **21,923** view (26 Dis 22,712, -789). Follower **26** (+1).
+- Sehari: 24 Dis 145 · 25 Dis **89** (dikemas dari 32) · 26 Dis **67**.
+- **26 Dis ikut view**: 17:00 'sale hujung tahun. troli 7 barang. checkout 1..' **45** (1 reply) · 15:00 Hush Puppies 1958 29 · 08:30 'krismas, CNY, raya.. malaysia' 22 · 12:30 'wrapped untuk baju' 13. 0 like.
+- Purata 7 hari (20–26 Dis, n=26) = 23.1 (median 15). Ambang meletup 46 → semalam **tiada meletup** (troli 45 nyaris). Dalam 7 hari: North Face 92, H&M 64, Nike 55.
+- Purata slot 20–26 Dis: 10:30 = 30.6 (n=5, North Face naikkan) · 12:30 = 27.9 · 08:30 = 22 (n=1) · 15:00 = 19.8 · 17:00 = 18.9 · 18:30 = 2.
+- Purata jenis: cerita asal brand ≈ 47 (6 post) · trend + brand (troli) 45 · trend tulen ≈ 14 (krismas 6, 08:30 22) · perangai baju/branding hipotetikal ≈ 10.
+- skipped_late: tiada baru (jumlah 5: 15 Dis ×3, 24 Dis ×2). 26 & 27 Dis semua keluar +7 min.
+- Trend (web search 27 Dis): **iShowSpeed live di Malaysia 29 Dis 12 tgh hari** (Malay Mail 26 Dis), sekolah buka 4 Jan + jualan Rahmah back to school (KPDN), tahun baru. Elak: politik (rencana 'move on' / drama politik).
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2026-12-27 audit'):
+- 27 Dis 17:00 Bata: buang pembuka templat 'ramai ingat.. sebenarnya'. Fakta 1894 Zlín & masuk Malaysia 1930 disemak (Bata 95 thn di Malaysia, Business Today 29 Sep 2025; bata.com/my).
+- 28 Dis 15:00: 'BRAND OWNER, 5 BENDA..' (senarai bernombor, 'konsisten', 'dipercayai') → borak santai, isi sama dlm 4 reply, tanpa soalan.
+- 29 Dis 08:30 Superdry: 'ramai ingat.. sebenarnya british' → 'mesti orang sangka.. rupanya british'.
+- 29 Dis 18:30: single seat bas (basi, trend tulen) → iShowSpeed live di Malaysia + owner brand lokal doa dia tersarung baju brand kita (trend + brand, satu soalan hari tu).
+- 30 Dis 21:00 kasut kulit babi (slot 21:00 dilarang + basi) → **30 Dis 15:00** 'esok hari terakhir 2026.. tee paling lusuh kerja paling kuat' (baju).
+- 15 Jan 08:30: 'font bukan identiti. cerita tu identiti.' (hikmat + korporat) → design 1, 2, 3 tulisan nama brand 'ha teka la 😂'.
+- 30 Jan 17:00 COS: buang 'ramai ingat' → 'shopping kat COS sambil kutuk H&M.. duit masuk poket sama'.
+- 19 Feb 22:00: buang 'konsisten' & hikmat simetri 'modal makin kecil. persaingan makin besar.'
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dlm post akan datang, tiada slot 10:30/21:00 akan datang. Siri brand0pakar tak disentuh. JADUAL.md dijana semula.
+
+**Hipotesis**: trend + brand (troli 45) hampir sama kuat dgn cerita asal brand (≈47). Uji iShowSpeed 29 Dis 18:30 — slot 18:30 lemah (2, n=1) tapi Insights kata Selasa 5–8mlm aktif. Kalau ≥46, Jan tambah 1 post trend + brand seminggu di 08:30. Tangga semasa: 4K (rekod 3,876).
