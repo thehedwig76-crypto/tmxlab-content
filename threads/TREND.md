@@ -1,5 +1,17 @@
 # Radar trend @tmxlab
 
+## Minggu 28 Dis 2026 – 3 Jan 2027 (radar trend 27 Dis)
+Tema panas (selamat) + sudut branding:
+1. **Back to school 4 Jan** (KPM susun semula 9 Dis, tarikh kekal 4 Jan). BAP naik RM150 ke RM200 seorang untuk 2027. Peruncit kata harga barang sekolah naik ~10%; mak ayah guna semula baju sekolah, abang turun ke adik (The Star 21 Dis). Sudut: baju yg tahan setahun = brand tanpa logo; kasut cari jenama sama sebab dah tahu tahan.
+2. **Kos sara hidup / kuasa beli tertekan** (BMI, Malay Mail 17 Nov; inflasi kos dipindah ke pengguna, The Star 23 Nov). Tarif elektrik mekanisme baru 1 Jan 2027 lindungi isi rumah (NST Dis). Sudut: orang beli kurang, tapi pilih brand yg dah dipercayai.
+3. **Tahun baru 2027**: festival tahun baru Tourism Malaysia di Dataran Merdeka (5 hari, jangkaan 200K pengunjung; The Star 14 Dis), azam, sale hujung tahun. Sudut: kasut/baju selesa countdown, azam kurang beli baju vs sale.
+4. **iShowSpeed live di Malaysia 29 Dis** (Asia tour part 2; Malay Mail 5 & 26 Dis). Dah dipakai 29 Dis 18:30. Basi lepas 31 Dis.
+5. **Fesyen dunia: Pantone Colour of the Year 2027 = Aqua Splash** (FashionUnited 1 Dis, Dezeen). Sudut: brand besar keluar koleksi warna ni, teka masuk bazar ramadan.
+Data minggu lepas (stats 20–26 Dis): cerita asal brand ≈47 view, trend + brand (troli sale) 45, trend tulen ≈14, branding abstrak ≈10. View sehari 42–168.
+**Fokus minggu depan**: back to school + duit ketat dgn sudut brand/baju, cerita asal brand kekal 12:30. Post trend tulen maks 1 sehari.
+**Minggu depannya (4–10 Jan)**: gaji Januari panjang, bisnes perlahan awal tahun, mula sebut CNY (6–7 Feb) & tempahan raya.
+Elak: politik, kes jenayah/dadah, kemalangan, isu agama.
+
 ## Kemas 27 Dis (audit harian)
 - iShowSpeed live di Malaysia 29 Dis 12 tgh hari (Malay Mail 26 Dis). Dipakai 29 Dis 18:30 (sudut brand lokal). Basi lepas 31 Dis.
 - Jualan Rahmah back to school (KPDN) sepanjang cuti sekolah.

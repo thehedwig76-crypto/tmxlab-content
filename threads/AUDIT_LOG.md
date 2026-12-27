@@ -642,3 +642,8 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 - Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dlm post akan datang, tiada slot 10:30/21:00 akan datang. Siri brand0pakar tak disentuh. JADUAL.md dijana semula.
 
 **Hipotesis**: trend + brand (troli 45) hampir sama kuat dgn cerita asal brand (≈47). Uji iShowSpeed 29 Dis 18:30 — slot 18:30 lemah (2, n=1) tapi Insights kata Selasa 5–8mlm aktif. Kalau ≥46, Jan tambah 1 post trend + brand seminggu di 08:30. Tangga semasa: 4K (rekod 3,876).
+
+## 27 Dis 2026 (21:45) — radar trend mingguan
+- Tema: back to school 4 Jan (BAP RM200), kos sara hidup/beli kurang, tahun baru (Dataran Merdeka), iShowSpeed 29 Dis, Pantone 2027 Aqua Splash. Butiran & sumber: TREND.md.
+- Diubah (5, lama dlm simpanan.json tanda '2026-12-27 radar trend'): 30 Dis 12:30 mall aircond (trend tulen) → duit ketat, orang beli kurang tapi dari brand dipercayai (satu soalan hari tu) · 31 Dis 15:00 bunga api KLCC → countdown Dataran Merdeka, jangan pakai kasut baru · 1 Jan 08:30 baju tidur → Pantone Aqua Splash · 2 Jan 17:00 soalan 'bangga 2026' (trend tulen) → baju sekolah abang turun ke adik · 4 Jan 17:00 'jam 7 pagi' (trend tulen) → BAP RM200 + kasut jenama sama.
+- Semakan: 437 post, id unik & sepadan time, ≤500 aksara, tiada → — –, maks 1 soalan sehari, ≥2 post sehari sentuh baju/brand 28 Dis–4 Jan. JADUAL.md dijana semula dari 28 Dis.

@@ -342,7 +342,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | ada satu brand baju, tulisan jepun besar kat dada. mesti orang sangka brand jepun kan.  rupanya british. asal dari cheltenham… (+2 reply) |
+| 08:30 | ada satu brand baju, tulisan jepun besar kat dada. mesti orang sangka brand jepun kan.  rupanya british. asal dari chelt… (+2 reply) |
 | 12:30 | 'chuck taylor' kat kasut converse tu bukan nama designer.  dia jurujual converse sejak 1920-an. jelajah amerika, buat kl… |
 | 17:00 | beli baju sekolah anak, logo brand pun tak ada.  tapi mak2 tetap pergi kedai yg sama tiap tahun. sebab tahun lepas punya… |
 | 18:30 | hari ni speed buat live kat malaysia lagi.  bila youtuber besar datang, semua orang nak masuk frame. baju paling cantik … |
@@ -352,7 +352,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | 12 orang beli kasut hari pertama kedai dibuka. kedai pulak tak cukup duit baki.  owner suruh semua bawa balik kasut dulu… (+2 reply) |
-| 12:30 | musim cuti ni orang share gambar jalan-jalan.  langkawi. jepun. korea.  ada jugak geng yang 'jalan-jalan' ke mall yang s… |
+| 12:30 | hujung tahun ni semua orang cakap benda sama. barang naik, gaji tak naik 😅  tapi orang tak berhenti beli baju terus. dia… |
 | 15:00 | esok hari terakhir 2026.  kalau baju dalam almari boleh cakap, tee yg paling lusuh tu mesti kata 'aku la yg kerja paling… |
 | 17:00 | pakcik kat kampung yang pakai seluar trek tiga jalur sejak zaman sekolah.  kain dah nipis, jalur dah pudar, tapi tetap p… |
 
@@ -362,14 +362,14 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | juara wimbledon tiga kali. lepas tu dia buat baju polo.  nama dia fred perry. tahun 1952, polo dengan logo daun laurel m… |
 | 12:30 | dah hujung tahun.  terima kasih yang selalu singgah baca, reply, share. walaupun sikit, semua aku nampak.  jumpa tahun d… |
-| 15:00 | malam ni ada yang nak ke KLCC tengok bunga api.  ada yang dah plan tidur pukul 10 sebab esok kerja.  dua-dua betul. janj… |
+| 15:00 | malam ni yg nak pergi countdown kat dataran merdeka, pakai kasut yg dah biasa pakai. jangan kasut baru 😂  berdiri berjam… |
 | 17:00 | azam 2027 yang paling banyak orang sebut: nak kurus. nak simpan duit. nak kurangkan beli baju.  biasanya tiga-tiga gugur… |
 
 ## Jumaat, 1 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 08:30 | selamat tahun baru 2027.  hari pertama, dan ramai yang masih pakai baju tidur sampai tengah hari. tak apa. cuti. |
+| 08:30 | tahun baru, warna baru jugak.  pantone dah umum warna 2027: aqua splash. biru air yg terang tu.  tengok la nanti, brand2… |
 | 12:30 | 2016 tu dah 11 tahun lepas.  ingat fesyen masa tu? seluar koyak lutut, snapback, kasut putih tapak tebal..  ada yang dah… |
 | 17:00 | orang malaysia bila nampak 'sale 70%' terus lupa azam yang baru buat semalam 😂 |
 
@@ -379,7 +379,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | makcik-makcik kalau beli kain pasang, raba dulu, tarik, terawang ke lampu, kadang siap bau.  QC paling ketat kat malaysi… |
 | 12:30 | tag nama kat baju sekolah.  dulu tulis guna pen marker kat kolar, dua kali basuh dah hilang. sekarang ada orang upah sul… |
-| 17:00 | tahun 2026 korang paling bangga dengan apa?  satu benda je. kecil pun tak apa. |
+| 17:00 | musim beli barang sekolah ni ramai mak ayah buat keputusan sama.. baju sekolah abang, turun kat adik.  kalau baju tu mas… |
 
 ## Ahad, 3 Jan 2027
 
@@ -395,7 +395,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | hari pertama sekolah.  budak darjah 1 nangis dalam kelas. mak dia nangis kat luar pagar. cikgu je yang tenang.  semangat… |
 | 12:30 | baju sekolah putih minggu pertama: putih berseri. minggu ketiga: putih kekuningan. bulan tiga: kita redha je la 😂 |
-| 17:00 | jam pukul 7 pagi dah kembali.  selamat datang semula rutin. tak rindu pun 😩 |
+| 17:00 | bantuan awal persekolahan tahun ni RM200 seorang.  mak ayah dah kira dalam kepala. kasut, beg, baju, stokin.. RM200 tu h… |
 
 ## Selasa, 5 Jan 2027
 
