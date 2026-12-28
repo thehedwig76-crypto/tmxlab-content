@@ -335,7 +335,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | budak2 sekarang ingat semua baju datang dari shopee 😂  tak terfikir pun ada orang potong kain, jahit, lipat satu-satu se… |
 | 12:30 | beli kasut sekolah anak saiz besar sikit sebab 'nanti dia membesar'.  bulan 6 kasut masih longgar. hujung tahun dah koya… |
-| 15:00 | brand owner, sebelum masuk 2027 ni ada benda kecik yg selalu kita tangguh..  nama brand dah daftar MyIPO ke belum? sah 1… (+4 reply) |
+| 15:00 | ellesse. bunyi macam nama perempuan kan..  rupanya huruf L dan S. inisial founder dia, leonardo servadio. orang italy se… |
 | 17:00 | hujung tahun mesti ada kawan cakap 'tahun depan aku nak buka brand baju sendiri'.  ayat sama dia cakap tahun lepas.. dan… |
 
 ## Selasa, 29 Dis 2026
@@ -363,7 +363,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | 08:30 | juara wimbledon tiga kali. lepas tu dia buat baju polo.  nama dia fred perry. tahun 1952, polo dengan logo daun laurel m… |
 | 12:30 | dah hujung tahun.  terima kasih yang selalu singgah baca, reply, share. walaupun sikit, semua aku nampak.  jumpa tahun d… |
 | 15:00 | malam ni yg nak pergi countdown kat dataran merdeka, pakai kasut yg dah biasa pakai. jangan kasut baru 😂  berdiri berjam… |
-| 17:00 | azam 2027 yang paling banyak orang sebut: nak kurus. nak simpan duit. nak kurangkan beli baju.  biasanya tiga-tiga gugur… |
+| 17:00 | azam 2027 yg orang selalu sebut: nak kurus. nak simpan duit. nak kurangkan beli baju.  yg last tu kalau owner brand baju… |
 
 ## Jumaat, 1 Jan 2027
 
@@ -562,7 +562,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | kemeja slim fit, butang kat perut dah tegang  bukan salah kemeja. masa untuk naik satu saiz 😅 |
-| 12:30 | identiti visual tu bukan logo je.  warna. font. gaya gambar. cara lipat baju dalam parcel. bunyi caption.  bila semua ni… |
+| 12:30 | logo brand tu kalau tutup pun, orang still boleh teka sebenarnya.  warna dia. font dia. gaya gambar. cara lipat baju dal… |
 | 17:00 | gaji januari dah masuk ke belum? 😂  lepas ni dua minggu je, dah mula fikir duit raya dengan baju raya pulak. |
 
 ## Selasa, 26 Jan 2027
@@ -601,7 +601,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | tempah jersi team 2 minggu sebelum perlawanan  itu bukan tempah. itu doa 😂 |
+| 08:30 | tempah jersi team 2 minggu sebelum perlawanan..  lepas tu tiap hari wasap tanya 'bang dah siap ke' 😂 |
 | 12:30 | tapak merah kasut louboutin bermula dengan cat kuku.  awal 1990-an, christian louboutin rasa prototaip kasut dia nampak … |
 | 17:00 | COS tu satu kumpulan dengan H&M.  kedai lain, gaya lain, harga lain. boleh je orang shopping kat COS sambil kutuk H&M.. … |
 
@@ -1034,7 +1034,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | tee 'free size' yang muat semua orang kecuali korang  free size selalunya satu saiz untuk badan purata je 😂 |
-| 12:30 | ramai tak tahu, banyak brand baju tak ada kilang sendiri.  brand tu design, pilih kain, tetapkan standard. kilang lain y… |
+| 12:30 | banyak brand baju besar tak ada kilang sendiri pun.  brand tu design, pilih kain, set standard. kilang lain yg potong da… |
 | 17:00 | buka brand baju ni macam buka kedai makan.  bulan pertama ramai sebab member datang. bulan ketiga baru tahu, orang datan… |
 
 ## Jumaat, 26 Mac 2027

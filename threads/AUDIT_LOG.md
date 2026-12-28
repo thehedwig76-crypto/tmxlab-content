@@ -647,3 +647,23 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 - Tema: back to school 4 Jan (BAP RM200), kos sara hidup/beli kurang, tahun baru (Dataran Merdeka), iShowSpeed 29 Dis, Pantone 2027 Aqua Splash. Butiran & sumber: TREND.md.
 - Diubah (5, lama dlm simpanan.json tanda '2026-12-27 radar trend'): 30 Dis 12:30 mall aircond (trend tulen) → duit ketat, orang beli kurang tapi dari brand dipercayai (satu soalan hari tu) · 31 Dis 15:00 bunga api KLCC → countdown Dataran Merdeka, jangan pakai kasut baru · 1 Jan 08:30 baju tidur → Pantone Aqua Splash · 2 Jan 17:00 soalan 'bangga 2026' (trend tulen) → baju sekolah abang turun ke adik · 4 Jan 17:00 'jam 7 pagi' (trend tulen) → BAP RM200 + kasut jenama sama.
 - Semakan: 437 post, id unik & sepadan time, ≤500 aksara, tiada → — –, maks 1 soalan sehari, ≥2 post sehari sentuh baju/brand 28 Dis–4 Jan. JADUAL.md dijana semula dari 28 Dis.
+
+## 28 Dis 2026 (10:40) — audit harian
+- 30 hari: **21,660** view (27 Dis 21,923, -263). Follower **26** (sama).
+- Sehari: 25 Dis 89 · 26 Dis **124** (dikemas dari 67) · 27 Dis **70**.
+- **27 Dis ikut view**: 17:00 'kasut sekolah Bata. ramai yg membesar dengan kasut ni..' **54** · 12:30 'orang selalu panggil bidang aku ni printing' 25 (5 reply sendiri) · 08:30 'cuti sekolah tinggal seminggu' 12 · 15:00 'ekonomi rasa slow' 7 (2 reply). 0 like.
+- Purata 7 hari (21–27 Dis, n=26) = 25.0 (median 16). Ambang meletup 50 → **Bata 54 meletup**; troli 26 Dis 17:00 pun dah naik ke 51.
+- Purata slot 21–27 Dis: 10:30 = 36 (n=4) · 12:30 = 26.6 (n=7) · 17:00 = 26.3 (n=7) · 15:00 = 20 · 08:30 = 18 (n=2) · 21:00 = 17 · 18:30 = 3.
+- Purata jenis: cerita asal brand ≈ 43.5 (8 post: TNF 92, H&M 64, Nike 56, Bata 54) · trend + brand ≈ 30 (troli 51, RM50 juta 38, wrapped 13, ekonomi slow 7) · trend tulen ≈ 15 · perangai baju/branding hipotetikal ≈ 12.
+- skipped_late: tiada baru (jumlah 5: 15 Dis ×3, 24 Dis ×2). 27 & 28 Dis 08:30 keluar +7 min.
+- Trend (web search 28 Dis): tiada isu baju/brand baru yg panas. Kekal: sekolah buka 4 Jan, kos sara hidup (inflasi rasmi vs realiti, Malay Mail), tahun baru. Elak: politik, isu agama/gender yg viral.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2026-12-28 audit'):
+- 28 Dis 15:00: tips MyIPO + 4 reply tips (format tips/branding ≈10 view) → cerita asal nama Ellesse (L.S. = Leonardo Servadio, 1959 Perugia, ski dulu baru tenis, logo separuh bola tenis separuh hujung ski). Fakta: Wikipedia Ellesse, Sneaker Freaker 'the story of the semi-palla'. Reply lama dibuang.
+- 31 Dis 17:00: azam 2027 (trend tulen, hari tu dah ada 12:30 terima kasih) → azam 'kurang beli baju' + owner brand baju x lena tidur (trend + brand).
+- brand0pakar, buang gaya AI je (fakta kekal): 12 Jan adidas–Karhu ('aset brand paling mahal dibeli paling murah') · 25 Jan identiti visual ('identiti', ayat seminar) · 28 Jan Dr. Martens ('benang pun boleh jadi identiti') · 1 Feb Hermès ('kekangan pun boleh jadi identiti, kalau konsisten') · 25 Mac OEM ('ramai tak tahu' + hikmat simetri).
+- 30 Jan 08:30: 'itu bukan tempah. itu doa' (simetri) → 'lepas tu tiap hari wasap tanya bang dah siap ke'.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — –, tiada slot 10:30/21:00 akan datang. JADUAL.md dijana semula dari 28 Dis.
+
+**Hipotesis**: cerita asal brand menang lagi, dan 17:00 (Bata 54, troli 51) sama kuat dgn 12:30. Uji Ellesse di 15:00 hari ni: kalau ≥50, 15:00/17:00 Jan boleh guna cerita brand 1–2 kali seminggu. Tangga semasa: 4K (rekod 3,876).
+**Baki**: banyak hari Jan–Feb masih ada >1 post tutup dgn soalan (13, 18, 22, 27, 29 Jan; 1, 3, 5, 7, 8 Feb ...). Audit seterusnya buang soalan berlebihan dulu. 20 Feb 12:30 brand0pakar masih ada 'identiti'/'konsisten'.
