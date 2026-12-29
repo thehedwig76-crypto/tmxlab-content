@@ -3,13 +3,13 @@
   {
    "likes": 0,
    "quotes": 0,
-   "replies": 0,
+   "replies": 5,
    "reposts": 0,
    "shares": 0,
-   "tag": "Fashion Threads",
-   "text": "baju mahal tapi berkedut\n\nkalah dengan baju murah yang bergosok. setuju?",
-   "time": "2026-12-16T04:37:20+0000",
-   "views": 7
+   "tag": "Branding",
+   "text": "kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?\n\nsebab simbol kosong tak bermakna apa-apa selagi orang belum kenal na",
+   "time": "2026-12-23T04:37:11+0000",
+   "views": 6
   },
   {
    "likes": 0,
@@ -21,17 +21,6 @@
    "text": "nak baju event yang staff bangga pakai.\nnak logo sulam.\nnak kain tak panas.\ntapi bajet ikut hadiah cabutan bertuah 😅\n\nha",
    "time": "2026-12-22T09:07:38+0000",
    "views": 6
-  },
-  {
-   "likes": 0,
-   "quotes": 0,
-   "replies": 5,
-   "reposts": 0,
-   "shares": 0,
-   "tag": "Branding",
-   "text": "kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?\n\nsebab simbol kosong tak bermakna apa-apa selagi orang belum kenal na",
-   "time": "2026-12-23T04:37:11+0000",
-   "views": 5
   },
   {
    "likes": 0,
@@ -51,9 +40,9 @@
    "reposts": 0,
    "shares": 0,
    "tag": "Branding",
-   "text": "jom bagi kredit sikit.\n\nsebut SATU brand baju lokal yang korang berani beli online tanpa cuba dulu.\n\nsaiz tepat. kain sa",
-   "time": "2026-12-25T07:07:26+0000",
-   "views": 3
+   "text": "hujung tahun mesti ada kawan cakap 'tahun depan aku nak buka brand baju sendiri'.\n\nayat sama dia cakap tahun lepas.. dan",
+   "time": "2026-12-28T09:07:32+0000",
+   "views": 4
   },
   {
    "likes": 0,
@@ -64,6 +53,17 @@
    "tag": "Branding",
    "text": "hari pertama launch brand baju:\n\nkawan sekolah komen 'support bro'.\nkawan ofis like.\nsepupu share kat story.\n\nyang betul",
    "time": "2026-12-23T02:37:12+0000",
+   "views": 4
+  },
+  {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "jom bagi kredit sikit.\n\nsebut SATU brand baju lokal yang korang berani beli online tanpa cuba dulu.\n\nsaiz tepat. kain sa",
+   "time": "2026-12-25T07:07:26+0000",
    "views": 3
   },
   {
@@ -382,9 +382,8 @@
    "views": 120
   }
  ],
- "account_views_30d": 21660,
+ "account_views_30d": 21507,
  "account_views_daily": {
-  "2026-11-27": 256,
   "2026-11-28": 560,
   "2026-11-29": 409,
   "2026-11-30": 793,
@@ -414,7 +413,8 @@
   "2026-12-24": 145,
   "2026-12-25": 89,
   "2026-12-26": 124,
-  "2026-12-27": 70
+  "2026-12-27": 148,
+  "2026-12-28": 25
  },
  "followers": 26,
  "posts": {
@@ -1439,7 +1439,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "Carhartt pernah gagal masa mula2.\n\nyg selamatkan dia bukan design baru.\ntapi sat",
-   "views": 87
+   "views": 88
   },
   "2026-12-14_0830": {
    "likes": 1,
@@ -1549,7 +1549,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "french terry dengan fleece tu bukan dua kain lain\n\nkain sama. fleece tu french t",
-   "views": 11
+   "views": 12
   },
   "2026-12-16_2030": {
    "likes": 0,
@@ -1824,7 +1824,7 @@
    "shares": 0,
    "tag": "Branding",
    "text": "hari pertama launch brand baju:\n\nkawan sekolah komen 'support bro'.\nkawan ofis l",
-   "views": 3
+   "views": 4
   },
   "2026-12-23_1230": {
    "likes": 0,
@@ -1835,7 +1835,7 @@
    "shares": 0,
    "tag": "Branding",
    "text": "kenapa logo nike dulu tulis 'NIKE' sebelah swoosh?\n\nsebab simbol kosong tak berm",
-   "views": 5
+   "views": 6
   },
   "2026-12-23_1700": {
    "likes": 0,
@@ -1846,7 +1846,7 @@
    "shares": 0,
    "tag": "Branding",
    "text": "asics tu bukan nama orang. bukan nama bandar.\n\ndia singkatan ayat latin: anima s",
-   "views": 23
+   "views": 24
   },
   "2026-12-23_2100": {
    "likes": 0,
@@ -1945,7 +1945,7 @@
    "shares": 0,
    "tag": "Fashion Threads",
    "text": "kalau ada 'wrapped' untuk baju macam spotify..\n\naku rasa ramai punya top 1 sama.",
-   "views": 13
+   "views": 14
   },
   "2026-12-26_1500": {
    "likes": 0,
@@ -1978,7 +1978,7 @@
    "shares": 0,
    "tag": "Malaysia Threads",
    "text": "cuti sekolah tinggal seminggu je lagi.\n\nmak ayah: lega.\nbudak2: tak sedia.\nkedai",
-   "views": 12
+   "views": 13
   },
   "2026-12-27_1230": {
    "likes": 0,
@@ -1989,7 +1989,7 @@
    "shares": 0,
    "tag": "Streetwear",
    "text": "orang selalu panggil bidang aku ni 'printing'.\naku x salahkan. aku pun mula dari",
-   "views": 25
+   "views": 27
   },
   "2026-12-27_1500": {
    "likes": 0,
@@ -2000,7 +2000,7 @@
    "shares": 0,
    "tag": "Malaysia Threads",
    "text": "dah beberapa bulan ekonomi rasa slow.\n\nbulan 1 anak masuk sekolah.\nbulan 2 puasa",
-   "views": 7
+   "views": 8
   },
   "2026-12-27_1700": {
    "likes": 0,
@@ -2011,8 +2011,52 @@
    "shares": 0,
    "tag": "Branding",
    "text": "kasut sekolah Bata. ramai yg membesar dengan kasut ni, sampai ada yg sangka dia ",
-   "views": 54
+   "views": 58
+  },
+  "2026-12-28_0830": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Fashion Threads",
+   "text": "budak2 sekarang ingat semua baju datang dari shopee 😂\n\ntak terfikir pun ada oran",
+   "views": 40
+  },
+  "2026-12-28_1230": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Malaysia Threads",
+   "text": "beli kasut sekolah anak saiz besar sikit sebab 'nanti dia membesar'.\n\nbulan 6 ka",
+   "views": 18
+  },
+  "2026-12-28_1500": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "ellesse. bunyi macam nama perempuan kan..\n\nrupanya huruf L dan S. inisial founde",
+   "views": 15
+  },
+  "2026-12-28_1700": {
+   "likes": 0,
+   "quotes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "series": false,
+   "shares": 0,
+   "tag": "Branding",
+   "text": "hujung tahun mesti ada kawan cakap 'tahun depan aku nak buka brand baju sendiri'",
+   "views": 4
   }
  },
- "updated": "2026-12-27T19:58:57.462607+00:00"
+ "updated": "2026-12-29T00:17:10.180672+00:00"
 }
