@@ -667,3 +667,22 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: cerita asal brand menang lagi, dan 17:00 (Bata 54, troli 51) sama kuat dgn 12:30. Uji Ellesse di 15:00 hari ni: kalau ≥50, 15:00/17:00 Jan boleh guna cerita brand 1–2 kali seminggu. Tangga semasa: 4K (rekod 3,876).
 **Baki**: banyak hari Jan–Feb masih ada >1 post tutup dgn soalan (13, 18, 22, 27, 29 Jan; 1, 3, 5, 7, 8 Feb ...). Audit seterusnya buang soalan berlebihan dulu. 20 Feb 12:30 brand0pakar masih ada 'identiti'/'konsisten'.
+
+## 29 Dis 2026 (10:40) — audit harian
+- 30 hari: **21,507** view (28 Dis 21,660, -153). Follower **26** (sama).
+- Sehari: 26 Dis 124 · 27 Dis **148** (dikemas dari 70) · 28 Dis **25** (belum lengkap, biasanya naik bila dikemas).
+- **28 Dis ikut view**: 08:30 'budak2 sekarang ingat semua baju datang dari shopee 😂' **40** · 12:30 kasut sekolah saiz besar 18 · 15:00 Ellesse 15 (1 reply) · 17:00 'kawan cakap tahun depan nak buka brand baju' 4. 0 like.
+- Purata 7 hari (22–28 Dis, n=26) = 25.5 (median 17.5). Ambang meletup 51 → semalam **tiada meletup**. Bata 27 Dis naik ke 58.
+- Purata slot 22–28 Dis: 10:30 = 44.7 (n=3, TNF) · 12:30 = 27.6 (n=7) · 08:30 = 25.7 (n=3) · 17:00 = 25.7 (n=7) · 15:00 = 14.5 (n=4) · 21:00 = 17 · 18:30 = 3.
+- Purata jenis: cerita asal brand ≈ 41 (9 post) · trend + brand ≈ 26 (troli 51, RM50 juta 38, kasut saiz besar 18, wrapped 14, ekonomi slow 8) · behind-the-scenes harian (shopee) 40 (n=1) · trend tulen ≈ 15 · perangai baju/branding hipotetikal ≈ 10.
+- skipped_late: tiada baru (jumlah kekal 5: 15 Dis ×3, 24 Dis ×2). 28 Dis semua 4 post keluar +7 min, 29 Dis 08:30 keluar 08:37.
+- Trend (web search 29 Dis): tiada isu baju/brand baru yg panas. Kekal: sekolah buka 4 Jan, KPDN amaran harga barang sekolah naik, jualan Rahmah back to school, mak ayah jimat (The Star 21 Dis), tahun baru. Post 3 hari depan (29–31 Dis, 1 Jan) dah ikut tema ni, tak diubah.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2026-12-29 audit'):
+- Buang soalan berlebihan + 'pernah kena?' templat (hari tu dah ada post lain bersoalan): 13 Jan 08:30 saiz lari · 18 Jan 08:30 collab stok sikit · 18 Jan 17:00 bisnes slow (tutup dgn brand yg muncul masa sunyi diingat masa raya) · 22 Jan 08:30 mockup vs cetak · 22 Jan 12:30 fail vector · 27 Jan 17:00 kain pique.
+- 27 Jan 08:30: 'logo hantar jpeg kecil.. pernah kena?' (ulang topik 22 Jan) → behind-the-scenes harian 'orang nampak tee siap kat rak je.. lalu berapa tangan dulu' (ulang jenis shopee 40), tag Behind The Scenes.
+- 20 Feb 12:30 brand0pakar: buang 'identiti' & 'konsisten', crowdsource kekal.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — –, tiada slot 10:30/21:00 akan datang. 13, 18, 22, 27 Jan & 20 Feb kini maks 1 soalan. JADUAL.md dijana semula dari 29 Dis.
+
+**Hipotesis**: cerita brand menang di 10:30/12:30 tapi lemah di 15:00 (Hush Puppies 32, Ellesse 15). Behind-the-scenes benda harian (shopee 40) jenis baru yg patut diuji lagi di 08:30. 17:00 senario hipotetikal owner brand mati (4). Tangga semasa: 4K (rekod 3,876).
+**Baki**: hari masih >1 soalan: 29 Jan, 1, 3, 5, 7, 8, 10, 12, 17, 21, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac. Audit seterusnya sambung.

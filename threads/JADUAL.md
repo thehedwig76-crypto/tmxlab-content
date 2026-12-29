@@ -465,7 +465,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | carta saiz ambil dari brand lain, kilang jahit ikut carta sendiri  lepas tu komplen 'saiz lari' 😅 pernah? |
+| 08:30 | carta saiz ambil dari brand lain. kilang pulak jahit ikut carta dia sendiri.  baju sampai, customer komplen 'saiz lari'.… |
 | 12:30 | kenapa kita suka beli baju baru setiap awal tahun? (+3 reply) |
 | 17:00 | orang selalu fikir customer tengok design je.  sekali label leher gatal, plastik bungkus koyak, reply DM sepatah.. dah, … |
 
@@ -505,9 +505,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | collab dengan influencer, tapi stok tak cukup  viral sehari, komen 'sold out' seminggu 😂 pernah jumpa? |
+| 08:30 | collab dengan influencer. stok buat sikit je.  viral sehari. lepas tu seminggu ruang komen penuh 'restock bila?' 😂 |
 | 12:30 | kenapa ramai brand baju lokal letak nama inggeris eh?  rasa lebih mahal ke? nak senang jual luar negara?  korang lebih p… |
-| 17:00 | bisnes slow ni, cara orang handle lain-lain.  ada yang potong kos. ada yang tambah promosi. ada yang diam, tunggu musim … |
+| 17:00 | bisnes slow ni, cara orang handle lain2.  ada yg potong kos. ada yg tambah promosi. ada yg diam je, tunggu musim raya.  … |
 
 ## Selasa, 19 Jan 2027
 
@@ -537,8 +537,8 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | mockup cantik dalam phone, bila cetak warna lain  skrin guna cahaya, kain guna dakwat. dua dunia lain. pernah kena? |
-| 12:30 | logo untuk cetak atau sulam, hantar fail vector  AI, PDF atau SVG. jpeg kecil akan pecah bila dibesarkan. pernah kena? |
+| 08:30 | mockup dalam phone cantik gila. bila cetak atas kain, warna lain sikit 😅  skrin tu cahaya. kain tu dakwat. memang x akan… |
+| 12:30 | logo nak cetak atau sulam, hantar la fail vector. AI, PDF, SVG.  jpeg kecil dari screenshot wasap tu.. bila besarkan, pe… |
 | 17:00 | harga baju tak letak. 'PM for price'.  customer PM. tunggu. tak berbalas. esok dia dah beli kat brand lain yang letak ha… |
 
 ## Sabtu, 23 Jan 2027
@@ -577,9 +577,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | tempah baju korporat, logo hantar dalam jpeg kecil  sulam dan cetak perlukan logo yang jelas. vector lagi elok. pernah k… |
+| 08:30 | orang nampak tee siap kat rak je.  x nampak pun dia lalu berapa tangan dulu.. potong kain, jahit bahu, pasang lengan, pa… |
 | 12:30 | baju yang tahan lama vs baju ikut trend (+3 reply) |
-| 17:00 | kain 'pique' tu kain polo yang ada tekstur kecil macam sarang lebah  lebih tebal dan bernafas dari kain tee biasa. koran… |
+| 17:00 | kain 'pique' tu kain polo yg ada tekstur kecil macam sarang lebah.  lebih tebal sikit dari kain tee biasa, tapi angin ma… |
 
 ## Khamis, 28 Jan 2027
 
@@ -770,7 +770,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | guna plastik nipis, baju sampai berkedut dan kotor  unboxing pertama tu first impression. |
-| 12:30 | brand baju lokal mana yang korang rasa identiti dia paling konsisten?  feed, packaging, label, cara reply. semua satu bu… |
+| 12:30 | brand baju lokal mana yg korang rasa paling 'sama' dari hujung ke hujung?  feed IG, kotak parcel, label leher, cara admi… |
 | 22:00 | baju raya yang sampai rumah tu nampak biasa je kan?  tapi ada orang potong kain sambil puasa. ada orang jahit sampai lep… |
 
 ## Ahad, 21 Feb 2027
