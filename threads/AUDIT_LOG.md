@@ -686,3 +686,28 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: cerita brand menang di 10:30/12:30 tapi lemah di 15:00 (Hush Puppies 32, Ellesse 15). Behind-the-scenes benda harian (shopee 40) jenis baru yg patut diuji lagi di 08:30. 17:00 senario hipotetikal owner brand mati (4). Tangga semasa: 4K (rekod 3,876).
 **Baki**: hari masih >1 soalan: 29 Jan, 1, 3, 5, 7, 8, 10, 12, 17, 21, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac. Audit seterusnya sambung.
+
+## 30 Dis 2026 (10:40) — audit harian
+- 30 hari: **21,514** view (29 Dis 21,507, +7). Follower **26** (sama).
+- Sehari: 27 Dis 148 · 28 Dis **303** (dikemas dari 25) · 29 Dis **289** (belum lengkap). Dua hari berturut paling tinggi sejak 15 Dis.
+- **29 Dis ikut view**: 08:30 Superdry 'ada satu brand baju, tulisan jepun besar kat dada. mesti orang sangka brand jepun kan..' **215** (2 reply) · 17:00 'beli baju sekolah anak, logo brand pun tak ada..' **108** · 12:30 'chuck taylor bukan nama designer. dia jurujual converse' **79** · 18:30 iShowSpeed 30 (1 reply). 0 like.
+- Purata 7 hari (22–28 Dis, n=26) = 26.1 (median 18.5). Ambang meletup 52 → **3 meletup semalam**: Superdry 215 (8x, tertinggi sejak 15 Dis), baju sekolah 108, Chuck Taylor 79. Rekod 3,885 tak berubah; tangga 4K.
+- Purata slot 23–29 Dis: 08:30 = **73.5** (n=4) · 10:30 = 48.5 (n=2) · 17:00 = 40.6 (n=7) · 12:30 = 31.9 (n=7) · 18:30 = 30 · 21:00 = 17 · 15:00 = 15.2 (n=4).
+- Purata jenis (23–29 Dis): cerita asal brand ≈ 61 (10 post; Superdry 215, TNF 92, Chuck 79, H&M 64, Bata 59) · trend + brand ≈ 39 (baju sekolah 108, troli 51, speed 30) · perangai/branding hipotetikal ≈ 16 · trend tulen ≈ 15.
+- skipped_late: tiada baru (jumlah kekal 5: 15 Dis ×3, 24 Dis ×2). 29 Dis semua keluar +7 min, 30 Dis 08:30 keluar 08:37.
+- Nota: ada post manual 29 Dis 18:19 'TMX LAB dapat masuk Santai Maa' = 5 view (gaya pengumuman, bukan dari jadual).
+- Trend (web search 30 Dis): sekolah buka 4 Jan, SBP/SMKA & tingkatan 1 masuk 19 Jan (Bernama/Malay Mail 9 Dis); **Giordano buat transformasi brand paling besar dalam 45 tahun, kedai konsep baru pertama di Malaysia, tahun depan ke Hong Kong** (The Edge 22 Dis, HK01). Tiada isu viral baju lain yg selamat.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2026-12-30 audit'):
+- 31 Dis 08:30 Fred Perry: buka dgn misteri ala Superdry ('ada satu polo, logo daun kecik kat dada..') ganti 'juara wimbledon tiga kali' + buang 'orang ingat' & penutup '70 tahun. bukan calang-calang.'
+- 1 Jan 17:00: one-liner 'sale 70% lupa azam' (trend tulen) → Giordano 45 tahun tukar diri, kedai konsep baru pertama kat malaysia (trend + brand, puji, tiada kritik).
+- 3 Jan: tukar slot. New Balance (cerita brand) ke 08:30, 'last cuti sekolah' ke 17:00 (lagi kena dgn 'malam ni').
+- 6 Jan 12:30: 'cikgu penat' (trend tulen, hari tu ada 2 tulen) → cerita asal JanSport (jan = jan lewis; beg mendaki → kedai buku univ washington). Sumber: Wikipedia JanSport, UW Magazine.
+- 9 Jan 12:30 brand0pakar Dr. Martens: buang hikmat 'satu yang betul-betul jadi dah cukup', fakta kekal.
+- 9 Jan 17:00 dua kedai: reply ditulis semula, buang 'satu gaya gambar' & hikmat 'yang orang beli, rasa..'.
+- 21 Jan 17:00 single jersey: buang soalan (hari tu 2 soalan) + betulkan 'satu muka berbulu' (tu fleece, bukan jersey).
+- 29 Jan 08:30: buang 'pernah kena?' templat (hari tu 2 soalan).
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — –, tiada slot 10:30/21:00 akan datang. JADUAL.md dijana semula dari 30 Dis.
+
+**Hipotesis**: format menang = cerita asal brand dgn hook MISTERI (benda yg orang nampak tiap hari, tak tahu cerita dia) di **08:30**. Superdry 215 vs cerita brand biasa ≈45. Uji Fred Perry 31 Dis & New Balance 3 Jan di 08:30 dgn hook sama. Kalau dua2 ≥100, Jan–Mac pindah cerita brand ke 08:30 2–3 kali seminggu. Trend + brand sekolah (108) pun kuat, sokong 4 Jan. Tangga semasa: 4K (rekod 3,885).
+**Baki**: hari masih >1 soalan: 1, 3, 5, 7, 8, 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac.

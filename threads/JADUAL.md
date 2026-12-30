@@ -360,7 +360,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | juara wimbledon tiga kali. lepas tu dia buat baju polo.  nama dia fred perry. tahun 1952, polo dengan logo daun laurel m… |
+| 08:30 | ada satu polo, logo daun kecik kat dada. orang pakai pergi ofis, pergi kenduri, pergi mamak..  tak ramai perasan nama ka… |
 | 12:30 | dah hujung tahun.  terima kasih yang selalu singgah baca, reply, share. walaupun sikit, semua aku nampak.  jumpa tahun d… |
 | 15:00 | malam ni yg nak pergi countdown kat dataran merdeka, pakai kasut yg dah biasa pakai. jangan kasut baru 😂  berdiri berjam… |
 | 17:00 | azam 2027 yg orang selalu sebut: nak kurus. nak simpan duit. nak kurangkan beli baju.  yg last tu kalau owner brand baju… |
@@ -371,7 +371,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | tahun baru, warna baru jugak.  pantone dah umum warna 2027: aqua splash. biru air yg terang tu.  tengok la nanti, brand2… |
 | 12:30 | 2016 tu dah 11 tahun lepas.  ingat fesyen masa tu? seluar koyak lutut, snapback, kasut putih tapak tebal..  ada yang dah… |
-| 17:00 | orang malaysia bila nampak 'sale 70%' terus lupa azam yang baru buat semalam 😂 |
+| 17:00 | giordano. brand yg ramai ingat zaman beli tee kosong kat mall tahun 90an dulu 😂  baru2 ni dia buat perubahan paling besa… |
 
 ## Sabtu, 2 Jan 2027
 
@@ -385,9 +385,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | hari ni last cuti sekolah.  malam nanti mesti ada mak ayah gosok baju sekolah sambil bebel sebab tag nama belum jahit 😅 |
+| 08:30 | new balance tak mula dengan kasut.  tahun 1906 di boston, dia mula sebagai company buat arch support. alas tapak yang di… |
 | 12:30 | kasut sekolah putih, kapur tiap ahad malam.  siapa ingat? tangan putih, lantai putih, kasut tetap kelabu 😂 |
-| 17:00 | new balance tak mula dengan kasut.  tahun 1906 di boston, dia mula sebagai company buat arch support. alas tapak yang di… |
+| 17:00 | hari ni last cuti sekolah.  malam ni mesti ada mak ayah gosok baju sekolah sambil bebel sebab tag nama belum jahit 😅 |
 
 ## Isnin, 4 Jan 2027
 
@@ -410,7 +410,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | januari ni bulan paling panjang dalam setahun.  gaji desember dah lama habis. hujung bulan rasa jauh gila 😭 |
-| 12:30 | cikgu-cikgu minggu ni pun tengah penat.  kelas baru, buku rekod, 40 nama budak nak hafal.  kalau anak balik cerita cikgu… |
+| 12:30 | beg sekolah yg ramai budak sandang tu.. jansport. tahu tak 'jan' tu nama orang?  tahun 1967 kat seattle, murray pletz mu… |
 | 17:00 | carian google paling top malaysia 2026 ada 'rembayung'.  kedai makan yang orang sanggup beratur, sanggup tunggu lama. bi… |
 
 ## Khamis, 7 Jan 2027
@@ -434,7 +434,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | hujung minggu pertama lepas sekolah buka.  mak ayah: nak rehat. budak: 'mak, cikgu suruh beli buku latihan baru' 😂 |
-| 12:30 | dr. martens boot 1460, keluar tahun 1960.  lebih 60 tahun lepas, boot yang sama tu masih lebih 40% jualan dia.  brand ba… |
+| 12:30 | dr. martens boot 1460, keluar tahun 1960.  lebih 60 tahun lepas, boot yang sama tu masih lebih 40% jualan dia.  brand la… |
 | 17:00 | bayangkan dua kedai baju sebelah-menyebelah.  kain dari pembekal sama. kilang jahit sama. harga pun lebih kurang.  kedai… (+2 reply) |
 
 ## Ahad, 10 Jan 2027
@@ -531,7 +531,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | bayar deposit penuh sebelum tengok sampel  lepas tu tiap malam check wasap, tunggu gambar baju siap.. doa je la kain dia… |
 | 12:30 | tagline yang melekat biasanya pendek, senang sebut, dan ada janji.  bukan senarai kelebihan. bukan ayat panjang macam vi… |
-| 17:00 | kain 'single jersey' tu kain tee yang paling biasa  satu muka licin, satu muka berbulu halus. ringan, sesuai cuaca panas… |
+| 17:00 | kain 'single jersey' tu kain tee yang paling biasa.  muka luar licin, belah dalam lain sikit rupa dia. ringan, sesuai cu… |
 
 ## Jumaat, 22 Jan 2027
 
@@ -593,7 +593,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | beli baju online ikut gambar model  model tinggi 180cm. kita tak 😂 pernah kena? |
+| 08:30 | beli baju online ikut gambar model.  model tinggi 180cm. kita tak 😂  sampai rumah baru tahu 'paras pinggul' tu sebenarny… |
 | 12:30 | dakwat plastisol vs water-based  plastisol lebih terang dan tebal sikit. water-based lebih lembut, rasa macam sebahagian… |
 | 17:00 | brand boleh viral sebab design, sebab influencer, sebab harga murah.  tapi yang tahan 10 tahun tu biasanya simple je.. o… |
 

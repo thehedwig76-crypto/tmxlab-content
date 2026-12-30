@@ -12,6 +12,11 @@ Data minggu lepas (stats 20–26 Dis): cerita asal brand ≈47 view, trend + bra
 **Minggu depannya (4–10 Jan)**: gaji Januari panjang, bisnes perlahan awal tahun, mula sebut CNY (6–7 Feb) & tempahan raya.
 Elak: politik, kes jenayah/dadah, kemalangan, isu agama.
 
+## Kemas 30 Dis (audit harian)
+- Giordano: transformasi brand paling besar dalam 45 tahun, kedai konsep baru pertama di Malaysia, 2027 ke Hong Kong dll (The Edge 22 Dis, HK01). Dipakai 1 Jan 17:00. JANGAN sebut pengasas (isu politik HK).
+- SBP/SMKA & tingkatan 1 masuk 19 Jan (KPM 9 Dis). Sudut: baju asrama, cop nama, beg baru.
+- Data: cerita asal brand hook misteri di 08:30 meletup (Superdry 215); trend sekolah + brand 108.
+
 ## Kemas 27 Dis (audit harian)
 - iShowSpeed live di Malaysia 29 Dis 12 tgh hari (Malay Mail 26 Dis). Dipakai 29 Dis 18:30 (sudut brand lokal). Basi lepas 31 Dis.
 - Jualan Rahmah back to school (KPDN) sepanjang cuti sekolah.
