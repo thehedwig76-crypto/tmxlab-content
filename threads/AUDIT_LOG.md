@@ -711,3 +711,28 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: format menang = cerita asal brand dgn hook MISTERI (benda yg orang nampak tiap hari, tak tahu cerita dia) di **08:30**. Superdry 215 vs cerita brand biasa ≈45. Uji Fred Perry 31 Dis & New Balance 3 Jan di 08:30 dgn hook sama. Kalau dua2 ≥100, Jan–Mac pindah cerita brand ke 08:30 2–3 kali seminggu. Trend + brand sekolah (108) pun kuat, sokong 4 Jan. Tangga semasa: 4K (rekod 3,885).
 **Baki**: hari masih >1 soalan: 1, 3, 5, 7, 8, 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac.
+
+## 31 Dis 2026 (10:40) — audit harian
+- 30 hari: **21,342** view (30 Dis 21,514, -172). Follower **26** (sama).
+- Sehari: 27 Dis 148 · 28 Dis 303 · 29 Dis **454** (dikemas dari 289, tertinggi sejak 15 Dis) · 30 Dis **72** (stats 05:39, mungkin belum lengkap). Turun selepas puncak Superdry, bukan jatuh mendadak bawah paras biasa (124–148), jadi tiada permintaan semak akaun.
+- **30 Dis ikut view**: 17:00 adidas 'pakcik kat kampung pakai seluar trek tiga jalur' **41** · 08:30 Vans '12 orang beli kasut hari pertama..' **39** (2 reply) · 12:30 'barang naik, gaji tak naik.. beli brand yg dah percaya' 13 · 15:00 'baju dalam almari boleh cakap' 11. 0 like kecuali 12:30 (1).
+- Kemas 29 Dis: Superdry **252**, baju sekolah 114, Chuck Taylor 89.
+- Purata 7 hari (23–29 Dis, n=26) = 41.1 (median 23). Ambang meletup 82 → semalam **tiada meletup**. Rekod 3,885 tak berubah; tangga 4K.
+- Purata slot 24–30 Dis: 10:30 = 92 (n=1, TNF) · 08:30 = **74** (n=5) · 17:00 = 43.9 (n=7) · 18:30 = 39 · 12:30 = 34.1 (n=7) · 15:00 = 14.6 (n=5).
+- Purata jenis (24–30 Dis): cerita asal brand ≈ **74** (9 post) · trend + brand ≈ 38 (8) · perangai/branding hipotetikal ≈ 19 (5) · trend tulen ≈ 14 (4).
+- skipped_late: tiada baru (jumlah kekal 5: 15 Dis ×3, 24 Dis ×2). 30 Dis semua keluar +7 min, 31 Dis 08:30 keluar 08:34.
+- Trend (web search 31 Dis): tiada isu baju/brand baru yg selamat. Kekal: tahun baru, sekolah buka 4 Jan, BAP RM200, Pantone Aqua Splash. Post 31 Dis–4 Jan dah ikut tema ni.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2026-12-31 audit'):
+- 2 Jan 12:30: 'tag nama kat baju sekolah' (hambar, ulang topik tag nama 3 Jan 17:00) → cerita asal brand hook misteri ala Superdry: Hang Ten, logo dua tapak kaki, istilah surfing, 1960 Seal Beach California (Wikipedia Hang Ten). Banyakkan jenis yg menang.
+- 1 Feb 08:30 tee putih: buang 'berani?' + tambah sudut brand (gambar set putih selalu dalam studio).
+- 1 Feb 17:00 custom made: tulis semula gaya borak (reunion batch spm, nama belakang), soalan dikekalkan (satu je hari tu).
+- 3 Feb 08:30 oversized: buang penutup hikmat 'yang menang, yang potongan..'.
+- 3 Feb 17:00 uniform: buang 'buat staf rasa dihargai' & soalan; tutup lawak logo syarikat ikut pergi pasar malam.
+- 5 Feb 08:30 baju merah CNY: buang nada nasihat 'jimat.', tulis semula.
+- 5 Feb 12:30 enzyme wash: buang 'pernah pegang?', tambah lawak 'bukan nama sabun'.
+- 5 Feb 17:00 balik kampung: buang nasihat templat, soalan dikekalkan.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dlm post akan datang, tiada slot 10:30/21:00 akan datang. 1, 3, 5 Feb kini maks 1 soalan. JADUAL.md dijana semula dari 31 Dis.
+
+**Hipotesis**: Vans 08:30 (39) hook = cerita tanpa brand yg nampak; Superdry (252) hook = benda yg orang NAMPAK tiap hari + salah sangka. Jadi yg menang bukan slot 08:30 je, tapi logo/benda yg dikenal. Fred Perry (31 Dis 08:30), New Balance (3 Jan 08:30) & Hang Ten (2 Jan 12:30) uji hook 'logo yg korang nampak'. Kalau ≥100, Jan–Mac tukar lebih banyak post 08:30 ke cerita logo. Tangga semasa: 4K (rekod 3,885).
+**Baki**: hari masih >1 soalan: 7, 8, 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac. Feb masih banyak post gaya lama (tajuk tanpa titik + soalan 'korang..?'), sambung esok.

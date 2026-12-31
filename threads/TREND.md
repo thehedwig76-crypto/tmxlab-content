@@ -30,3 +30,7 @@ Elak: politik, kes jenayah/dadah, kemalangan, isu agama.
 - Google Year in Search 2026 Malaysia: Rembayung, mamak lewat malam (SAYS 10 Dis).
 - Raya 2027 awal (~9–10 Mac), Ramadan ~8 Feb, CNY 6–7 Feb.
 - Elak: politik (BN keluar kerajaan 21 Dis), kes jenayah & gangguan seksual.
+
+## Kemas 31 Dis (audit harian)
+- Tiada isu viral baju/brand baru yg selamat (SAYS 'viral moments 2026': HYROX, BTS Bukit Jalil, isu BN = politik, elak). Tema kekal: tahun baru, sekolah 4 Jan, BAP RM200.
+- Data: cerita asal brand purata 74 (9 post) vs trend + brand 38. Hook logo yg orang nampak tiap hari menang (Superdry 252).

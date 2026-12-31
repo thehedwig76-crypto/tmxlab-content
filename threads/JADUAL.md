@@ -378,7 +378,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | makcik-makcik kalau beli kain pasang, raba dulu, tarik, terawang ke lampu, kadang siap bau.  QC paling ketat kat malaysi… |
-| 12:30 | tag nama kat baju sekolah.  dulu tulis guna pen marker kat kolar, dua kali basuh dah hilang. sekarang ada orang upah sul… |
+| 12:30 | ada satu brand, logo dia sepasang tapak kaki kecik. zaman 90an dulu mesti pernah nampak abang ke pakcik pakai tee dia.. … |
 | 17:00 | musim beli barang sekolah ni ramai mak ayah buat keputusan sama.. baju sekolah abang, turun kat adik.  kalau baju tu mas… |
 
 ## Ahad, 3 Jan 2027
@@ -617,9 +617,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | tee putih, seluar putih, kasut putih  satu titik kopi je, habis satu hari 😂 berani? |
+| 08:30 | tee putih, seluar putih, kasut putih.  dalam gambar nampak clean gila. tapi satu titik kopi kat mamak, habis mood satu h… |
 | 12:30 | kotak oren hermès asalnya bukan pilihan.  masa perang dunia kedua, bekalan kotak warna krim dan kuning mustard habis. pe… |
-| 17:00 | custom made bukan untuk syarikat besar je  family day, kelab, team futsal, reunion. semua boleh ada baju sendiri. korang… |
+| 17:00 | dulu baju custom ni macam untuk syarikat besar je.  sekarang family day, team futsal, reunion batch spm, kenduri kahwin … |
 
 ## Selasa, 2 Feb 2027
 
@@ -633,9 +633,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | semua brand buat oversized  yang menang, yang potongan dia paling kena kat badan orang kita. |
+| 08:30 | sekarang semua brand ada tee oversized.  tapi cuba la pakai lima brand lain2. ada yg bahu jatuh elok, ada yg rasa macam … |
 | 12:30 | baju raya: tempah tukang jahit atau beli siap? (+3 reply) |
-| 17:00 | uniform kerja yang selesa buat staf rasa dihargai  kain yang panas dan ketat, staf pakai sebab terpaksa. ofis korang ada… |
+| 17:00 | uniform kerja ni staf pakai lapan jam sehari.  kain panas, ketat kat ketiak.. pakai sebab terpaksa je, balik rumah terus… |
 
 ## Khamis, 4 Feb 2027
 
@@ -649,9 +649,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | beli baju merah last minute untuk tahun baru cina, pakai sekali je  pilih warna yang boleh pakai lagi lepas tu. jimat. |
-| 12:30 | 'enzyme wash' tu proses lembutkan kain  kain rasa lagi lembut, kurang berbulu. sebab tu ada tee rasa 'lama' walaupun bar… |
-| 17:00 | cuti panjang hujung minggu ni, balik kampung naik kereta  pakai baju kapas longgar, seluar yang ada stretch. 5 jam duduk… |
+| 08:30 | baju merah beli last minute untuk tahun baru cina.. pakai sekali, lepas tu duduk dalam almari sampai tahun depan 😅  yg p… |
+| 12:30 | 'enzyme wash' kat label tee tu bukan nama sabun 😂  tu proses basuh kain dgn enzim masa kat kilang. bulu halus kat permuk… |
+| 17:00 | cuti panjang hujung minggu ni. balik kampung, lima jam dalam kereta..  yg pakai jeans ketat dgn tali pinggang, sampai r&… |
 
 ## Sabtu, 6 Feb 2027
 
