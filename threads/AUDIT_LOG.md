@@ -736,3 +736,28 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: Vans 08:30 (39) hook = cerita tanpa brand yg nampak; Superdry (252) hook = benda yg orang NAMPAK tiap hari + salah sangka. Jadi yg menang bukan slot 08:30 je, tapi logo/benda yg dikenal. Fred Perry (31 Dis 08:30), New Balance (3 Jan 08:30) & Hang Ten (2 Jan 12:30) uji hook 'logo yg korang nampak'. Kalau ≥100, Jan–Mac tukar lebih banyak post 08:30 ke cerita logo. Tangga semasa: 4K (rekod 3,885).
 **Baki**: hari masih >1 soalan: 7, 8, 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac. Feb masih banyak post gaya lama (tajuk tanpa titik + soalan 'korang..?'), sambung esok.
+
+## 1 Jan 2027 (10:40) — audit harian
+- 30 hari: **20,704** view (31 Dis 21,342, -638). Follower **26** (sama).
+- Sehari: 28 Dis 303 · 29 Dis 454 · 30 Dis **180** (dikemas dari 72) · 31 Dis **47** (stats 05:30, belum lengkap). Tiada jatuh mendadak bawah paras biasa, tiada permintaan semak akaun.
+- **31 Dis ikut view**: 08:30 Fred Perry 'ada satu polo, logo daun kecik kat dada..' **92** (MELETUP) · 17:00 azam 2027 21 (1 like) · 15:00 countdown kasut 13 · 12:30 'dah hujung tahun. terima kasih..' 5. Reply 0.
+- Kemas 30 Dis: adidas seluar trek 42, Vans 40, 12:30 13, 15:00 11.
+- Purata 7 hari (24–30 Dis, n=26) = 43.3 (median 26.5). Ambang meletup 87 → **Fred Perry 92 meletup**. Rekod 3,885 tak berubah; tangga 4K.
+- Purata slot 25–31 Dis: 10:30 = 92 (n=1) · 08:30 = **77.2** (n=6) · 17:00 = 44.9 (n=7) · 18:30 = 43 (n=1) · 12:30 = 25.9 (n=7) · 15:00 = 14.3 (n=6).
+- Purata jenis (25–31 Dis): cerita asal brand hook 'logo yg korang nampak' (Superdry 252, Fred Perry 92, Chuck 89) jauh atas jenis lain · trend + brand ≈ 40 · trend tulen / ucapan ≈ 10 (terima kasih hujung tahun 5, countdown 13).
+- skipped_late: tiada baru (jumlah kekal 5: 15 Dis ×3, 24 Dis ×2). 31 Dis semua keluar +4 hingga +7 min, 1 Jan 08:30 keluar 08:37.
+- Trend (web search 1 Jan): peraturan baru 1 Jan 2027 (TheRakyatPost 21 Dis) — **TNG eWallet caj peniaga 0.5% QR, rebat penuh ≤RM4,000 sebulan** (SAYS, RinggitPlus, theSun: TNG kekal caj); **DBKL: larian KL hari Ahad je, maks 10km, 5–9 pagi** (FMT, SAYS 14 Dis); larangan media sosial bawah 16 thn (elak, terlalu dekat dasar). Sekolah 4 Jan kekal.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2027-01-01 audit'):
+- 2 Jan 17:00: baju sekolah abang ke adik (hari 2–5 Jan terlalu banyak topik sekolah) → cubaan tangga Hook 100K: '50 sen untuk setiap RM100.' TNG 0.5% + kedai baju kecik kat bazar. Tag Usahawan Malaysia. Satu soalan hari tu.
+- 3 Jan 08:30 New Balance: hook misteri 'huruf N besar kat tepi' ala Superdry/Fred Perry; betulkan fakta: Trackster 1960 = antara kasut lari pertama ikut lebar kaki (bukan 'kasut lari pertama dia') — Wikipedia New Balance.
+- 3 Jan 17:00: 'last cuti sekolah' (trend tulen) → larian KL Ahad je + nasib jersi event (trend + baju).
+- 8 Jan 17:00: buang soalan (hari tu 2) + hikmat 'selesa dulu la. gaya ikut belakang.'
+- 7 Feb 12:30: buang 'cabaran' + 3 reply + 'berani cuba?'; tulis pendek gaya borak.
+- 7 Feb 17:00: buang 'korang dah sedia?', tambah sudut brand telekung restock.
+- 8 Feb 08:30: buang nasihat hikmat 'selesa tu lagi penting dari cantik' + soalan.
+- 8 Feb 22:00: buang soalan + dakwaan 'kurang rasa dahaga'.
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dlm post akan datang, tiada slot 10:30/21:00 akan datang. 7 & 8 Feb kini maks 1 soalan. JADUAL.md dijana semula dari 1 Jan.
+
+**Hipotesis**: hook 'logo yg korang nampak tiap hari' menang 3 kali (252, 92, 89), ucapan/terima kasih mati (5). Uji lagi: Hang Ten 2 Jan 12:30, New Balance 3 Jan 08:30. Kalau dua2 ≥80, minggu 11 Jan mula tukar 2–3 post 08:30 seminggu jadi cerita logo. Jangan post ucapan kosong (tahun baru, krismas) tanpa sudut baju. Tangga semasa: 4K (rekod 3,885).
+**Baki**: hari masih >1 soalan: 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac.

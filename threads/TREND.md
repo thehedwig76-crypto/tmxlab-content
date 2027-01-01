@@ -34,3 +34,7 @@ Elak: politik, kes jenayah/dadah, kemalangan, isu agama.
 ## Kemas 31 Dis (audit harian)
 - Tiada isu viral baju/brand baru yg selamat (SAYS 'viral moments 2026': HYROX, BTS Bukit Jalil, isu BN = politik, elak). Tema kekal: tahun baru, sekolah 4 Jan, BAP RM200.
 - Data: cerita asal brand purata 74 (9 post) vs trend + brand 38. Hook logo yg orang nampak tiap hari menang (Superdry 252).
+
+## Kemas 1 Jan (audit harian)
+- Peraturan baru 1 Jan 2027: TNG eWallet caj peniaga 0.5% QR (rebat penuh ≤RM4,000 sebulan; customer x kena) — dipakai 2 Jan 17:00. DBKL: larian KL Ahad je, maks 10km, 5–9 pagi — dipakai 3 Jan 17:00 (jersi event). Larangan media sosial bawah 16 thn (elak, dekat dasar).
+- Data: ucapan hujung tahun 5 view. Cerita logo hook misteri 08:30 menang lagi (Fred Perry 92).

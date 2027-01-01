@@ -379,15 +379,15 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | makcik-makcik kalau beli kain pasang, raba dulu, tarik, terawang ke lampu, kadang siap bau.  QC paling ketat kat malaysi… |
 | 12:30 | ada satu brand, logo dia sepasang tapak kaki kecik. zaman 90an dulu mesti pernah nampak abang ke pakcik pakai tee dia.. … |
-| 17:00 | musim beli barang sekolah ni ramai mak ayah buat keputusan sama.. baju sekolah abang, turun kat adik.  kalau baju tu mas… |
+| 17:00 | 50 sen untuk setiap RM100.  mulai 1 jan peniaga yg terima bayaran QR tng kena caj 0.5%. customer x kena apa2, peniaga yg… |
 
 ## Ahad, 3 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 08:30 | new balance tak mula dengan kasut.  tahun 1906 di boston, dia mula sebagai company buat arch support. alas tapak yang di… |
+| 08:30 | ada satu kasut, huruf N besar kat tepi. pakcik pakai pergi masjid, budak pakai pergi tuisyen..  tapi company dia tak mul… |
 | 12:30 | kasut sekolah putih, kapur tiap ahad malam.  siapa ingat? tangan putih, lantai putih, kasut tetap kelabu 😂 |
-| 17:00 | hari ni last cuti sekolah.  malam ni mesti ada mak ayah gosok baju sekolah sambil bebel sebab tag nama belum jahit 😅 |
+| 17:00 | mulai tahun ni acara larian kat KL hari ahad je. maks 10km, habis sebelum 9 pagi.  maksudnya pagi ahad jalan penuh jersi… |
 
 ## Isnin, 4 Jan 2027
 
@@ -427,7 +427,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | jumaat pertama 2027.  baju melayu yang dah lama tergantung tu, keluarkan la. dia pun nak jumpa orang 😂 |
 | 12:30 | kalau boleh beli satu baju je tahun ni, korang beli apa? |
-| 17:00 | fesyen 2027 apa agaknya?  makin ramai pakai baju longgar, warna kosong, logo kecil. selesa dulu la. gaya ikut belakang. |
+| 17:00 | fesyen 2027 aku rasa x lari jauh pun.  baju longgar, warna kosong, logo kecik.. orang dah malas nak nampak penat bergaya… |
 
 ## Sabtu, 9 Jan 2027
 
@@ -666,16 +666,16 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | outfit tahun baru cina: merah satu badan, atau merah satu benda je?  aku team satu benda je. lagi kemas. korang? |
-| 12:30 | esok dah mula puasa. satu cabaran untuk bulan ni: (+3 reply) |
-| 17:00 | esok puasa  baju terawih, sejadah, kopiah, telekung, semua dah basuh dan wangi? korang dah sedia? |
+| 12:30 | esok dah puasa.  sebelum bukak shopee cari baju raya, cuba keluarkan dulu baju raya tahun lepas dari almari.. kadang yg … |
+| 17:00 | esok puasa.  baju terawih, kopiah, telekung dah basuh belum? telekung pun sekarang ada brand yg orang sanggup tunggu res… |
 
 ## Isnin, 8 Feb 2027
 
 | Masa | Post |
 |---|---|
-| 08:30 | salam ramadan semua 🌙  baju terawih, pilih yang lembut dan tak panas. selesa tu lagi penting dari cantik. korang terawih… |
+| 08:30 | salam ramadan semua 🌙  malam ni baju melayu lama, jubah, telekung semua keluar almari. yg dah x muat tu.. salahkan mesin… |
 | 12:30 | label dalam leher baju tu kecil, tapi dia kerja keras.  dia bagitau brand, saiz, kain, cara jaga. dan dia satu-satunya b… |
-| 22:00 | hari pertama puasa  kalau ofis panas, pakai kain kapas nipis. kurang berpeluh, kurang rasa dahaga. hari pertama ok? |
+| 22:00 | hari pertama puasa dah lepas.  yg pakai kemeja tebal pergi ofis tadi, esok mesti cari yg kain kapas nipis 😅 |
 
 ## Selasa, 9 Feb 2027
 
