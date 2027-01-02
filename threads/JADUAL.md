@@ -402,7 +402,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | minggu pertama sekolah.  beg budak sekarang semua ada brand. kasut pun ada brand. zaman kita dulu beg je, takde siapa ta… |
-| 12:30 | nak tanya mak ayah.  baju sekolah beli saiz tepat, atau besar sikit 'boleh pakai 2 tahun'? |
+| 12:30 | jam g-shock. zaman kita sekolah dulu mesti ada sorang dalam kelas pakai. sekarang anak kita pun sama 😂  asal dia sebab j… |
 | 18:30 | baju sekolah sekarang ada yang tulis anti-bau, anti-kedut, cepat kering.  zaman dulu? baju putih, peluntur, dan doa 😂 |
 
 ## Rabu, 6 Jan 2027
@@ -418,14 +418,14 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | mamak lewat malam pun masuk carian paling banyak 2026.  perasan tak, orang jarang sebut nama kedai. 'jom mamak' je. samp… |
-| 12:30 | hujan petang sekarang dah macam ada jadual.  pukul 4 mesti turun. baju kat ampaian, motor kat luar, kasut putih.. semua … |
+| 12:30 | hujan petang sekarang mmg on time. pukul 4 je, turun.  yg pakai crocs je relaks redah lopak 😂  kasut ni asalnya bukan ut… |
 | 17:00 | kawan2 ofis pakai apa minggu pertama kerja tahun ni?  baju baru, atau baju 'janji selesa' yang sama macam tahun lepas? |
 
 ## Jumaat, 8 Jan 2027
 
 | Masa | Post |
 |---|---|
-| 08:30 | jumaat pertama 2027.  baju melayu yang dah lama tergantung tu, keluarkan la. dia pun nak jumpa orang 😂 |
+| 08:30 | baju melayu yg tergantung dari raya tahun lepas tu, hari ni keluarkan la pergi jumaat. dia pun nak jumpa orang 😂  kalau … |
 | 12:30 | kalau boleh beli satu baju je tahun ni, korang beli apa? |
 | 17:00 | fesyen 2027 aku rasa x lari jauh pun.  baju longgar, warna kosong, logo kecik.. orang dah malas nak nampak penat bergaya… |
 
@@ -690,7 +690,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 | Masa | Post |
 |---|---|
 | 08:30 | sampel jahit kat satu tempat, bulk jahit kat tempat lain  lepas tu hairan kenapa tak sama 😅 |
-| 12:30 | kenapa harga dan masa tempahan baju raya naik bila dekat raya? (+3 reply) |
+| 12:30 | dekat raya je harga tempah baju naik, slot tukang jahit pun penuh.  bukan sengaja nak cekik. semua orang nak benda sama,… |
 | 22:00 | kain baju melayu: kapas, satin atau cotton linen?  kapas selesa, satin berkilat tapi panas, cotton linen di tengah2. kor… |
 
 ## Khamis, 11 Feb 2027
@@ -705,9 +705,9 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 
 | Masa | Post |
 |---|---|
-| 08:30 | cetak gambar penuh warna atas baju hitam, nak harga murah  warna atas kain gelap perlukan lapisan putih dulu. kos naik. … |
+| 08:30 | cetak gambar penuh warna atas baju hitam, tapi nak harga murah..  warna atas kain gelap kena letak lapisan putih dulu ka… |
 | 12:30 | baju raya sedondon korporat  kumpul ukuran semua staf awal. satu saiz salah, satu orang tak selesa sepanjang raya. ofis … |
-| 22:00 | design boleh ditiru. pengalaman buat baju tak boleh di-screenshot. |
+| 22:00 | design baju boleh orang tiru dalam seminggu. screenshot, hantar kilang, siap.  tapi rasa kain, jahitan kat bahu, lepas b… |
 
 ## Sabtu, 13 Feb 2027
 
@@ -723,7 +723,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | buat hoodie tebal untuk pasaran malaysia  cantik dalam gambar. tapi bila orang nak pakai? 😅 |
 | 12:30 | baju raya sedondon satu family: tradisi atau tekanan? (+3 reply) |
-| 22:00 | tempah 10 helai vs 100 helai, kenapa harga sehelai lain jauh?  sebab kos setup sama: buat pola, set mesin, cuba warna. 1… |
+| 22:00 | tempah 10 helai dgn 100 helai, harga sehelai lain jauh.  sebab kerja setup sama je. buat pola, set mesin, cuba warna. 10… |
 
 ## Isnin, 15 Feb 2027
 
@@ -747,7 +747,7 @@ Trend = pintu, branding = rumah. Slot: 08:30 · 12:30 · 17:00 (Selasa 18:30; Ra
 |---|---|
 | 08:30 | beli baju raya warna trend, tahun depan dah segan nak pakai  warna asas pakai lima tahun pun selamat. |
 | 12:30 | berapa sebenarnya baju raya yang kita perlukan? (+3 reply) |
-| 22:00 | baju melayu cekak musang atau teluk belanga?  tak ada yang salah. pilih yang korang paling selesa bawa. korang team mana… |
+| 22:00 | baju melayu cekak musang ke teluk belanga..  tak ada yg salah pun. cekak musang nampak kemas, teluk belanga lagi lega ka… |
 
 ## Khamis, 18 Feb 2027
 

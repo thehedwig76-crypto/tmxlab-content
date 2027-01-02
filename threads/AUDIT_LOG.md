@@ -761,3 +761,28 @@ Cadangan: buang field replies pada 23 & 30 Dis, dan reply pertama 31 Mac.
 
 **Hipotesis**: hook 'logo yg korang nampak tiap hari' menang 3 kali (252, 92, 89), ucapan/terima kasih mati (5). Uji lagi: Hang Ten 2 Jan 12:30, New Balance 3 Jan 08:30. Kalau dua2 ≥80, minggu 11 Jan mula tukar 2–3 post 08:30 seminggu jadi cerita logo. Jangan post ucapan kosong (tahun baru, krismas) tanpa sudut baju. Tangga semasa: 4K (rekod 3,885).
 **Baki**: hari masih >1 soalan: 10, 12, 14, 17, 24, 26 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac.
+
+## 2 Jan 2027 (10:40) — audit harian
+- 30 hari: **20,177** view (1 Jan 20,704, -527). Follower **26** (sama).
+- Sehari: 29 Dis 454 · 30 Dis 180 · 31 Dis **94** (dikemas dari 47) · 1 Jan **57** (stats 05:48, mungkin belum lengkap). Paras biasa 90–150, bukan jatuh mendadak; tiada permintaan semak akaun.
+- **1 Jan ikut view**: 17:00 Giordano 'brand yg ramai ingat zaman beli tee kosong kat mall..' **44** · 08:30 pantone aqua splash 21 · 12:30 fesyen 2016 12. Like/reply 0.
+- Kemas 31 Dis: Fred Perry **93**, azam 21, countdown kasut 16, terima kasih hujung tahun 5.
+- Purata 7 hari (25–31 Dis, n=28) = 42.5 (median 23). Ambang meletup 85 → semalam **tiada meletup**. Rekod 3,885 tak berubah; tangga 4K.
+- Purata slot 26 Dis–1 Jan: 08:30 = **69.6** (n=7) · 18:30 = 49 (n=1) · 17:00 = 48.0 (n=7) · 12:30 = 26.4 (n=7) · 15:00 = 17.2 (n=5).
+- Purata jenis (26 Dis–1 Jan): cerita asal brand ≈ **78** (8 post: Superdry 253, Fred Perry 93, Chuck 89, Bata 59) · trend + brand ≈ 41 (8, Giordano 44, baju sekolah 114) · perangai baju ≈ 22 (6) · trend tulen ≈ 13 (4) · branding hipotetikal 5.
+- skipped_late: tiada baru (jumlah kekal 5: 15 Dis ×3, 24 Dis ×2). 1 Jan semua keluar +7 min, 2 Jan 08:30 keluar 08:37.
+- Trend (web search 2 Jan): tiada isu viral baju/brand baru yg selamat. Kekal: sekolah buka 4 Jan (RTM: mak ayah sibuk persiapan), peraturan baru 1 Jan (Newswav '12 new rules'), Giordano. TOPTEN10 Sunway = berita Jan 2026, basi.
+
+**Apa diubah** (8, lama dlm simpanan.json tanda '2027-01-02 audit'):
+- 5 Jan 12:30: soalan 'saiz tepat atau besar sikit' (hari tu 3 post sekolah, slot 12:30 patut cerita brand) → cerita asal G-Shock: jam ayah Kikuo Ibe pecah 1981, prototype dicampak dari tingkap tandas tingkat 3 (200+), keluar 1983 (Wikipedia G-Shock, Dezeen, gshock.casio.com). Pembuka bukan 'ada satu..' supaya x nampak templat.
+- 7 Jan 12:30: hujan pukul 4 (trend tulen) → hujan + cerita asal Crocs (2002, tiga kawan Colorado, pameran bot Florida, nama dari buaya darat/air) (Wikipedia Crocs, CU Coloradan).
+- 8 Jan 08:30: buang pembuka nama hari 'jumaat pertama 2027'.
+- 10 Feb 12:30: soalan + 3 reply → ayat borak tanpa soalan (hari tu 2 soalan).
+- 12 Feb 08:30: buang 'baru tahu?', tulis semula gaya borak.
+- 12 Feb 22:00: hikmat simetri 'design boleh ditiru. pengalaman x boleh di-screenshot' → ayat konkrit.
+- 14 Feb 22:00: buang 'baru faham kan kenapa ada minimum?' + format 'sebab kos setup sama:'.
+- 17 Feb 22:00: buang 'korang team mana?' (hari tu 2 soalan).
+- Semakan: 437 post, semua ada id/time/text/topic_tag, id unik & sepadan time, ≤500 aksara, tiada → — – dlm post akan datang, tiada slot 10:30/21:00 akan datang. JADUAL.md dijana semula dari 2 Jan.
+
+**Hipotesis**: cerita asal brand purata 78 vs jenis lain ≤41, dan slot 08:30 paling kuat (69.6). Hang Ten (2 Jan 12:30) & New Balance (3 Jan 08:30) uji hook 'logo yg korang nampak'; G-Shock & Crocs uji cerita brand di 12:30 dgn cangkuk semasa (sekolah, hujan) supaya slot 12:30 (26) naik. Kalau 12:30 cerita brand ≥60, tukar lebih banyak post 12:30 Jan jadi cerita brand. Tangga semasa: 4K (rekod 3,885).
+**Baki**: hari masih >1 soalan: 21, 24, 26, 28 Feb; 1, 7, 9, 10, 12, 17, 21, 26, 31 Mac (14 Feb tinggal soalan retorik 08:30). Minggu 7–11 Jan masih banyak perangai/soalan lemah (8 Jan 12:30, 10 Jan 08:30 & 17:00), sambung esok.

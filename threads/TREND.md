@@ -38,3 +38,8 @@ Elak: politik, kes jenayah/dadah, kemalangan, isu agama.
 ## Kemas 1 Jan (audit harian)
 - Peraturan baru 1 Jan 2027: TNG eWallet caj peniaga 0.5% QR (rebat penuh ≤RM4,000 sebulan; customer x kena) — dipakai 2 Jan 17:00. DBKL: larian KL Ahad je, maks 10km, 5–9 pagi — dipakai 3 Jan 17:00 (jersi event). Larangan media sosial bawah 16 thn (elak, dekat dasar).
 - Data: ucapan hujung tahun 5 view. Cerita logo hook misteri 08:30 menang lagi (Fred Perry 92).
+
+## Kemas 2 Jan (audit harian)
+- Tiada isu viral baju/brand baru yg selamat. Kekal: sekolah 4 Jan, BAP RM200, peraturan baru 1 Jan (TNG 0.5%, larian KL Ahad), Giordano.
+- Cangkuk musim dipakai: hujan petang (Crocs 7 Jan), jam budak sekolah (G-Shock 5 Jan).
+- Data: cerita asal brand ≈78 vs trend + brand ≈41 vs trend tulen ≈13.
